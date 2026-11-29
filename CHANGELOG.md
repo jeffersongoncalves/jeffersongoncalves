@@ -101,6 +101,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add laravel-ip-reputation
 - Add laravel-scanner-guard haproxy and aws-waf
 - Add laravel-scanner-guard apache, caddy and frankenphp
 - Add cliGo category with scanner-guard-agent
