@@ -2150,6 +2150,11 @@
       "category": "auth-security"
     },
     {
+      "title": "Laravel IP Reputation",
+      "package": "jeffersongoncalves/laravel-ip-reputation",
+      "category": "auth-security"
+    },
+    {
       "title": "Laravel Scanner Guard nginx",
       "package": "jeffersongoncalves/laravel-scanner-guard-nginx",
       "category": "auth-security"
