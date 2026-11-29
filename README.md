@@ -633,12 +633,13 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (23)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (24)</summary>
 
 | Package | Latest Version | Downloads | Stars |
 |:--------|:-------------:|:---------:|:-----:|
 | [**Laravel Admin**](https://github.com/jeffersongoncalves/laravel-admin) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-admin.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-admin.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-admin?style=flat-square) |
 | [**Laravel Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-html-sanitizer) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-html-sanitizer.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-html-sanitizer.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-html-sanitizer?style=flat-square) |
+| [**Laravel IP Reputation**](https://github.com/jeffersongoncalves/laravel-ip-reputation) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-ip-reputation.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-ip-reputation.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-ip-reputation?style=flat-square) |
 | [**Laravel OIDC**](https://github.com/jeffersongoncalves/laravel-oidc) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-oidc.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-oidc.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-oidc?style=flat-square) |
 | [**Laravel SAML2**](https://github.com/jeffersongoncalves/laravel-saml2) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-saml2.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-saml2.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-saml2?style=flat-square) |
 | [**Laravel Scanner Guard**](https://github.com/jeffersongoncalves/laravel-scanner-guard) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-scanner-guard.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-scanner-guard.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-scanner-guard?style=flat-square) |

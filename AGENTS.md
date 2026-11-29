@@ -287,6 +287,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Image Cache](https://github.com/jeffersongoncalves/laravel-image-cache)
 - [Laravel Instantly](https://github.com/jeffersongoncalves/laravel-instantly)
 - [Laravel Intercom](https://github.com/jeffersongoncalves/laravel-intercom)
+- [Laravel IP Reputation](https://github.com/jeffersongoncalves/laravel-ip-reputation)
 - [Laravel Keywords Everywhere](https://github.com/jeffersongoncalves/laravel-keywords-everywhere)
 - [Laravel Klaviyo](https://github.com/jeffersongoncalves/laravel-klaviyo)
 - [Laravel Knowledge Base](https://github.com/jeffersongoncalves/laravel-knowledge-base)
