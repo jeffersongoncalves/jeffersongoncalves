@@ -425,6 +425,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Brazil Holidays](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays)
 - [Laravel Rust DataForSEO](https://github.com/jeffersongoncalves/laravel-rust-dataforseo)
 - [Laravel Rust Discord Logger](https://github.com/jeffersongoncalves/laravel-rust-discord-logger)
+- [Laravel Rust G2](https://github.com/jeffersongoncalves/laravel-rust-g2)
 - [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
 - [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
 - [Laravel Rust PartnerStack](https://github.com/jeffersongoncalves/laravel-rust-partnerstack)
