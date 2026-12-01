@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Tolt
 - Add Laravel for Rust crates section
 - Add laravel-ip-reputation
 - Add laravel-scanner-guard haproxy and aws-waf
