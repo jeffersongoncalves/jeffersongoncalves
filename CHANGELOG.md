@@ -56,6 +56,7 @@ All notable changes to this project will be documented in this file.
 
 ### CI/CD
 
+- Delete the Dependabot branch after auto-merge in the audit template (#47)
 - Sync dependabot-auto-merge with the approved template (#48)
 - Run the own-major check weekly
 - Run the compat, dependabot-ignore, kit-drift and stale-own checks weekly
