@@ -125,6 +125,14 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 
 ---
 
+## 🦀 Laravel for Rust Crates
+
+Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category — click a group to expand it.
+
+[LARAVEL_RUST]
+
+---
+
 ## 🍰 CakePHP Packages
 
 Plugins and components I built for the **CakePHP** framework.

@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **140+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **450+ repositories** and still counting
+- ⚡ Fun fact: I've published **470+ repositories** and still counting
 
 ---
 
@@ -776,6 +776,71 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 | [**Laravel Short URL**](https://github.com/jeffersongoncalves/laravel-short-url) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/laravel-short-url.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/laravel-short-url.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-short-url?style=flat-square) |
 | [**Pest Plugin Database Migrations**](https://github.com/jeffersongoncalves/pest-plugin-database-migrations) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/pest-plugin-database-migrations.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/pest-plugin-database-migrations.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/pest-plugin-database-migrations?style=flat-square) |
 | [**Pest Plugin MySQL Compat**](https://github.com/jeffersongoncalves/pest-plugin-mysql-compat) | ![Version](https://img.shields.io/packagist/v/jeffersongoncalves/pest-plugin-mysql-compat.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/pest-plugin-mysql-compat.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/pest-plugin-mysql-compat?style=flat-square) |
+
+</details>
+
+---
+
+## 🦀 Laravel for Rust Crates
+
+Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category — click a group to expand it.
+
+<details>
+<summary><b>📣 Marketing, CRM & Email</b> (3)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
+| [**Laravel Rust SendGrid**](https://github.com/jeffersongoncalves/laravel-rust-sendgrid) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) |
+| [**Laravel Rust Snov**](https://github.com/jeffersongoncalves/laravel-rust-snov) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-snov?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>🎯 Ads, SEO & Reviews</b> (2)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust DataForSEO**](https://github.com/jeffersongoncalves/laravel-rust-dataforseo) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) |
+| [**Laravel Rust Trustpilot**](https://github.com/jeffersongoncalves/laravel-rust-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>🇧🇷 Brazil</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>🔐 Auth, SSO & Security</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (3)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Mention Me**](https://github.com/jeffersongoncalves/laravel-rust-mention-me) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) |
+| [**Laravel Rust PartnerStack**](https://github.com/jeffersongoncalves/laravel-rust-partnerstack) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) |
+| [**Laravel Rust Shopify**](https://github.com/jeffersongoncalves/laravel-rust-shopify) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-shopify?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) |
 
 </details>
 

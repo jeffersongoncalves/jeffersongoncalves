@@ -420,6 +420,20 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Pest Plugin Database Migrations](https://github.com/jeffersongoncalves/pest-plugin-database-migrations)
 - [Pest Plugin MySQL Compat](https://github.com/jeffersongoncalves/pest-plugin-mysql-compat)
 
+## Laravel for Rust Crates
+
+- [Laravel Rust Brazil Holidays](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays)
+- [Laravel Rust DataForSEO](https://github.com/jeffersongoncalves/laravel-rust-dataforseo)
+- [Laravel Rust Discord Logger](https://github.com/jeffersongoncalves/laravel-rust-discord-logger)
+- [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
+- [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
+- [Laravel Rust PartnerStack](https://github.com/jeffersongoncalves/laravel-rust-partnerstack)
+- [Laravel Rust Security Headers](https://github.com/jeffersongoncalves/laravel-rust-security-headers)
+- [Laravel Rust SendGrid](https://github.com/jeffersongoncalves/laravel-rust-sendgrid)
+- [Laravel Rust Shopify](https://github.com/jeffersongoncalves/laravel-rust-shopify)
+- [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
+- [Laravel Rust Trustpilot](https://github.com/jeffersongoncalves/laravel-rust-trustpilot)
+
 ## Laravel Zero Packages
 
 - [Laravel Zero Api Client](https://github.com/jeffersongoncalves/laravel-zero-api-client)

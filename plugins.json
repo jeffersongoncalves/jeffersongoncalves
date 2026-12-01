@@ -2410,6 +2410,63 @@
       "category": "quebec"
     }
   ],
+  "laravelRust": [
+    {
+      "title": "Laravel Rust Brazil Holidays",
+      "package": "jeffersongoncalves/laravel-rust-brazil-holidays",
+      "category": "brazil"
+    },
+    {
+      "title": "Laravel Rust Discord Logger",
+      "package": "jeffersongoncalves/laravel-rust-discord-logger",
+      "category": "infra"
+    },
+    {
+      "title": "Laravel Rust Security Headers",
+      "package": "jeffersongoncalves/laravel-rust-security-headers",
+      "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Shopify",
+      "package": "jeffersongoncalves/laravel-rust-shopify",
+      "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust Trustpilot",
+      "package": "jeffersongoncalves/laravel-rust-trustpilot",
+      "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Snov",
+      "package": "jeffersongoncalves/laravel-rust-snov",
+      "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust SendGrid",
+      "package": "jeffersongoncalves/laravel-rust-sendgrid",
+      "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust DataForSEO",
+      "package": "jeffersongoncalves/laravel-rust-dataforseo",
+      "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Mailchimp",
+      "package": "jeffersongoncalves/laravel-rust-mailchimp",
+      "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Mention Me",
+      "package": "jeffersongoncalves/laravel-rust-mention-me",
+      "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust PartnerStack",
+      "package": "jeffersongoncalves/laravel-rust-partnerstack",
+      "category": "commerce"
+    }
+  ],
   "laravelZero": [
     {
       "title": "Laravel Zero Support",

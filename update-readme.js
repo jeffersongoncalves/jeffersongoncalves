@@ -16,7 +16,7 @@ const legacyVersions = Object.keys(plugins.startkit.legacy).sort().reverse();
 const legacyCount = legacyVersions.reduce((sum, v) => sum + plugins.startkit.legacy[v].length, 0);
 const totalRepos = plugins.startkit.featured.length + legacyCount
     + plugins.filament.plugins.length + plugins.filament.collaborator.length
-    + plugins.laravel.length + plugins.laravelZero.length + plugins.cli.length + plugins.cliPython.length + plugins.cliGo.length
+    + plugins.laravel.length + plugins.laravelRust.length + plugins.laravelZero.length + plugins.cli.length + plugins.cliPython.length + plugins.cliGo.length
     + plugins.cakephp.length + plugins.jetbrains.length + plugins.vscode.length + plugins.browserExtensions.length
     + plugins.obsidianPlugins.length + plugins.claudeCodePlugins.length;
 const totalCount = Math.floor(totalRepos / 10) * 10;
@@ -55,6 +55,12 @@ function generateFilamentRow(item) {
 function generateLaravelRow(item) {
     const owner = isOwned(item.package) ? '' : ' Contribution';
     return `| [**${item.title}**](https://github.com/${item.package})${owner} | ![Version](https://img.shields.io/packagist/v/${item.package}.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/${item.package}.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/${item.package}?style=flat-square) |\n`;
+}
+
+// Laravel for Rust crates live on GitHub (not crates.io yet): tests status + stars.
+function generateLaravelRustRow(item) {
+    const owner = isOwned(item.package) ? '' : ' Contribution';
+    return `| [**${item.title}**](https://github.com/${item.package})${owner} | ![Tests](https://img.shields.io/github/actions/workflow/status/${item.package}/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/${item.package}?style=flat-square) |\n`;
 }
 
 function generateCakephpRow(item) {
@@ -156,6 +162,8 @@ const startkitFeatured = sorted(plugins.startkit.featured).map(generateStartkitR
 const filamentPlugins = groupedTables(plugins.filament.plugins, filamentHeader, generateFilamentRow);
 const filamentCollaborator = plugins.filament.collaborator.slice().sort(byRepoName).map(generateFilamentRow).join('');
 const laravelList = groupedTables(plugins.laravel, laravelHeader, generateLaravelRow);
+const laravelRustHeader = '| Crate | Tests | Stars |\n|:------|:-----:|:-----:|';
+const laravelRustList = groupedTables(plugins.laravelRust, laravelRustHeader, generateLaravelRustRow);
 const laravelZeroList = sorted(plugins.laravelZero).map(generateStartkitRow).join('');
 const cliList = sorted(plugins.cli).map(generateStartkitRow).join('');
 const cliPythonList = sorted(plugins.cliPython).map(generatePythonCliRow).join('');
@@ -175,6 +183,7 @@ for (const v of legacyVersions) {
 readme = readme.replace(/\[FILAMENT_PLUGINS\]/g, filamentPlugins.trim());
 readme = readme.replace(/\[FILAMENT_COLLABORATOR\]/g, filamentCollaborator.trim());
 readme = readme.replace(/\[LARAVEL\]/g, laravelList.trim());
+readme = readme.replace(/\[LARAVEL_RUST\]/g, laravelRustList.trim());
 readme = readme.replace(/\[LARAVEL_ZERO\]/g, laravelZeroList.trim());
 readme = readme.replace(/\[CLI\]/g, cliList.trim());
 readme = readme.replace(/\[CLI_PYTHON\]/g, cliPythonList.trim());
@@ -214,6 +223,7 @@ for (const v of legacyVersions) {
 agents += agentsSection('Filament Plugins', plugins.filament.plugins, byPackagePath);
 agents += agentsSection('Filament Plugins (collaborator)', plugins.filament.collaborator, byPackagePath);
 agents += agentsSection('Laravel Packages', plugins.laravel, byPackagePath);
+agents += agentsSection('Laravel for Rust Crates', plugins.laravelRust, byPackagePath);
 agents += agentsSection('Laravel Zero Packages', plugins.laravelZero, byPackagePath);
 agents += agentsSection('CLI Projects', plugins.cli, byPackagePath);
 agents += agentsSection('Python CLI Projects', plugins.cliPython, byPackagePath);
