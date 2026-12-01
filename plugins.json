@@ -2465,6 +2465,11 @@
       "title": "Laravel Rust PartnerStack",
       "package": "jeffersongoncalves/laravel-rust-partnerstack",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust Tolt",
+      "package": "jeffersongoncalves/laravel-rust-tolt",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
