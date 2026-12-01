@@ -2470,6 +2470,11 @@
       "title": "Laravel Rust Tolt",
       "package": "jeffersongoncalves/laravel-rust-tolt",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust G2",
+      "package": "jeffersongoncalves/laravel-rust-g2",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
