@@ -825,13 +825,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>💳 Payments, Commerce & Affiliates</b> (3)</summary>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (4)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust Mention Me**](https://github.com/jeffersongoncalves/laravel-rust-mention-me) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) |
 | [**Laravel Rust PartnerStack**](https://github.com/jeffersongoncalves/laravel-rust-partnerstack) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) |
 | [**Laravel Rust Shopify**](https://github.com/jeffersongoncalves/laravel-rust-shopify) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-shopify?style=flat-square) |
+| [**Laravel Rust Tolt**](https://github.com/jeffersongoncalves/laravel-rust-tolt) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tolt?style=flat-square) |
 
 </details>
 
