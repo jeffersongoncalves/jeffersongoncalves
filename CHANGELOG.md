@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust G2
 - Add Laravel Rust Tolt
 - Add Laravel for Rust crates section
 - Add laravel-ip-reputation
@@ -350,6 +351,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
