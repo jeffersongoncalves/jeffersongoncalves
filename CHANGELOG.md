@@ -56,6 +56,7 @@ All notable changes to this project will be documented in this file.
 
 ### CI/CD
 
+- Sync dependabot-auto-merge with the approved template (#48)
 - Run the own-major check weekly
 - Run the compat, dependabot-ignore, kit-drift and stale-own checks weekly
 - Run the pinned check in the weekly repo audit
@@ -346,6 +347,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
