@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Telegram Logger
 - Add Laravel Rust Customer.io
 - Add Laravel Rust G2
 - Add Laravel Rust Tolt
@@ -352,6 +353,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
