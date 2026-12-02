@@ -451,6 +451,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Tolt](https://github.com/jeffersongoncalves/laravel-rust-tolt)
 - [Laravel Rust Topic Normalizer](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer)
 - [Laravel Rust Trustpilot](https://github.com/jeffersongoncalves/laravel-rust-trustpilot)
+- [Laravel Rust Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint)
 - [Laravel Rust ZapSign](https://github.com/jeffersongoncalves/laravel-rust-zapsign)
 
 ## Laravel Zero Packages
