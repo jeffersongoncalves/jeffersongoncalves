@@ -2605,6 +2605,11 @@
       "title": "Laravel Rust SSO Client",
       "package": "jeffersongoncalves/laravel-rust-sso-client",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust SSO Server",
+      "package": "jeffersongoncalves/laravel-rust-sso-server",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
