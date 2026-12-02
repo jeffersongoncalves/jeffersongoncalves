@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Webhook Signatures
 - Add Laravel Rust Semrush
 - Add Laravel Rust Segment
 - Add Laravel Rust SavvyCal
@@ -387,6 +388,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
