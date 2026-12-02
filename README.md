@@ -842,11 +842,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📝 Content & Localization</b> (2)</summary>
+<summary><b>📝 Content & Localization</b> (3)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) |
+| [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown?style=flat-square) |
 | [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square) |
 
 </details>
