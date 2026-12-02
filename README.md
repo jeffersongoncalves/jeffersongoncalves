@@ -786,6 +786,15 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category — click a group to expand it.
 
 <details>
+<summary><b>📊 Analytics & Tracking</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ga4?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>📣 Marketing, CRM & Email</b> (4)</summary>
 
 | Crate | Tests | Stars |

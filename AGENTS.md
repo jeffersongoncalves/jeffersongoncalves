@@ -433,6 +433,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Fake Cartoons](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons)
 - [Laravel Rust Favicon Proxy](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy)
 - [Laravel Rust G2](https://github.com/jeffersongoncalves/laravel-rust-g2)
+- [Laravel Rust GA4](https://github.com/jeffersongoncalves/laravel-rust-ga4)
 - [Laravel Rust Github Client](https://github.com/jeffersongoncalves/laravel-rust-github-client)
 - [Laravel Rust Github Contributions](https://github.com/jeffersongoncalves/laravel-rust-github-contributions)
 - [Laravel Rust Github Readme](https://github.com/jeffersongoncalves/laravel-rust-github-readme)
