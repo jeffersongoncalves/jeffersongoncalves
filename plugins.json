@@ -2485,6 +2485,11 @@
       "title": "Laravel Rust Telegram Logger",
       "package": "jeffersongoncalves/laravel-rust-telegram-logger",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust Autentique",
+      "package": "jeffersongoncalves/laravel-rust-autentique",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
