@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Github Client
 - Add Laravel Rust Locale Cookie
 - Add Laravel Rust Centrifugo
 - Add Laravel Rust Favicon Proxy
@@ -361,6 +362,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
