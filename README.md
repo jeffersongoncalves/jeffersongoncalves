@@ -949,6 +949,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (1)</summary>
+
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>⚙️ Infrastructure, Queues & Logging</b> (1)</summary>
 
 | Package | Tests | Stars |

@@ -479,6 +479,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
 - [Laravel Go Security Headers](https://github.com/jeffersongoncalves/laravel-go-security-headers)
+- [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)
 
 ## Laravel Zero Packages
 
