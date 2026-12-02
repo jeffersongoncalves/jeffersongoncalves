@@ -2555,6 +2555,11 @@
       "title": "Laravel Rust Page Cache",
       "package": "jeffersongoncalves/laravel-rust-page-cache",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust Ssrf Guard",
+      "package": "jeffersongoncalves/laravel-rust-ssrf-guard",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
