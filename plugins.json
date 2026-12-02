@@ -2650,6 +2650,11 @@
       "title": "Laravel Rust Segment",
       "package": "jeffersongoncalves/laravel-rust-segment",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Semrush",
+      "package": "jeffersongoncalves/laravel-rust-semrush",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
