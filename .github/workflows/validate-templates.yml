@@ -29,8 +29,8 @@ jobs:
           fi
 
           # Validate top-level structure
-          if ! jq -e '.startkit and .filament and .laravel and .laravelRust and .laravelZero and .cli and .cliPython and .cliGo and .cakephp and .jetbrains and .vscode and .browserExtensions and .obsidianPlugins and .claudeCodePlugins' plugins.json >/dev/null; then
-            echo "Error: plugins.json must contain 'startkit', 'filament', 'laravel', 'laravelRust', 'laravelZero', 'cli', 'cliPython', 'cliGo', 'cakephp', 'jetbrains', 'vscode', 'browserExtensions', 'obsidianPlugins', and 'claudeCodePlugins' sections"
+          if ! jq -e '.startkit and .filament and .laravel and .laravelRust and .laravelGo and .laravelZero and .cli and .cliPython and .cliGo and .cakephp and .jetbrains and .vscode and .browserExtensions and .obsidianPlugins and .claudeCodePlugins' plugins.json >/dev/null; then
+            echo "Error: plugins.json must contain 'startkit', 'filament', 'laravel', 'laravelRust', 'laravelGo', 'laravelZero', 'cli', 'cliPython', 'cliGo', 'cakephp', 'jetbrains', 'vscode', 'browserExtensions', 'obsidianPlugins', and 'claudeCodePlugins' sections"
             exit 1
           fi
 
@@ -55,6 +55,7 @@ jobs:
               .filament.collaborator[],
               .laravel[],
               .laravelRust[],
+              .laravelGo[],
               .laravelZero[],
               .cli[],
               .cliPython[],

@@ -925,6 +925,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 
 ---
 
+## 🐹 Laravel for Go Packages
+
+Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
+
+
+
+---
+
 ## 🍰 CakePHP Packages
 
 Plugins and components I built for the **CakePHP** framework.

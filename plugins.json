@@ -2662,6 +2662,7 @@
       "category": "auth-security"
     }
   ],
+  "laravelGo": [],
   "laravelZero": [
     {
       "title": "Laravel Zero Support",
