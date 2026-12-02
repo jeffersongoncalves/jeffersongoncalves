@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **140+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **470+ repositories** and still counting
+- ⚡ Fun fact: I've published **480+ repositories** and still counting
 
 ---
 
@@ -866,6 +866,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 |:------|:-----:|:-----:|
 | [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>🧰 Developer Tools & Utilities</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
 
 </details>
 
