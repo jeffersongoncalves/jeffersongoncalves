@@ -809,10 +809,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇧🇷 Brazil</b> (1)</summary>
+<summary><b>🇧🇷 Brazil</b> (2)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
+| [**Laravel Rust Autentique**](https://github.com/jeffersongoncalves/laravel-rust-autentique) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-autentique?style=flat-square) |
 | [**Laravel Rust Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) |
 
 </details>
