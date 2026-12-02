@@ -882,10 +882,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (1)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (2)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
+| [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) |
 | [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
 
 </details>
