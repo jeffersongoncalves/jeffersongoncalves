@@ -2635,6 +2635,11 @@
       "title": "Laravel Rust PostHog",
       "package": "jeffersongoncalves/laravel-rust-posthog",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Postmark",
+      "package": "jeffersongoncalves/laravel-rust-postmark",
+      "category": "marketing"
     }
   ],
   "laravelZero": [

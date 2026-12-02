@@ -367,6 +367,7 @@
   "jeffersongoncalves/laravel-rust-page-cache",
   "jeffersongoncalves/laravel-rust-partnerstack",
   "jeffersongoncalves/laravel-rust-posthog",
+  "jeffersongoncalves/laravel-rust-postmark",
   "jeffersongoncalves/laravel-rust-privacy",
   "jeffersongoncalves/laravel-rust-report-url",
   "jeffersongoncalves/laravel-rust-security-headers",
