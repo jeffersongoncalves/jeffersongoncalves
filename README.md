@@ -833,12 +833,13 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (4)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (5)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) |
 | [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) |
+| [**Laravel Rust SSO Client**](https://github.com/jeffersongoncalves/laravel-rust-sso-client) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sso-client?style=flat-square) |
 | [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square) |
 | [**Laravel Rust Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square) |
 

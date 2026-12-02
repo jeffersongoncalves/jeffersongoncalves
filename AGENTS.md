@@ -453,6 +453,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust SendGrid](https://github.com/jeffersongoncalves/laravel-rust-sendgrid)
 - [Laravel Rust Shopify](https://github.com/jeffersongoncalves/laravel-rust-shopify)
 - [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
+- [Laravel Rust SSO Client](https://github.com/jeffersongoncalves/laravel-rust-sso-client)
 - [Laravel Rust Ssrf Guard](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard)
 - [Laravel Rust Telegram Logger](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger)
 - [Laravel Rust Tolt](https://github.com/jeffersongoncalves/laravel-rust-tolt)
