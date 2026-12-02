@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Shopify
 - Add Laravel Rust Pwa Service Worker
 - Add Laravel Go Security Headers
 - Add Laravel Go Discord Logger
@@ -393,6 +394,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
