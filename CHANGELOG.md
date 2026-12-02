@@ -103,6 +103,9 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Security Headers
+- Add Laravel Go Discord Logger
+- Add Laravel Go Brazil Holidays
 - Add Laravel for Go packages section
 - Add Laravel Rust Webhook Signatures
 - Add Laravel Rust Semrush
@@ -389,6 +392,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
