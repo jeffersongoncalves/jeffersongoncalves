@@ -2575,6 +2575,11 @@
       "title": "Laravel Rust CNPJ",
       "package": "jeffersongoncalves/laravel-rust-cnpj",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Rust Fake Cartoons",
+      "package": "jeffersongoncalves/laravel-rust-fake-cartoons",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
