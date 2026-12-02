@@ -811,6 +811,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
+<summary><b>🛡️ Privacy & Consent</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust Privacy**](https://github.com/jeffersongoncalves/laravel-rust-privacy) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-privacy?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Crate | Tests | Stars |
