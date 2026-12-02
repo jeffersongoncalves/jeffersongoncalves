@@ -2682,6 +2682,11 @@
       "title": "Laravel Go Security Headers",
       "package": "jeffersongoncalves/laravel-go-security-headers",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Shopify",
+      "package": "jeffersongoncalves/laravel-go-shopify",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
