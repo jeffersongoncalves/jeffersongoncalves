@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **140+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **500+ repositories** and still counting
+- ⚡ Fun fact: I've published **510+ repositories** and still counting
 
 ---
 
@@ -929,7 +929,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
+<details>
+<summary><b>🇧🇷 Brazil</b> (1)</summary>
 
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) |
+
+</details>
 
 ---
 

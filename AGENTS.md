@@ -473,6 +473,10 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Webhook Signatures](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures)
 - [Laravel Rust ZapSign](https://github.com/jeffersongoncalves/laravel-rust-zapsign)
 
+## Laravel for Go Packages
+
+- [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
+
 ## Laravel Zero Packages
 
 - [Laravel Zero Api Client](https://github.com/jeffersongoncalves/laravel-zero-api-client)
