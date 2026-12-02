@@ -2610,6 +2610,11 @@
       "title": "Laravel Rust SSO Server",
       "package": "jeffersongoncalves/laravel-rust-sso-server",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust LinkedIn Ads",
+      "package": "jeffersongoncalves/laravel-rust-linkedin-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
