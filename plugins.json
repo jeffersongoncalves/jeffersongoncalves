@@ -2590,6 +2590,11 @@
       "title": "Laravel Rust Meta Ads",
       "package": "jeffersongoncalves/laravel-rust-meta-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Report Url",
+      "package": "jeffersongoncalves/laravel-rust-report-url",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
