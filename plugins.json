@@ -2475,6 +2475,11 @@
       "title": "Laravel Rust G2",
       "package": "jeffersongoncalves/laravel-rust-g2",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Customer.io",
+      "package": "jeffersongoncalves/laravel-rust-customer-io",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
