@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Visitor Fingerprint
 - Add Laravel Rust Ssrf Guard
 - Add Laravel Rust Page Cache
 - Add Laravel Rust Markdown for Agents
@@ -368,6 +369,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
