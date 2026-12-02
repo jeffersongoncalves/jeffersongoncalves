@@ -2525,6 +2525,11 @@
       "title": "Laravel Rust Locale Cookie",
       "package": "jeffersongoncalves/laravel-rust-locale-cookie",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Github Client",
+      "package": "jeffersongoncalves/laravel-rust-github-client",
+      "category": "integrations"
     }
   ],
   "laravelZero": [

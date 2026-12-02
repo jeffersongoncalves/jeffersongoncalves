@@ -346,6 +346,7 @@
   "jeffersongoncalves/laravel-rust-discord-logger",
   "jeffersongoncalves/laravel-rust-favicon-proxy",
   "jeffersongoncalves/laravel-rust-g2",
+  "jeffersongoncalves/laravel-rust-github-client",
   "jeffersongoncalves/laravel-rust-github-readme",
   "jeffersongoncalves/laravel-rust-locale-cookie",
   "jeffersongoncalves/laravel-rust-mailchimp",
