@@ -933,6 +933,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
 <details>
+<summary><b>📣 Marketing, CRM & Email</b> (1)</summary>
+
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-snov?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🎯 Ads, SEO & Reviews</b> (1)</summary>
 
 | Package | Tests | Stars |
