@@ -2600,6 +2600,11 @@
       "title": "Laravel Rust Privacy",
       "package": "jeffersongoncalves/laravel-rust-privacy",
       "category": "privacy"
+    },
+    {
+      "title": "Laravel Rust SSO Client",
+      "package": "jeffersongoncalves/laravel-rust-sso-client",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [

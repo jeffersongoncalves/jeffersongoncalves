@@ -369,6 +369,7 @@
   "jeffersongoncalves/laravel-rust-sendgrid",
   "jeffersongoncalves/laravel-rust-shopify",
   "jeffersongoncalves/laravel-rust-snov",
+  "jeffersongoncalves/laravel-rust-sso-client",
   "jeffersongoncalves/laravel-rust-ssrf-guard",
   "jeffersongoncalves/laravel-rust-telegram-logger",
   "jeffersongoncalves/laravel-rust-tolt",
