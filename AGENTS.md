@@ -439,6 +439,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
 - [Laravel Rust Telegram Logger](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger)
 - [Laravel Rust Tolt](https://github.com/jeffersongoncalves/laravel-rust-tolt)
+- [Laravel Rust Topic Normalizer](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer)
 - [Laravel Rust Trustpilot](https://github.com/jeffersongoncalves/laravel-rust-trustpilot)
 - [Laravel Rust ZapSign](https://github.com/jeffersongoncalves/laravel-rust-zapsign)
 
