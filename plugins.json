@@ -2565,6 +2565,11 @@
       "title": "Laravel Rust Visitor Fingerprint",
       "package": "jeffersongoncalves/laravel-rust-visitor-fingerprint",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust CEP",
+      "package": "jeffersongoncalves/laravel-rust-cep",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
