@@ -2530,6 +2530,11 @@
       "title": "Laravel Rust Github Client",
       "package": "jeffersongoncalves/laravel-rust-github-client",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Github Contributions",
+      "package": "jeffersongoncalves/laravel-rust-github-contributions",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
