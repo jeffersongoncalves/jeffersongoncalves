@@ -798,13 +798,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (4)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (5)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust DataForSEO**](https://github.com/jeffersongoncalves/laravel-rust-dataforseo) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) |
 | [**Laravel Rust G2**](https://github.com/jeffersongoncalves/laravel-rust-g2) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-g2/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-g2?style=flat-square) |
 | [**Laravel Rust Google Ads**](https://github.com/jeffersongoncalves/laravel-rust-google-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) |
+| [**Laravel Rust Meta Ads**](https://github.com/jeffersongoncalves/laravel-rust-meta-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-meta-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square) |
 | [**Laravel Rust Trustpilot**](https://github.com/jeffersongoncalves/laravel-rust-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) |
 
 </details>
