@@ -436,6 +436,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Github Client](https://github.com/jeffersongoncalves/laravel-rust-github-client)
 - [Laravel Rust Github Contributions](https://github.com/jeffersongoncalves/laravel-rust-github-contributions)
 - [Laravel Rust Github Readme](https://github.com/jeffersongoncalves/laravel-rust-github-readme)
+- [Laravel Rust Google Ads](https://github.com/jeffersongoncalves/laravel-rust-google-ads)
 - [Laravel Rust Html Sanitizer](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer)
 - [Laravel Rust Locale Cookie](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie)
 - [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
