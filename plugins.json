@@ -2640,6 +2640,11 @@
       "title": "Laravel Rust Postmark",
       "package": "jeffersongoncalves/laravel-rust-postmark",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust SavvyCal",
+      "package": "jeffersongoncalves/laravel-rust-savvycal",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
