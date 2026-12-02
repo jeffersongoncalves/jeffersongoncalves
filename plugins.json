@@ -2625,6 +2625,11 @@
       "title": "Laravel Rust GA4",
       "package": "jeffersongoncalves/laravel-rust-ga4",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Mixpanel API",
+      "package": "jeffersongoncalves/laravel-rust-mixpanel-api",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
