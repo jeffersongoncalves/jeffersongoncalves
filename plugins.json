@@ -2662,7 +2662,13 @@
       "category": "auth-security"
     }
   ],
-  "laravelGo": [],
+  "laravelGo": [
+    {
+      "title": "Laravel Go Brazil Holidays",
+      "package": "jeffersongoncalves/laravel-go-brazil-holidays",
+      "category": "brazil"
+    }
+  ],
   "laravelZero": [
     {
       "title": "Laravel Zero Support",
