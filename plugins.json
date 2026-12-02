@@ -2645,6 +2645,11 @@
       "title": "Laravel Rust SavvyCal",
       "package": "jeffersongoncalves/laravel-rust-savvycal",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Segment",
+      "package": "jeffersongoncalves/laravel-rust-segment",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
