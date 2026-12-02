@@ -2670,6 +2670,11 @@
       "title": "Laravel Rust Teams",
       "package": "jeffersongoncalves/laravel-rust-teams",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Session Management",
+      "package": "jeffersongoncalves/laravel-rust-session-management",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
