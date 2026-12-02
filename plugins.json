@@ -2702,6 +2702,11 @@
       "title": "Laravel Go Trustpilot",
       "package": "jeffersongoncalves/laravel-go-trustpilot",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Snov",
+      "package": "jeffersongoncalves/laravel-go-snov",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
