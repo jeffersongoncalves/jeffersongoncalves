@@ -2490,6 +2490,11 @@
       "title": "Laravel Rust Autentique",
       "package": "jeffersongoncalves/laravel-rust-autentique",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Rust ZapSign",
+      "package": "jeffersongoncalves/laravel-rust-zapsign",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
