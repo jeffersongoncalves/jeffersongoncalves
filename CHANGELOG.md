@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust SSO Client
 - Add Laravel Rust Privacy
 - Add Laravel Rust Report Url
 - Add Laravel Rust Meta Ads
@@ -376,6 +377,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
