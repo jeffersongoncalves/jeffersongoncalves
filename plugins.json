@@ -2672,6 +2672,11 @@
       "title": "Laravel Go Discord Logger",
       "package": "jeffersongoncalves/laravel-go-discord-logger",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Security Headers",
+      "package": "jeffersongoncalves/laravel-go-security-headers",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
