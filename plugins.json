@@ -2495,6 +2495,11 @@
       "title": "Laravel Rust ZapSign",
       "package": "jeffersongoncalves/laravel-rust-zapsign",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Rust Github Readme",
+      "package": "jeffersongoncalves/laravel-rust-github-readme",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
