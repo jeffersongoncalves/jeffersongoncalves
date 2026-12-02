@@ -809,13 +809,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇧🇷 Brazil</b> (4)</summary>
+<summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust Autentique**](https://github.com/jeffersongoncalves/laravel-rust-autentique) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-autentique?style=flat-square) |
 | [**Laravel Rust Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) |
 | [**Laravel Rust CEP**](https://github.com/jeffersongoncalves/laravel-rust-cep) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cep/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cep?style=flat-square) |
+| [**Laravel Rust CNPJ**](https://github.com/jeffersongoncalves/laravel-rust-cnpj) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cnpj/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cnpj?style=flat-square) |
 | [**Laravel Rust ZapSign**](https://github.com/jeffersongoncalves/laravel-rust-zapsign) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-zapsign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-zapsign?style=flat-square) |
 
 </details>
