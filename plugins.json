@@ -2560,6 +2560,11 @@
       "title": "Laravel Rust Ssrf Guard",
       "package": "jeffersongoncalves/laravel-rust-ssrf-guard",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Visitor Fingerprint",
+      "package": "jeffersongoncalves/laravel-rust-visitor-fingerprint",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
