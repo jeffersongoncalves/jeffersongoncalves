@@ -2580,6 +2580,11 @@
       "title": "Laravel Rust Fake Cartoons",
       "package": "jeffersongoncalves/laravel-rust-fake-cartoons",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Google Ads",
+      "package": "jeffersongoncalves/laravel-rust-google-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
