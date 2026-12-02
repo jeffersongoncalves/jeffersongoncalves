@@ -2515,6 +2515,11 @@
       "title": "Laravel Rust Favicon Proxy",
       "package": "jeffersongoncalves/laravel-rust-favicon-proxy",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Centrifugo",
+      "package": "jeffersongoncalves/laravel-rust-centrifugo",
+      "category": "infra"
     }
   ],
   "laravelZero": [
