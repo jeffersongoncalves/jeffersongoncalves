@@ -2665,6 +2665,11 @@
       "title": "Laravel Rust Pwa Service Worker",
       "package": "jeffersongoncalves/laravel-rust-pwa-service-worker",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Teams",
+      "package": "jeffersongoncalves/laravel-rust-teams",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
