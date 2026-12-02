@@ -2620,6 +2620,11 @@
       "title": "Laravel Rust TikTok Ads",
       "package": "jeffersongoncalves/laravel-rust-tiktok-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust GA4",
+      "package": "jeffersongoncalves/laravel-rust-ga4",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
