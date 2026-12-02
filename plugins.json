@@ -2545,6 +2545,11 @@
       "title": "Laravel Rust Markdown",
       "package": "jeffersongoncalves/laravel-rust-markdown",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Markdown for Agents",
+      "package": "jeffersongoncalves/laravel-rust-markdown-for-agents",
+      "category": "content"
     }
   ],
   "laravelZero": [
