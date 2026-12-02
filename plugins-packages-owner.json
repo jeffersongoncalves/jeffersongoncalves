@@ -352,6 +352,7 @@
   "jeffersongoncalves/laravel-rust-html-sanitizer",
   "jeffersongoncalves/laravel-rust-locale-cookie",
   "jeffersongoncalves/laravel-rust-mailchimp",
+  "jeffersongoncalves/laravel-rust-markdown",
   "jeffersongoncalves/laravel-rust-mention-me",
   "jeffersongoncalves/laravel-rust-npm-readme",
   "jeffersongoncalves/laravel-rust-partnerstack",

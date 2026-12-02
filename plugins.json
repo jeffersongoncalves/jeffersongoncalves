@@ -2540,6 +2540,11 @@
       "title": "Laravel Rust Html Sanitizer",
       "package": "jeffersongoncalves/laravel-rust-html-sanitizer",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Markdown",
+      "package": "jeffersongoncalves/laravel-rust-markdown",
+      "category": "content"
     }
   ],
   "laravelZero": [
