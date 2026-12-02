@@ -2655,6 +2655,11 @@
       "title": "Laravel Rust Semrush",
       "package": "jeffersongoncalves/laravel-rust-semrush",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Webhook Signatures",
+      "package": "jeffersongoncalves/laravel-rust-webhook-signatures",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
