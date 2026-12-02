@@ -2595,6 +2595,11 @@
       "title": "Laravel Rust Report Url",
       "package": "jeffersongoncalves/laravel-rust-report-url",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Privacy",
+      "package": "jeffersongoncalves/laravel-rust-privacy",
+      "category": "privacy"
     }
   ],
   "laravelZero": [
