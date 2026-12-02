@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust npm Readme
 - Add Laravel Rust Github Readme
 - Add Laravel Rust ZapSign
 - Add Laravel Rust Autentique
@@ -356,6 +357,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
