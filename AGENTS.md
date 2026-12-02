@@ -431,6 +431,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Github Readme](https://github.com/jeffersongoncalves/laravel-rust-github-readme)
 - [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
 - [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
+- [Laravel Rust npm Readme](https://github.com/jeffersongoncalves/laravel-rust-npm-readme)
 - [Laravel Rust PartnerStack](https://github.com/jeffersongoncalves/laravel-rust-partnerstack)
 - [Laravel Rust Security Headers](https://github.com/jeffersongoncalves/laravel-rust-security-headers)
 - [Laravel Rust SendGrid](https://github.com/jeffersongoncalves/laravel-rust-sendgrid)
