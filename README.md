@@ -938,6 +938,24 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 
 </details>
 
+<details>
+<summary><b>🔐 Auth, SSO & Security</b> (1)</summary>
+
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-security-headers?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (1)</summary>
+
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
+
+</details>
+
 ---
 
 ## 🍰 CakePHP Packages
