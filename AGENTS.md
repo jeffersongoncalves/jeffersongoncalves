@@ -453,6 +453,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust PostHog](https://github.com/jeffersongoncalves/laravel-rust-posthog)
 - [Laravel Rust Postmark](https://github.com/jeffersongoncalves/laravel-rust-postmark)
 - [Laravel Rust Privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy)
+- [Laravel Rust Pwa Service Worker](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker)
 - [Laravel Rust Report Url](https://github.com/jeffersongoncalves/laravel-rust-report-url)
 - [Laravel Rust SavvyCal](https://github.com/jeffersongoncalves/laravel-rust-savvycal)
 - [Laravel Rust Security Headers](https://github.com/jeffersongoncalves/laravel-rust-security-headers)
