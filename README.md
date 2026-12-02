@@ -798,7 +798,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (6)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (7)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
@@ -807,6 +807,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Google Ads**](https://github.com/jeffersongoncalves/laravel-rust-google-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) |
 | [**Laravel Rust LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square) |
 | [**Laravel Rust Meta Ads**](https://github.com/jeffersongoncalves/laravel-rust-meta-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-meta-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square) |
+| [**Laravel Rust TikTok Ads**](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square) |
 | [**Laravel Rust Trustpilot**](https://github.com/jeffersongoncalves/laravel-rust-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) |
 
 </details>
