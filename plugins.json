@@ -2630,6 +2630,11 @@
       "title": "Laravel Rust Mixpanel API",
       "package": "jeffersongoncalves/laravel-rust-mixpanel-api",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust PostHog",
+      "package": "jeffersongoncalves/laravel-rust-posthog",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
