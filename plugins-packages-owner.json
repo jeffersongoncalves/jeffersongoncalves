@@ -349,6 +349,7 @@
   "jeffersongoncalves/laravel-rust-github-client",
   "jeffersongoncalves/laravel-rust-github-contributions",
   "jeffersongoncalves/laravel-rust-github-readme",
+  "jeffersongoncalves/laravel-rust-html-sanitizer",
   "jeffersongoncalves/laravel-rust-locale-cookie",
   "jeffersongoncalves/laravel-rust-mailchimp",
   "jeffersongoncalves/laravel-rust-mention-me",

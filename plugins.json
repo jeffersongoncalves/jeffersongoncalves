@@ -2535,6 +2535,11 @@
       "title": "Laravel Rust Github Contributions",
       "package": "jeffersongoncalves/laravel-rust-github-contributions",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Html Sanitizer",
+      "package": "jeffersongoncalves/laravel-rust-html-sanitizer",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
