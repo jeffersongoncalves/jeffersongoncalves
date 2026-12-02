@@ -786,12 +786,13 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category — click a group to expand it.
 
 <details>
-<summary><b>📊 Analytics & Tracking</b> (2)</summary>
+<summary><b>📊 Analytics & Tracking</b> (3)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
 | [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ga4?style=flat-square) |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) |
+| [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-posthog/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-posthog?style=flat-square) |
 
 </details>
 
