@@ -2615,6 +2615,11 @@
       "title": "Laravel Rust LinkedIn Ads",
       "package": "jeffersongoncalves/laravel-rust-linkedin-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust TikTok Ads",
+      "package": "jeffersongoncalves/laravel-rust-tiktok-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
