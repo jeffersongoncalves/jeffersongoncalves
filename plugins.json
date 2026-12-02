@@ -2692,6 +2692,11 @@
       "title": "Laravel Go Shopify",
       "package": "jeffersongoncalves/laravel-go-shopify",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go Trustpilot",
+      "package": "jeffersongoncalves/laravel-go-trustpilot",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
