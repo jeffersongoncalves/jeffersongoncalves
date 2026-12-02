@@ -2585,6 +2585,11 @@
       "title": "Laravel Rust Google Ads",
       "package": "jeffersongoncalves/laravel-rust-google-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Meta Ads",
+      "package": "jeffersongoncalves/laravel-rust-meta-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
