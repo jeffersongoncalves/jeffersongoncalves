@@ -2550,6 +2550,11 @@
       "title": "Laravel Rust Markdown for Agents",
       "package": "jeffersongoncalves/laravel-rust-markdown-for-agents",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Page Cache",
+      "package": "jeffersongoncalves/laravel-rust-page-cache",
+      "category": "infra"
     }
   ],
   "laravelZero": [
