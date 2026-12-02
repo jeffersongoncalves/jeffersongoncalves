@@ -2520,6 +2520,11 @@
       "title": "Laravel Rust Centrifugo",
       "package": "jeffersongoncalves/laravel-rust-centrifugo",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust Locale Cookie",
+      "package": "jeffersongoncalves/laravel-rust-locale-cookie",
+      "category": "content"
     }
   ],
   "laravelZero": [
