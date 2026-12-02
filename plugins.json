@@ -2510,6 +2510,11 @@
       "title": "Laravel Rust Topic Normalizer",
       "package": "jeffersongoncalves/laravel-rust-topic-normalizer",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Favicon Proxy",
+      "package": "jeffersongoncalves/laravel-rust-favicon-proxy",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
