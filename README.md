@@ -885,7 +885,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (4)</summary>
+<summary><b>🔗 Integrations & Automation</b> (5)</summary>
 
 | Crate | Tests | Stars |
 |:------|:-----:|:-----:|
@@ -893,6 +893,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Github Contributions**](https://github.com/jeffersongoncalves/laravel-rust-github-contributions) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) |
 | [**Laravel Rust Github Readme**](https://github.com/jeffersongoncalves/laravel-rust-github-readme) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) |
 | [**Laravel Rust npm Readme**](https://github.com/jeffersongoncalves/laravel-rust-npm-readme) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) |
+| [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
 
 </details>
 
