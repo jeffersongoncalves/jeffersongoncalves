@@ -2505,6 +2505,11 @@
       "title": "Laravel Rust npm Readme",
       "package": "jeffersongoncalves/laravel-rust-npm-readme",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Topic Normalizer",
+      "package": "jeffersongoncalves/laravel-rust-topic-normalizer",
+      "category": "content"
     }
   ],
   "laravelZero": [
