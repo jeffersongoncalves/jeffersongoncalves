@@ -2500,6 +2500,11 @@
       "title": "Laravel Rust Github Readme",
       "package": "jeffersongoncalves/laravel-rust-github-readme",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust npm Readme",
+      "package": "jeffersongoncalves/laravel-rust-npm-readme",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
