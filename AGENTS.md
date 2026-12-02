@@ -446,6 +446,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Markdown for Agents](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents)
 - [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
 - [Laravel Rust Meta Ads](https://github.com/jeffersongoncalves/laravel-rust-meta-ads)
+- [Laravel Rust Mixpanel API](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api)
 - [Laravel Rust npm Readme](https://github.com/jeffersongoncalves/laravel-rust-npm-readme)
 - [Laravel Rust Page Cache](https://github.com/jeffersongoncalves/laravel-rust-page-cache)
 - [Laravel Rust PartnerStack](https://github.com/jeffersongoncalves/laravel-rust-partnerstack)
