@@ -481,6 +481,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
 - [Laravel Go Security Headers](https://github.com/jeffersongoncalves/laravel-go-security-headers)
 - [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)
+- [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
 
 ## Laravel Zero Packages
 

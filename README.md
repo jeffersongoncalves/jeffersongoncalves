@@ -932,6 +932,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
 <details>
+<summary><b>🎯 Ads, SEO & Reviews</b> (1)</summary>
+
+| Package | Tests | Stars |
+|:--------|:-----:|:-----:|
+| [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (1)</summary>
 
 | Package | Tests | Stars |
