@@ -2570,6 +2570,11 @@
       "title": "Laravel Rust CEP",
       "package": "jeffersongoncalves/laravel-rust-cep",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Rust CNPJ",
+      "package": "jeffersongoncalves/laravel-rust-cnpj",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
