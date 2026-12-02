@@ -2660,6 +2660,11 @@
       "title": "Laravel Rust Webhook Signatures",
       "package": "jeffersongoncalves/laravel-rust-webhook-signatures",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Pwa Service Worker",
+      "package": "jeffersongoncalves/laravel-rust-pwa-service-worker",
+      "category": "devtools"
     }
   ],
   "laravelGo": [

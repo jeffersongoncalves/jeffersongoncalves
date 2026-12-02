@@ -372,6 +372,7 @@
   "jeffersongoncalves/laravel-rust-posthog",
   "jeffersongoncalves/laravel-rust-postmark",
   "jeffersongoncalves/laravel-rust-privacy",
+  "jeffersongoncalves/laravel-rust-pwa-service-worker",
   "jeffersongoncalves/laravel-rust-report-url",
   "jeffersongoncalves/laravel-rust-savvycal",
   "jeffersongoncalves/laravel-rust-security-headers",
