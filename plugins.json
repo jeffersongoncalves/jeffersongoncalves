@@ -2667,6 +2667,11 @@
       "title": "Laravel Go Brazil Holidays",
       "package": "jeffersongoncalves/laravel-go-brazil-holidays",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Go Discord Logger",
+      "package": "jeffersongoncalves/laravel-go-discord-logger",
+      "category": "infra"
     }
   ],
   "laravelZero": [
