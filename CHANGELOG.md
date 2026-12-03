@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Filament Review Rateable
 - Show release badge for Laravel for Rust and Go packages
 - Add Laravel Go SendGrid
 - Add Laravel Rust LGPD Vendors
