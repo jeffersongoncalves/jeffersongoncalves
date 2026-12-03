@@ -2675,6 +2675,11 @@
       "title": "Laravel Rust Session Management",
       "package": "jeffersongoncalves/laravel-rust-session-management",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust LGPD Vendors",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-vendors",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
