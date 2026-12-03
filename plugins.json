@@ -2688,6 +2688,11 @@
       "title": "Laravel Rust LGPD Vendors",
       "package": "jeffersongoncalves/laravel-rust-lgpd-vendors",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust Image Cache",
+      "package": "jeffersongoncalves/laravel-rust-image-cache",
+      "category": "infra"
     }
   ],
   "laravelGo": [
