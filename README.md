@@ -351,11 +351,12 @@ Plugins I created and maintain for the **Filament** ecosystem, grouped by catego
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (2)</summary>
+<summary><b>🔗 Integrations & Automation</b> (3)</summary>
 
 | Plugin | Downloads | Stars | Compatibility |
 |:-------|:---------:|:-----:|:-------------:|
 | [**Filament Check Whois Widget**](https://github.com/jeffersongoncalves/filament-check-whois-widget) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-check-whois-widget.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-check-whois-widget?style=flat-square) | v3 · v4 · v5 |
+| [**Filament Review Rateable**](https://github.com/jeffersongoncalves/filament-review-rateable) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-review-rateable.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-review-rateable?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Webhooks**](https://github.com/jeffersongoncalves/filament-webhooks) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-webhooks.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-webhooks?style=flat-square) | v3 · v4 · v5 |
 
 </details>

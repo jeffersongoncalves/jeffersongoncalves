@@ -164,6 +164,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Filament Quebec Vendors](https://github.com/jeffersongoncalves/filament-quebec-vendors)
 - [Filament Queue Management](https://github.com/jeffersongoncalves/filament-queue-management)
 - [Filament Refresh Sidebar](https://github.com/jeffersongoncalves/filament-refresh-sidebar)
+- [Filament Review Rateable](https://github.com/jeffersongoncalves/filament-review-rateable)
 - [Filament SAML2](https://github.com/jeffersongoncalves/filament-saml2)
 - [Filament Satis](https://github.com/jeffersongoncalves/filament-satis)
 - [Filament Saved Filter](https://github.com/jeffersongoncalves/filament-saved-filter)
