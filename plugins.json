@@ -2730,6 +2730,11 @@
       "title": "Laravel Go SendGrid",
       "package": "jeffersongoncalves/laravel-go-sendgrid",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go DataForSEO",
+      "package": "jeffersongoncalves/laravel-go-dataforseo",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
