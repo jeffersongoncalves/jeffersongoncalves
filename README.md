@@ -788,150 +788,150 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 <details>
 <summary><b>📊 Analytics & Tracking</b> (4)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ga4?style=flat-square) |
-| [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) |
-| [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-posthog/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-posthog?style=flat-square) |
-| [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-segment/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-segment?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ga4?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ga4?style=flat-square) |
+| [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) |
+| [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-posthog?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-posthog/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-posthog?style=flat-square) |
+| [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-segment?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-segment/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-segment?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>📣 Marketing, CRM & Email</b> (5)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Customer.io**](https://github.com/jeffersongoncalves/laravel-rust-customer-io) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) |
-| [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
-| [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
-| [**Laravel Rust SendGrid**](https://github.com/jeffersongoncalves/laravel-rust-sendgrid) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) |
-| [**Laravel Rust Snov**](https://github.com/jeffersongoncalves/laravel-rust-snov) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-snov?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Customer.io**](https://github.com/jeffersongoncalves/laravel-rust-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) |
+| [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
+| [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
+| [**Laravel Rust SendGrid**](https://github.com/jeffersongoncalves/laravel-rust-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) |
+| [**Laravel Rust Snov**](https://github.com/jeffersongoncalves/laravel-rust-snov) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-snov?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-snov?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🎯 Ads, SEO & Reviews</b> (8)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust DataForSEO**](https://github.com/jeffersongoncalves/laravel-rust-dataforseo) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) |
-| [**Laravel Rust G2**](https://github.com/jeffersongoncalves/laravel-rust-g2) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-g2/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-g2?style=flat-square) |
-| [**Laravel Rust Google Ads**](https://github.com/jeffersongoncalves/laravel-rust-google-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) |
-| [**Laravel Rust LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square) |
-| [**Laravel Rust Meta Ads**](https://github.com/jeffersongoncalves/laravel-rust-meta-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-meta-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square) |
-| [**Laravel Rust Semrush**](https://github.com/jeffersongoncalves/laravel-rust-semrush) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-semrush/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-semrush?style=flat-square) |
-| [**Laravel Rust TikTok Ads**](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square) |
-| [**Laravel Rust Trustpilot**](https://github.com/jeffersongoncalves/laravel-rust-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust DataForSEO**](https://github.com/jeffersongoncalves/laravel-rust-dataforseo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) |
+| [**Laravel Rust G2**](https://github.com/jeffersongoncalves/laravel-rust-g2) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-g2?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-g2/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-g2?style=flat-square) |
+| [**Laravel Rust Google Ads**](https://github.com/jeffersongoncalves/laravel-rust-google-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) |
+| [**Laravel Rust LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square) |
+| [**Laravel Rust Meta Ads**](https://github.com/jeffersongoncalves/laravel-rust-meta-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-meta-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square) |
+| [**Laravel Rust Semrush**](https://github.com/jeffersongoncalves/laravel-rust-semrush) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-semrush?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-semrush/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-semrush?style=flat-square) |
+| [**Laravel Rust TikTok Ads**](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square) |
+| [**Laravel Rust Trustpilot**](https://github.com/jeffersongoncalves/laravel-rust-trustpilot) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-trustpilot?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🛡️ Privacy & Consent</b> (1)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Privacy**](https://github.com/jeffersongoncalves/laravel-rust-privacy) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-privacy?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Privacy**](https://github.com/jeffersongoncalves/laravel-rust-privacy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-privacy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-privacy?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (1)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Autentique**](https://github.com/jeffersongoncalves/laravel-rust-autentique) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-autentique?style=flat-square) |
-| [**Laravel Rust Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) |
-| [**Laravel Rust CEP**](https://github.com/jeffersongoncalves/laravel-rust-cep) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cep/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cep?style=flat-square) |
-| [**Laravel Rust CNPJ**](https://github.com/jeffersongoncalves/laravel-rust-cnpj) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cnpj/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cnpj?style=flat-square) |
-| [**Laravel Rust ZapSign**](https://github.com/jeffersongoncalves/laravel-rust-zapsign) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-zapsign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-zapsign?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Autentique**](https://github.com/jeffersongoncalves/laravel-rust-autentique) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-autentique?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-autentique?style=flat-square) |
+| [**Laravel Rust Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brazil-holidays?style=flat-square) |
+| [**Laravel Rust CEP**](https://github.com/jeffersongoncalves/laravel-rust-cep) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cep?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cep/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cep?style=flat-square) |
+| [**Laravel Rust CNPJ**](https://github.com/jeffersongoncalves/laravel-rust-cnpj) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cnpj?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cnpj/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-cnpj?style=flat-square) |
+| [**Laravel Rust ZapSign**](https://github.com/jeffersongoncalves/laravel-rust-zapsign) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-zapsign?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-zapsign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-zapsign?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🔐 Auth, SSO & Security</b> (9)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) |
-| [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) |
-| [**Laravel Rust Session Management**](https://github.com/jeffersongoncalves/laravel-rust-session-management) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-session-management/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-session-management?style=flat-square) |
-| [**Laravel Rust SSO Client**](https://github.com/jeffersongoncalves/laravel-rust-sso-client) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sso-client?style=flat-square) |
-| [**Laravel Rust SSO Server**](https://github.com/jeffersongoncalves/laravel-rust-sso-server) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-server/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sso-server?style=flat-square) |
-| [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square) |
-| [**Laravel Rust Teams**](https://github.com/jeffersongoncalves/laravel-rust-teams) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-teams/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-teams?style=flat-square) |
-| [**Laravel Rust Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square) |
-| [**Laravel Rust Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webhook-signatures/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-webhook-signatures?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) |
+| [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) |
+| [**Laravel Rust Session Management**](https://github.com/jeffersongoncalves/laravel-rust-session-management) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-session-management?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-session-management/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-session-management?style=flat-square) |
+| [**Laravel Rust SSO Client**](https://github.com/jeffersongoncalves/laravel-rust-sso-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sso-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sso-client?style=flat-square) |
+| [**Laravel Rust SSO Server**](https://github.com/jeffersongoncalves/laravel-rust-sso-server) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sso-server?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-server/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sso-server?style=flat-square) |
+| [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square) |
+| [**Laravel Rust Teams**](https://github.com/jeffersongoncalves/laravel-rust-teams) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-teams?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-teams/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-teams?style=flat-square) |
+| [**Laravel Rust Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-visitor-fingerprint?style=flat-square) |
+| [**Laravel Rust Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webhook-signatures?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webhook-signatures/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-webhook-signatures?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>💳 Payments, Commerce & Affiliates</b> (4)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Mention Me**](https://github.com/jeffersongoncalves/laravel-rust-mention-me) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) |
-| [**Laravel Rust PartnerStack**](https://github.com/jeffersongoncalves/laravel-rust-partnerstack) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) |
-| [**Laravel Rust Shopify**](https://github.com/jeffersongoncalves/laravel-rust-shopify) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-shopify?style=flat-square) |
-| [**Laravel Rust Tolt**](https://github.com/jeffersongoncalves/laravel-rust-tolt) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tolt?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Mention Me**](https://github.com/jeffersongoncalves/laravel-rust-mention-me) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) |
+| [**Laravel Rust PartnerStack**](https://github.com/jeffersongoncalves/laravel-rust-partnerstack) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) |
+| [**Laravel Rust Shopify**](https://github.com/jeffersongoncalves/laravel-rust-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-shopify?style=flat-square) |
+| [**Laravel Rust Tolt**](https://github.com/jeffersongoncalves/laravel-rust-tolt) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tolt?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tolt?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>📝 Content & Localization</b> (4)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) |
-| [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown?style=flat-square) |
-| [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown-for-agents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square) |
-| [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) |
+| [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown?style=flat-square) |
+| [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown-for-agents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square) |
+| [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-topic-normalizer?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🔗 Integrations & Automation</b> (5)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Github Client**](https://github.com/jeffersongoncalves/laravel-rust-github-client) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-client?style=flat-square) |
-| [**Laravel Rust Github Contributions**](https://github.com/jeffersongoncalves/laravel-rust-github-contributions) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) |
-| [**Laravel Rust Github Readme**](https://github.com/jeffersongoncalves/laravel-rust-github-readme) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) |
-| [**Laravel Rust npm Readme**](https://github.com/jeffersongoncalves/laravel-rust-npm-readme) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) |
-| [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Github Client**](https://github.com/jeffersongoncalves/laravel-rust-github-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-client?style=flat-square) |
+| [**Laravel Rust Github Contributions**](https://github.com/jeffersongoncalves/laravel-rust-github-contributions) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) |
+| [**Laravel Rust Github Readme**](https://github.com/jeffersongoncalves/laravel-rust-github-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) |
+| [**Laravel Rust npm Readme**](https://github.com/jeffersongoncalves/laravel-rust-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) |
+| [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>⚙️ Infrastructure, Queues & Logging</b> (4)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Centrifugo**](https://github.com/jeffersongoncalves/laravel-rust-centrifugo) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-centrifugo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square) |
-| [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) |
-| [**Laravel Rust Page Cache**](https://github.com/jeffersongoncalves/laravel-rust-page-cache) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-page-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-page-cache?style=flat-square) |
-| [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Centrifugo**](https://github.com/jeffersongoncalves/laravel-rust-centrifugo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-centrifugo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square) |
+| [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) |
+| [**Laravel Rust Page Cache**](https://github.com/jeffersongoncalves/laravel-rust-page-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-page-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-page-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-page-cache?style=flat-square) |
+| [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🧰 Developer Tools & Utilities</b> (4)</summary>
 
-| Crate | Tests | Stars |
-|:------|:-----:|:-----:|
-| [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) |
-| [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
-| [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) |
-| [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-report-url?style=flat-square) |
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) |
+| [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
+| [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) |
+| [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-report-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-report-url?style=flat-square) |
 
 </details>
 
@@ -944,55 +944,55 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 <details>
 <summary><b>📣 Marketing, CRM & Email</b> (2)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) |
-| [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-snov?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) |
+| [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-snov?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-snov?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🎯 Ads, SEO & Reviews</b> (1)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🇧🇷 Brazil</b> (1)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>🔐 Auth, SSO & Security</b> (1)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-security-headers?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-security-headers?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-security-headers?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>💳 Payments, Commerce & Affiliates</b> (1)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
 
 </details>
 
 <details>
 <summary><b>⚙️ Infrastructure, Queues & Logging</b> (1)</summary>
 
-| Package | Tests | Stars |
-|:--------|:-----:|:-----:|
-| [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
 
 </details>
 

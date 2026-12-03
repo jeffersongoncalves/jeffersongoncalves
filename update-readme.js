@@ -57,10 +57,10 @@ function generateLaravelRow(item) {
     return `| [**${item.title}**](https://github.com/${item.package})${owner} | ![Version](https://img.shields.io/packagist/v/${item.package}.svg?style=flat-square) | ![Downloads](https://img.shields.io/packagist/dt/${item.package}.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/${item.package}?style=flat-square) |\n`;
 }
 
-// Laravel for Rust crates and Laravel for Go packages live on GitHub only: tests status + stars.
+// Laravel for Rust crates and Laravel for Go packages live on GitHub only: release + tests status + stars.
 function generateLaravelRustRow(item) {
     const owner = isOwned(item.package) ? '' : ' Contribution';
-    return `| [**${item.title}**](https://github.com/${item.package})${owner} | ![Tests](https://img.shields.io/github/actions/workflow/status/${item.package}/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/${item.package}?style=flat-square) |\n`;
+    return `| [**${item.title}**](https://github.com/${item.package})${owner} | ![Release](https://img.shields.io/github/v/release/${item.package}?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/${item.package}/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/${item.package}?style=flat-square) |\n`;
 }
 
 function generateCakephpRow(item) {
@@ -162,9 +162,9 @@ const startkitFeatured = sorted(plugins.startkit.featured).map(generateStartkitR
 const filamentPlugins = groupedTables(plugins.filament.plugins, filamentHeader, generateFilamentRow);
 const filamentCollaborator = plugins.filament.collaborator.slice().sort(byRepoName).map(generateFilamentRow).join('');
 const laravelList = groupedTables(plugins.laravel, laravelHeader, generateLaravelRow);
-const laravelRustHeader = '| Crate | Tests | Stars |\n|:------|:-----:|:-----:|';
+const laravelRustHeader = '| Crate | Release | Tests | Stars |\n|:------|:-------:|:-----:|:-----:|';
 const laravelRustList = groupedTables(plugins.laravelRust, laravelRustHeader, generateLaravelRustRow);
-const laravelGoHeader = '| Package | Tests | Stars |\n|:--------|:-----:|:-----:|';
+const laravelGoHeader = '| Package | Release | Tests | Stars |\n|:--------|:-------:|:-----:|:-----:|';
 const laravelGoList = groupedTables(plugins.laravelGo, laravelGoHeader, generateLaravelRustRow);
 const laravelZeroList = sorted(plugins.laravelZero).map(generateStartkitRow).join('');
 const cliList = sorted(plugins.cli).map(generateStartkitRow).join('');
