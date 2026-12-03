@@ -2712,6 +2712,11 @@
       "title": "Laravel Go Snov",
       "package": "jeffersongoncalves/laravel-go-snov",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go SendGrid",
+      "package": "jeffersongoncalves/laravel-go-sendgrid",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
