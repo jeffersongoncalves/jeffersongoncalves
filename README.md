@@ -836,6 +836,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (1)</summary>
+
+| Crate | Tests | Stars |
+|:------|:-----:|:-----:|
+| [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Crate | Tests | Stars |
