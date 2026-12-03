@@ -913,12 +913,13 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>⚙️ Infrastructure, Queues & Logging</b> (4)</summary>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust Centrifugo**](https://github.com/jeffersongoncalves/laravel-rust-centrifugo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-centrifugo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square) |
 | [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-discord-logger?style=flat-square) |
+| [**Laravel Rust Image Cache**](https://github.com/jeffersongoncalves/laravel-rust-image-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-image-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-image-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-image-cache?style=flat-square) |
 | [**Laravel Rust Page Cache**](https://github.com/jeffersongoncalves/laravel-rust-page-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-page-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-page-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-page-cache?style=flat-square) |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-telegram-logger?style=flat-square) |
 
