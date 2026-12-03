@@ -954,10 +954,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (1)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (2)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go DataForSEO**](https://github.com/jeffersongoncalves/laravel-go-dataforseo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-dataforseo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-dataforseo?style=flat-square) |
 | [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) |
 
 </details>
