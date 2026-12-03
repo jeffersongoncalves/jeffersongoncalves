@@ -1314,6 +1314,14 @@
         "v4": true,
         "v5": true,
         "category": "quebec"
+      },
+      {
+        "title": "Filament Review Rateable",
+        "package": "jeffersongoncalves/filament-review-rateable",
+        "category": "integrations",
+        "v3": true,
+        "v4": true,
+        "v5": true
       }
     ],
     "collaborator": [
