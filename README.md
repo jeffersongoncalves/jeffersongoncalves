@@ -927,7 +927,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (4)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -935,6 +935,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
 | [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) |
 | [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-report-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-report-url?style=flat-square) |
+| [**Laravel Rust Saved Filter**](https://github.com/jeffersongoncalves/laravel-rust-saved-filter) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-saved-filter/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square) |
 
 </details>
 
