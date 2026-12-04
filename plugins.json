@@ -2750,6 +2750,11 @@
       "title": "Laravel Go Mailchimp",
       "package": "jeffersongoncalves/laravel-go-mailchimp",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Mention Me",
+      "package": "jeffersongoncalves/laravel-go-mention-me",
+      "category": "commerce"
     }
   ],
   "laravelZero": [

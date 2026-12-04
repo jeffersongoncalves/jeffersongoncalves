@@ -259,6 +259,7 @@
   "jeffersongoncalves/laravel-go-dataforseo",
   "jeffersongoncalves/laravel-go-discord-logger",
   "jeffersongoncalves/laravel-go-mailchimp",
+  "jeffersongoncalves/laravel-go-mention-me",
   "jeffersongoncalves/laravel-go-security-headers",
   "jeffersongoncalves/laravel-go-sendgrid",
   "jeffersongoncalves/laravel-go-shopify",
