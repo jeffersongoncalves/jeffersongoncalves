@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **520+ repositories** and still counting
+- ⚡ Fun fact: I've published **530+ repositories** and still counting
 
 ---
 
@@ -788,12 +788,13 @@ Reusable packages for the **Laravel** framework, built to solve problems I hit i
 Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category — click a group to expand it.
 
 <details>
-<summary><b>📊 Analytics & Tracking</b> (4)</summary>
+<summary><b>📊 Analytics & Tracking</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ga4?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ga4?style=flat-square) |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mixpanel-api?style=flat-square) |
+| [**Laravel Rust Page Visits**](https://github.com/jeffersongoncalves/laravel-rust-page-visits) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-page-visits?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-page-visits/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-page-visits?style=flat-square) |
 | [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-posthog?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-posthog/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-posthog?style=flat-square) |
 | [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-segment?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-segment/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-segment?style=flat-square) |
 
