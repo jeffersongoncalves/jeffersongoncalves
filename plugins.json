@@ -2716,6 +2716,11 @@
       "title": "Laravel Rust Page Visits",
       "package": "jeffersongoncalves/laravel-rust-page-visits",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Created By",
+      "package": "jeffersongoncalves/laravel-rust-created-by",
+      "category": "devtools"
     }
   ],
   "laravelGo": [

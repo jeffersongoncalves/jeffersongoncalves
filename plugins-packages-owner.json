@@ -357,6 +357,7 @@
   "jeffersongoncalves/laravel-rust-centrifugo",
   "jeffersongoncalves/laravel-rust-cep",
   "jeffersongoncalves/laravel-rust-cnpj",
+  "jeffersongoncalves/laravel-rust-created-by",
   "jeffersongoncalves/laravel-rust-customer-io",
   "jeffersongoncalves/laravel-rust-dataforseo",
   "jeffersongoncalves/laravel-rust-discord-logger",
