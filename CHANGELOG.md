@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Service Desk
 - Add Laravel Go Telegram Logger
 - Add Laravel Go Customer.io
 - Add Laravel Rust Help Desk
@@ -417,6 +418,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
