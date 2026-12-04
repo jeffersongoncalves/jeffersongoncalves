@@ -983,10 +983,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇧🇷 Brazil</b> (1)</summary>
+<summary><b>🇧🇷 Brazil</b> (2)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-autentique?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-autentique?style=flat-square) |
 | [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) |
 
 </details>
