@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust User
 - Add Laravel Rust Service Desk
 - Add Laravel Go Telegram Logger
 - Add Laravel Go Customer.io
