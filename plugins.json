@@ -2698,6 +2698,11 @@
       "title": "Laravel Rust Translation Manager",
       "package": "jeffersongoncalves/laravel-rust-translation-manager",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Saved Filter",
+      "package": "jeffersongoncalves/laravel-rust-saved-filter",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
