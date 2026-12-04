@@ -2693,6 +2693,11 @@
       "title": "Laravel Rust Image Cache",
       "package": "jeffersongoncalves/laravel-rust-image-cache",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust Translation Manager",
+      "package": "jeffersongoncalves/laravel-rust-translation-manager",
+      "category": "content"
     }
   ],
   "laravelGo": [
