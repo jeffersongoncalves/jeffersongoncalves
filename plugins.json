@@ -2793,6 +2793,11 @@
       "title": "Laravel Go G2",
       "package": "jeffersongoncalves/laravel-go-g2",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Customer.io",
+      "package": "jeffersongoncalves/laravel-go-customer-io",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
