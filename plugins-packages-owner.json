@@ -413,6 +413,7 @@
   "jeffersongoncalves/laravel-rust-topic-normalizer",
   "jeffersongoncalves/laravel-rust-translation-manager",
   "jeffersongoncalves/laravel-rust-trustpilot",
+  "jeffersongoncalves/laravel-rust-user",
   "jeffersongoncalves/laravel-rust-visitor-fingerprint",
   "jeffersongoncalves/laravel-rust-webhook-signatures",
   "jeffersongoncalves/laravel-rust-zapsign",
