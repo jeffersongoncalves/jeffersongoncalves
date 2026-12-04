@@ -2736,6 +2736,11 @@
       "title": "Laravel Rust User",
       "package": "jeffersongoncalves/laravel-rust-user",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Admin",
+      "package": "jeffersongoncalves/laravel-rust-admin",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
