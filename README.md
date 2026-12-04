@@ -890,11 +890,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>💬 Support & Help Desk</b> (1)</summary>
+<summary><b>💬 Support & Help Desk</b> (2)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust Help Desk**](https://github.com/jeffersongoncalves/laravel-rust-help-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-help-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-help-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-help-desk?style=flat-square) |
+| [**Laravel Rust Service Desk**](https://github.com/jeffersongoncalves/laravel-rust-service-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-service-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-service-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-service-desk?style=flat-square) |
 
 </details>
 
