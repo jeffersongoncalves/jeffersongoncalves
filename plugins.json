@@ -2813,6 +2813,11 @@
       "title": "Laravel Go Telegram Logger",
       "package": "jeffersongoncalves/laravel-go-telegram-logger",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Autentique",
+      "package": "jeffersongoncalves/laravel-go-autentique",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
