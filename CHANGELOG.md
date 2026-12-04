@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Filament Domternal Editor Field
 - Add Laravel Go Mention Me
 - Add Laravel Rust Saved Filter
 - Add Laravel Go Mailchimp
@@ -408,6 +409,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
