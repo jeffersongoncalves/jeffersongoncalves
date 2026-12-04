@@ -485,6 +485,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
 - [Laravel Go DataForSEO](https://github.com/jeffersongoncalves/laravel-go-dataforseo)
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
+- [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)
 - [Laravel Go Security Headers](https://github.com/jeffersongoncalves/laravel-go-security-headers)
 - [Laravel Go SendGrid](https://github.com/jeffersongoncalves/laravel-go-sendgrid)
 - [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)

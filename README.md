@@ -945,10 +945,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (2)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) |
 | [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) |
 | [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-snov?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-snov?style=flat-square) |
 
