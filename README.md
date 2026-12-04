@@ -385,7 +385,7 @@ Plugins I created and maintain for the **Filament** ecosystem, grouped by catego
 | [**Filament Barcode Field**](https://github.com/jeffersongoncalves/filament-barcode-field) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-barcode-field.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-barcode-field?style=flat-square) | v3 · v4 · v5 |
 | [**Filament BladeWind**](https://github.com/jeffersongoncalves/filament-bladewind) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-bladewind.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-bladewind?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Carve**](https://github.com/jeffersongoncalves/filament-carve) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-carve.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-carve?style=flat-square) | v3 · v4 · v5 |
-| [**Filament Domternal Editor Field**](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-domternal-editor-field.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-domternal-editor-field?style=flat-square) |  |
+| [**Filament Domternal Editor Field**](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-domternal-editor-field.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-domternal-editor-field?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Editorial Theme**](https://github.com/jeffersongoncalves/filament-editorial-theme) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-editorial-theme.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-editorial-theme?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Flux**](https://github.com/jeffersongoncalves/filament-flux) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-flux.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-flux?style=flat-square) | v5 |
 | [**Filament Flux Pro**](https://github.com/jeffersongoncalves/filament-flux-pro) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-flux-pro.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-flux-pro?style=flat-square) | v5 |
@@ -986,11 +986,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>💳 Payments, Commerce & Affiliates</b> (2)</summary>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Mention Me**](https://github.com/jeffersongoncalves/laravel-go-mention-me) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mention-me?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mention-me?style=flat-square) |
+| [**Laravel Go PartnerStack**](https://github.com/jeffersongoncalves/laravel-go-partnerstack) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-partnerstack?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-partnerstack?style=flat-square) |
 | [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
 
 </details>
