@@ -929,10 +929,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (5)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (6)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Created By**](https://github.com/jeffersongoncalves/laravel-rust-created-by) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-created-by?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-created-by/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-created-by?style=flat-square) |
 | [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square) |
 | [**Laravel Rust Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square) |
 | [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) |
