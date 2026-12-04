@@ -474,6 +474,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust TikTok Ads](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads)
 - [Laravel Rust Tolt](https://github.com/jeffersongoncalves/laravel-rust-tolt)
 - [Laravel Rust Topic Normalizer](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer)
+- [Laravel Rust Translation Manager](https://github.com/jeffersongoncalves/laravel-rust-translation-manager)
 - [Laravel Rust Trustpilot](https://github.com/jeffersongoncalves/laravel-rust-trustpilot)
 - [Laravel Rust Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint)
 - [Laravel Rust Webhook Signatures](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures)
