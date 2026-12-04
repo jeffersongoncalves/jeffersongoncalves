@@ -2726,6 +2726,11 @@
       "title": "Laravel Rust Help Desk",
       "package": "jeffersongoncalves/laravel-rust-help-desk",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Service Desk",
+      "package": "jeffersongoncalves/laravel-rust-service-desk",
+      "category": "support"
     }
   ],
   "laravelGo": [
