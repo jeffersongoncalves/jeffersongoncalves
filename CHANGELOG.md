@@ -103,6 +103,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Telegram Logger
 - Add Laravel Go Customer.io
 - Add Laravel Rust Help Desk
 - Add Laravel Go G2
@@ -416,6 +417,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
