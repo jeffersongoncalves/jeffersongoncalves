@@ -2798,6 +2798,11 @@
       "title": "Laravel Go Customer.io",
       "package": "jeffersongoncalves/laravel-go-customer-io",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Telegram Logger",
+      "package": "jeffersongoncalves/laravel-go-telegram-logger",
+      "category": "infra"
     }
   ],
   "laravelZero": [
