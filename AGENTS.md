@@ -488,6 +488,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## Laravel for Go Packages
 
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
+- [Laravel Go Customer.io](https://github.com/jeffersongoncalves/laravel-go-customer-io)
 - [Laravel Go DataForSEO](https://github.com/jeffersongoncalves/laravel-go-dataforseo)
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
 - [Laravel Go G2](https://github.com/jeffersongoncalves/laravel-go-g2)
