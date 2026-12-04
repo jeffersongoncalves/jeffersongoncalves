@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **530+ repositories** and still counting
+- ⚡ Fun fact: I've published **540+ repositories** and still counting
 
 ---
 
@@ -861,10 +861,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (10)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (11)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Admin**](https://github.com/jeffersongoncalves/laravel-rust-admin) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-admin?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-admin/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-admin?style=flat-square) |
 | [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-html-sanitizer?style=flat-square) |
 | [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-security-headers?style=flat-square) |
 | [**Laravel Rust Session Management**](https://github.com/jeffersongoncalves/laravel-rust-session-management) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-session-management?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-session-management/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-session-management?style=flat-square) |
