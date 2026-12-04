@@ -2773,6 +2773,11 @@
       "title": "Laravel Go PartnerStack",
       "package": "jeffersongoncalves/laravel-go-partnerstack",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go Tolt",
+      "package": "jeffersongoncalves/laravel-go-tolt",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
