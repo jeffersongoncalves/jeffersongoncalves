@@ -2721,6 +2721,11 @@
       "title": "Laravel Rust Created By",
       "package": "jeffersongoncalves/laravel-rust-created-by",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Help Desk",
+      "package": "jeffersongoncalves/laravel-rust-help-desk",
+      "category": "support"
     }
   ],
   "laravelGo": [
