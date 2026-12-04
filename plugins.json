@@ -2823,6 +2823,11 @@
       "title": "Laravel Go Autentique",
       "package": "jeffersongoncalves/laravel-go-autentique",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Go ZapSign",
+      "package": "jeffersongoncalves/laravel-go-zapsign",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
