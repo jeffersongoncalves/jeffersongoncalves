@@ -90,6 +90,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Filament Crisp](https://github.com/jeffersongoncalves/filament-crisp)
 - [Filament Discord Logger](https://github.com/jeffersongoncalves/filament-discord-logger)
 - [Filament Documentation](https://github.com/jeffersongoncalves/filament-documentation)
+- [Filament Domternal Editor Field](https://github.com/jeffersongoncalves/filament-domternal-editor-field)
 - [Filament Editorial Theme](https://github.com/jeffersongoncalves/filament-editorial-theme)
 - [Filament FAQ](https://github.com/jeffersongoncalves/filament-faq)
 - [Filament Fathom](https://github.com/jeffersongoncalves/filament-fathom)

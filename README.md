@@ -26,7 +26,7 @@
 
 I'm a **Full Stack PHP Developer** from **Assis, SP, Brazil** with over **19 years** of hands-on experience building robust platforms, managing server infrastructures, and crafting scalable solutions for businesses of all sizes.
 
-My passion lives in the **open source** world — I actively maintain **140+ Filament plugins** and **200+ Laravel packages** used by thousands of developers worldwide. I believe great software should be accessible to everyone.
+My passion lives in the **open source** world — I actively maintain **150+ Filament plugins** and **200+ Laravel packages** used by thousands of developers worldwide. I believe great software should be accessible to everyone.
 
 - 🔭 Currently focused on the **TALL Stack** (Tailwind, Alpine.js, Livewire, Laravel)
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
@@ -376,7 +376,7 @@ Plugins I created and maintain for the **Filament** ecosystem, grouped by catego
 </details>
 
 <details>
-<summary><b>🎨 UI, Fields & Themes</b> (19)</summary>
+<summary><b>🎨 UI, Fields & Themes</b> (20)</summary>
 
 | Plugin | Downloads | Stars | Compatibility |
 |:-------|:---------:|:-----:|:-------------:|
@@ -385,6 +385,7 @@ Plugins I created and maintain for the **Filament** ecosystem, grouped by catego
 | [**Filament Barcode Field**](https://github.com/jeffersongoncalves/filament-barcode-field) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-barcode-field.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-barcode-field?style=flat-square) | v3 · v4 · v5 |
 | [**Filament BladeWind**](https://github.com/jeffersongoncalves/filament-bladewind) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-bladewind.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-bladewind?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Carve**](https://github.com/jeffersongoncalves/filament-carve) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-carve.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-carve?style=flat-square) | v3 · v4 · v5 |
+| [**Filament Domternal Editor Field**](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-domternal-editor-field.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-domternal-editor-field?style=flat-square) |  |
 | [**Filament Editorial Theme**](https://github.com/jeffersongoncalves/filament-editorial-theme) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-editorial-theme.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-editorial-theme?style=flat-square) | v3 · v4 · v5 |
 | [**Filament Flux**](https://github.com/jeffersongoncalves/filament-flux) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-flux.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-flux?style=flat-square) | v5 |
 | [**Filament Flux Pro**](https://github.com/jeffersongoncalves/filament-flux-pro) | ![Downloads](https://img.shields.io/packagist/dt/jeffersongoncalves/filament-flux-pro.svg?style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/filament-flux-pro?style=flat-square) | v5 |
