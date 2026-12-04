@@ -2783,6 +2783,11 @@
       "title": "Laravel Go Tolt",
       "package": "jeffersongoncalves/laravel-go-tolt",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go G2",
+      "package": "jeffersongoncalves/laravel-go-g2",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
