@@ -426,6 +426,8 @@ All notable changes to this project will be documented in this file.
 
 - Update README_plugin.md
 - Update README with latest starter kits from template
+- Update README_plugin.md
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
