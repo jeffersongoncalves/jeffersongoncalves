@@ -60,6 +60,10 @@ My passion lives in the **open source** world — I actively maintain **[FILAMEN
 ## 📊 GitHub Stats
 
 <div align="center">
+  <img src="https://stats.jeffersongoncalves.dev.br/api/metrics?theme=tokyonight&hide_border=true&bg_color=0D1117&hide_langs=HTML" />
+</div>
+
+<div align="center">
   <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/stats?theme=tokyonight&hide_border=true&bg_color=0D1117" />
   <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/top-langs?theme=tokyonight&hide_border=true&bg_color=0D1117&layout=compact&langs_count=8&hide=html" />
 </div>
@@ -70,19 +74,6 @@ My passion lives in the **open source** world — I actively maintain **[FILAMEN
 
 <div align="center">
   <img src="https://stats.jeffersongoncalves.dev.br/api/trophies?theme=tokyonight&no_frame=true&no_bg=true&column=7" />
-</div>
-
-<div align="center">
-  <img src="https://stats.jeffersongoncalves.dev.br/api/metrics?theme=tokyonight&hide_border=true&bg_color=0D1117&hide_langs=HTML" />
-</div>
-
-<div align="center">
-  <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/dev-score?theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/monthly-chart?theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
-
-<div align="center">
-  <img src="https://stats.jeffersongoncalves.dev.br/api/activity-graph?theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div>
 
 ---
