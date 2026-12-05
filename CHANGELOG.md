@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add metrics, dev score, monthly chart and activity graph cards
 - Add Laravel Go ZapSign
 - Add Laravel Rust Admin
 - Add Laravel Go Autentique
@@ -423,6 +424,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
