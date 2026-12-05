@@ -72,6 +72,19 @@ My passion lives in the **open source** world — I actively maintain **[FILAMEN
   <img src="https://stats.jeffersongoncalves.dev.br/api/trophies?theme=tokyonight&no_frame=true&no_bg=true&column=7" />
 </div>
 
+<div align="center">
+  <img src="https://stats.jeffersongoncalves.dev.br/api/metrics?theme=tokyonight&hide_border=true&bg_color=0D1117&hide_langs=HTML" />
+</div>
+
+<div align="center">
+  <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/dev-score?theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="180em" src="https://stats.jeffersongoncalves.dev.br/api/monthly-chart?theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
+
+<div align="center">
+  <img src="https://stats.jeffersongoncalves.dev.br/api/activity-graph?theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
+
 ---
 
 ## 🚀 Filakit — Open Source Starter Kits for Laravel
