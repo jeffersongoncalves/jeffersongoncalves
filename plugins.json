@@ -2776,6 +2776,11 @@
       "title": "Laravel Rust Scanner Guard Traefik",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-traefik",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard Cloudflare",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard-cloudflare",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [

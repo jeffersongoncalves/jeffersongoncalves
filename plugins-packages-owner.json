@@ -402,6 +402,7 @@
   "jeffersongoncalves/laravel-rust-scanner-guard",
   "jeffersongoncalves/laravel-rust-scanner-guard-apache",
   "jeffersongoncalves/laravel-rust-scanner-guard-caddy",
+  "jeffersongoncalves/laravel-rust-scanner-guard-cloudflare",
   "jeffersongoncalves/laravel-rust-scanner-guard-haproxy",
   "jeffersongoncalves/laravel-rust-scanner-guard-nginx",
   "jeffersongoncalves/laravel-rust-scanner-guard-traefik",
