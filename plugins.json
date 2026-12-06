@@ -2898,6 +2898,11 @@
       "title": "Laravel Go Scanner Guard Apache",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-apache",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard Caddy",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-caddy",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
