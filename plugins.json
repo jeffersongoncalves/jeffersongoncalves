@@ -2766,6 +2766,11 @@
       "title": "Laravel Rust Scanner Guard Caddy",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-caddy",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard HAProxy",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard-haproxy",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
