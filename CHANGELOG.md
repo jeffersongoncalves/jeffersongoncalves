@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Scanner Guard HAProxy
 - Add Laravel Go Scanner Guard Caddy
 - Add Laravel Go Scanner Guard Apache
 - Add Laravel Go Scanner Guard nginx
@@ -440,6 +441,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
