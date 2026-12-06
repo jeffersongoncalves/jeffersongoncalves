@@ -2756,6 +2756,11 @@
       "title": "Laravel Rust Scanner Guard nginx",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-nginx",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard Apache",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard-apache",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
