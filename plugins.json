@@ -2893,6 +2893,11 @@
       "title": "Laravel Go Scanner Guard nginx",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-nginx",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard Apache",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-apache",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
