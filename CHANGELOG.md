@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Ip Reputation
 - Add metrics, dev score, monthly chart and activity graph cards
 - Add Laravel Go ZapSign
 - Add Laravel Rust Admin
@@ -409,6 +410,7 @@ All notable changes to this project will be documented in this file.
 
 ### Miscellaneous Tasks
 
+- Run lint-staged through pnpm exec in the pre-commit hook
 - **deps-dev:** Bump lint-staged
 - **deps-dev:** Bump lint-staged in the actions-deps group
 - **deps-dev:** Bump lint-staged in the actions-deps group
@@ -424,6 +426,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README_plugin.md
 - Update README with latest starter kits from template
 - Update README_plugin.md
