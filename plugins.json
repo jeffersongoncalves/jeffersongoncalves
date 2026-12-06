@@ -2746,6 +2746,11 @@
       "title": "Laravel Rust IP Reputation",
       "package": "jeffersongoncalves/laravel-rust-ip-reputation",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
