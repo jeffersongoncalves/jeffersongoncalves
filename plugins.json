@@ -2908,6 +2908,11 @@
       "title": "Laravel Go Scanner Guard HAProxy",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-haproxy",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard Traefik",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-traefik",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [

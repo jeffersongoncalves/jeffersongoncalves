@@ -271,6 +271,7 @@
   "jeffersongoncalves/laravel-go-scanner-guard-caddy",
   "jeffersongoncalves/laravel-go-scanner-guard-haproxy",
   "jeffersongoncalves/laravel-go-scanner-guard-nginx",
+  "jeffersongoncalves/laravel-go-scanner-guard-traefik",
   "jeffersongoncalves/laravel-go-security-headers",
   "jeffersongoncalves/laravel-go-sendgrid",
   "jeffersongoncalves/laravel-go-shopify",
