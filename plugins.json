@@ -2913,6 +2913,11 @@
       "title": "Laravel Go Scanner Guard Traefik",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-traefik",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard Cloudflare",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-cloudflare",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
