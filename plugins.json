@@ -2873,6 +2873,11 @@
       "title": "Laravel Go ZapSign",
       "package": "jeffersongoncalves/laravel-go-zapsign",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Go Visitor Fingerprint",
+      "package": "jeffersongoncalves/laravel-go-visitor-fingerprint",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
