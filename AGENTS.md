@@ -515,6 +515,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Telegram Logger](https://github.com/jeffersongoncalves/laravel-go-telegram-logger)
 - [Laravel Go Tolt](https://github.com/jeffersongoncalves/laravel-go-tolt)
 - [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
+- [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
 - [Laravel Go ZapSign](https://github.com/jeffersongoncalves/laravel-go-zapsign)
 
 ## Laravel Zero Packages

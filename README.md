@@ -1003,11 +1003,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (1)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (2)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-security-headers?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-security-headers?style=flat-square) |
+| [**Laravel Go Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square) |
 
 </details>
 
