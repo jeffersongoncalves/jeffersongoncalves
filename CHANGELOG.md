@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Visitor Fingerprint
 - Add Laravel Rust Scanner Guard AWS WAF
 - Add Laravel Rust Scanner Guard Cloudflare
 - Add Laravel Rust Scanner Guard Traefik
@@ -434,6 +435,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
