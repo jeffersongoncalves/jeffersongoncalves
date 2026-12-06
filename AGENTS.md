@@ -511,6 +511,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
 - [Laravel Go Scanner Guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard)
 - [Laravel Go Scanner Guard Apache](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache)
+- [Laravel Go Scanner Guard Caddy](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy)
 - [Laravel Go Scanner Guard nginx](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx)
 - [Laravel Go Security Headers](https://github.com/jeffersongoncalves/laravel-go-security-headers)
 - [Laravel Go SendGrid](https://github.com/jeffersongoncalves/laravel-go-sendgrid)
