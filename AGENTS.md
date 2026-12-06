@@ -469,6 +469,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Scanner Guard](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard)
 - [Laravel Rust Scanner Guard Apache](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache)
 - [Laravel Rust Scanner Guard Caddy](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-caddy)
+- [Laravel Rust Scanner Guard Cloudflare](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare)
 - [Laravel Rust Scanner Guard HAProxy](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-haproxy)
 - [Laravel Rust Scanner Guard nginx](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-nginx)
 - [Laravel Rust Scanner Guard Traefik](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik)
