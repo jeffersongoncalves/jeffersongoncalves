@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Scanner Guard HAProxy
 - Add Laravel Rust Scanner Guard Caddy
 - Add Laravel Rust Scanner Guard Apache
 - Add Laravel Rust Scanner Guard nginx
@@ -430,6 +431,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
