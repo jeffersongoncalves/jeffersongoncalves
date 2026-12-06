@@ -2741,6 +2741,11 @@
       "title": "Laravel Rust Admin",
       "package": "jeffersongoncalves/laravel-rust-admin",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust IP Reputation",
+      "package": "jeffersongoncalves/laravel-rust-ip-reputation",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
