@@ -2761,6 +2761,11 @@
       "title": "Laravel Rust Scanner Guard Apache",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-apache",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard Caddy",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard-caddy",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
