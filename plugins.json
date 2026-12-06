@@ -2918,6 +2918,11 @@
       "title": "Laravel Go Scanner Guard Cloudflare",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-cloudflare",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard AWS WAF",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-aws-waf",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
