@@ -466,6 +466,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Report Url](https://github.com/jeffersongoncalves/laravel-rust-report-url)
 - [Laravel Rust Saved Filter](https://github.com/jeffersongoncalves/laravel-rust-saved-filter)
 - [Laravel Rust SavvyCal](https://github.com/jeffersongoncalves/laravel-rust-savvycal)
+- [Laravel Rust Scanner Guard](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard)
 - [Laravel Rust Security Headers](https://github.com/jeffersongoncalves/laravel-rust-security-headers)
 - [Laravel Rust Segment](https://github.com/jeffersongoncalves/laravel-rust-segment)
 - [Laravel Rust Semrush](https://github.com/jeffersongoncalves/laravel-rust-semrush)
