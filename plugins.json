@@ -2903,6 +2903,11 @@
       "title": "Laravel Go Scanner Guard Caddy",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-caddy",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Scanner Guard HAProxy",
+      "package": "jeffersongoncalves/laravel-go-scanner-guard-haproxy",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [

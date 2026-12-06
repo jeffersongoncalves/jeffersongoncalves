@@ -269,6 +269,7 @@
   "jeffersongoncalves/laravel-go-scanner-guard",
   "jeffersongoncalves/laravel-go-scanner-guard-apache",
   "jeffersongoncalves/laravel-go-scanner-guard-caddy",
+  "jeffersongoncalves/laravel-go-scanner-guard-haproxy",
   "jeffersongoncalves/laravel-go-scanner-guard-nginx",
   "jeffersongoncalves/laravel-go-security-headers",
   "jeffersongoncalves/laravel-go-sendgrid",
