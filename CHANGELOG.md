@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Scanner Guard AWS WAF
 - Add Laravel Go Scanner Guard Cloudflare
 - Add Laravel Go Scanner Guard Traefik
 - Add Laravel Go Scanner Guard HAProxy
@@ -443,6 +444,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
