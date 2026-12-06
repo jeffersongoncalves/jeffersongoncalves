@@ -2878,6 +2878,11 @@
       "title": "Laravel Go Visitor Fingerprint",
       "package": "jeffersongoncalves/laravel-go-visitor-fingerprint",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go IP Reputation",
+      "package": "jeffersongoncalves/laravel-go-ip-reputation",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
