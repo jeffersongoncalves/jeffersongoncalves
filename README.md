@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **540+ repositories** and still counting
+- ⚡ Fun fact: I've published **550+ repositories** and still counting
 
 ---
 
@@ -860,7 +860,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (19)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (20)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -869,6 +869,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust IP Reputation**](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ip-reputation?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ip-reputation/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ip-reputation?style=flat-square) |
 | [**Laravel Rust Scanner Guard**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard?style=flat-square) |
 | [**Laravel Rust Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-apache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-apache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard-apache?style=flat-square) |
+| [**Laravel Rust Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard-aws-waf?style=flat-square) |
 | [**Laravel Rust Scanner Guard Caddy**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-caddy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-caddy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-caddy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard-caddy?style=flat-square) |
 | [**Laravel Rust Scanner Guard Cloudflare**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare?style=flat-square) |
 | [**Laravel Rust Scanner Guard HAProxy**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-haproxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-scanner-guard-haproxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-scanner-guard-haproxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-scanner-guard-haproxy?style=flat-square) |
