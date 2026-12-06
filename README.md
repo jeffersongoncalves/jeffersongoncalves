@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **550+ repositories** and still counting
+- ⚡ Fun fact: I've published **560+ repositories** and still counting
 
 ---
 
@@ -1003,13 +1003,14 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (10)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (11)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ip-reputation?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ip-reputation/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ip-reputation?style=flat-square) |
 | [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard?style=flat-square) |
 | [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-apache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square) |
+| [**Laravel Go Scanner Guard AWS WAF**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-aws-waf?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-aws-waf/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-aws-waf?style=flat-square) |
 | [**Laravel Go Scanner Guard Caddy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-caddy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-caddy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-caddy?style=flat-square) |
 | [**Laravel Go Scanner Guard Cloudflare**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-cloudflare) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-cloudflare?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-cloudflare/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-cloudflare?style=flat-square) |
 | [**Laravel Go Scanner Guard HAProxy**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-haproxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-haproxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-haproxy?style=flat-square) |
