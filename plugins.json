@@ -2781,6 +2781,11 @@
       "title": "Laravel Rust Scanner Guard Cloudflare",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-cloudflare",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Scanner Guard AWS WAF",
+      "package": "jeffersongoncalves/laravel-rust-scanner-guard-aws-waf",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
