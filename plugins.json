@@ -3593,6 +3593,11 @@
       "title": "Laravel Go Dub",
       "package": "jeffersongoncalves/laravel-go-dub",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Pwa Service Worker",
+      "package": "jeffersongoncalves/laravel-go-pwa-service-worker",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
