@@ -4003,6 +4003,11 @@
       "title": "Laravel Go US Privacy Assessments",
       "package": "jeffersongoncalves/laravel-go-us-privacy-assessments",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Go WhatsApp Widget",
+      "package": "jeffersongoncalves/laravel-go-whatsapp-widget",
+      "category": "support"
     }
   ],
   "laravelZero": [
