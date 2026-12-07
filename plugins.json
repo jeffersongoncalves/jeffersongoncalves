@@ -3003,6 +3003,11 @@
       "title": "Laravel Go Locale Cookie",
       "package": "jeffersongoncalves/laravel-go-locale-cookie",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Github Client",
+      "package": "jeffersongoncalves/laravel-go-github-client",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
