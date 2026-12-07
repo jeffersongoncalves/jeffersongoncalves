@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Quebec Audit Log
 - Add Laravel Go Quebec Retention
 - Add Laravel Go Quebec Requests
 - Add Laravel Go Quebec Consent
@@ -648,6 +649,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
