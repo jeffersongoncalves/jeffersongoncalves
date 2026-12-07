@@ -3778,6 +3778,11 @@
       "title": "Laravel Go Stripe",
       "package": "jeffersongoncalves/laravel-go-stripe",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go Typeform",
+      "package": "jeffersongoncalves/laravel-go-typeform",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
