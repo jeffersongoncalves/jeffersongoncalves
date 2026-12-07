@@ -3186,6 +3186,11 @@
       "title": "Laravel Rust Quebec Audit Log",
       "package": "jeffersongoncalves/laravel-rust-quebec-audit-log",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Incidents",
+      "package": "jeffersongoncalves/laravel-rust-quebec-incidents",
+      "category": "quebec"
     }
   ],
   "laravelGo": [

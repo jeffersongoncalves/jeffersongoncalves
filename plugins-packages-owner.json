@@ -513,6 +513,7 @@
   "jeffersongoncalves/laravel-rust-quebec",
   "jeffersongoncalves/laravel-rust-quebec-audit-log",
   "jeffersongoncalves/laravel-rust-quebec-consent",
+  "jeffersongoncalves/laravel-rust-quebec-incidents",
   "jeffersongoncalves/laravel-rust-quebec-requests",
   "jeffersongoncalves/laravel-rust-quebec-retention",
   "jeffersongoncalves/laravel-rust-queue-management",
