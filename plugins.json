@@ -3103,6 +3103,11 @@
       "title": "Laravel Go Created By",
       "package": "jeffersongoncalves/laravel-go-created-by",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Fake Cartoons",
+      "package": "jeffersongoncalves/laravel-go-fake-cartoons",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
