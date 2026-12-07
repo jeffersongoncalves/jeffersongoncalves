@@ -2851,6 +2851,11 @@
       "title": "Laravel Rust Queue Worker",
       "package": "jeffersongoncalves/laravel-rust-queue-worker",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust ActiveCampaign",
+      "package": "jeffersongoncalves/laravel-rust-activecampaign",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
