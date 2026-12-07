@@ -3211,6 +3211,21 @@
       "title": "Laravel Rust Quebec Minors",
       "package": "jeffersongoncalves/laravel-rust-quebec-minors",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Instantly",
+      "package": "jeffersongoncalves/laravel-rust-instantly",
+      "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust LGPD Takedown",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-takedown",
+      "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust Queue Consumer",
+      "package": "jeffersongoncalves/laravel-rust-queue-consumer",
+      "category": "infra"
     }
   ],
   "laravelGo": [
@@ -4028,6 +4043,16 @@
       "title": "Laravel Go Mail Editor",
       "package": "jeffersongoncalves/laravel-go-mail-editor",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Page Visits",
+      "package": "jeffersongoncalves/laravel-go-page-visits",
+      "category": "analytics"
+    },
+    {
+      "title": "Laravel Go PostHog",
+      "package": "jeffersongoncalves/laravel-go-posthog",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
