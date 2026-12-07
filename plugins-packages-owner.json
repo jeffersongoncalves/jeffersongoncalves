@@ -445,6 +445,7 @@
   "jeffersongoncalves/laravel-rust-g2",
   "jeffersongoncalves/laravel-rust-ga4",
   "jeffersongoncalves/laravel-rust-gdpr",
+  "jeffersongoncalves/laravel-rust-gdpr-audit-log",
   "jeffersongoncalves/laravel-rust-gdpr-consent",
   "jeffersongoncalves/laravel-rust-gdpr-dsar",
   "jeffersongoncalves/laravel-rust-gdpr-retention",
