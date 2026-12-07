@@ -2841,6 +2841,11 @@
       "title": "Laravel Rust Auto Translate",
       "package": "jeffersongoncalves/laravel-rust-auto-translate",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Short URL",
+      "package": "jeffersongoncalves/laravel-rust-short-url",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
@@ -3063,6 +3068,11 @@
       "title": "Laravel Go Image Cache",
       "package": "jeffersongoncalves/laravel-go-image-cache",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Page Visits",
+      "package": "jeffersongoncalves/laravel-go-page-visits",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
