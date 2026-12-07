@@ -3021,6 +3021,11 @@
       "title": "Laravel Rust Favicon",
       "package": "jeffersongoncalves/laravel-rust-favicon",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Pwa Favicon",
+      "package": "jeffersongoncalves/laravel-rust-pwa-favicon",
+      "category": "devtools"
     }
   ],
   "laravelGo": [

@@ -488,6 +488,7 @@
   "jeffersongoncalves/laravel-rust-posthog",
   "jeffersongoncalves/laravel-rust-postmark",
   "jeffersongoncalves/laravel-rust-privacy",
+  "jeffersongoncalves/laravel-rust-pwa-favicon",
   "jeffersongoncalves/laravel-rust-pwa-service-worker",
   "jeffersongoncalves/laravel-rust-queue-management",
   "jeffersongoncalves/laravel-rust-queue-worker",
