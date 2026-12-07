@@ -3183,6 +3183,11 @@
       "title": "Laravel Go Postmark",
       "package": "jeffersongoncalves/laravel-go-postmark",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go SavvyCal",
+      "package": "jeffersongoncalves/laravel-go-savvycal",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
