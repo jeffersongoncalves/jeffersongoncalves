@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **710+ repositories** and still counting
+- ⚡ Fun fact: I've published **720+ repositories** and still counting
 
 ---
 
@@ -1098,7 +1098,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (14)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (15)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1112,6 +1112,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Customer.io**](https://github.com/jeffersongoncalves/laravel-go-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-customer-io?style=flat-square) |
 | [**Laravel Go Dub**](https://github.com/jeffersongoncalves/laravel-go-dub) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-dub?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-dub/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-dub?style=flat-square) |
 | [**Laravel Go Hunter**](https://github.com/jeffersongoncalves/laravel-go-hunter) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-hunter?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-hunter/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-hunter?style=flat-square) |
+| [**Laravel Go Instantly**](https://github.com/jeffersongoncalves/laravel-go-instantly) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-instantly?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-instantly/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-instantly?style=flat-square) |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) |
 | [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-postmark?style=flat-square) |
 | [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) |
