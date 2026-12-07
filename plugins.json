@@ -2981,6 +2981,11 @@
       "title": "Laravel Rust Typeform",
       "package": "jeffersongoncalves/laravel-rust-typeform",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Webflow",
+      "package": "jeffersongoncalves/laravel-rust-webflow",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
