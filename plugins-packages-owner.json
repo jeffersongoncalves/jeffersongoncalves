@@ -451,6 +451,7 @@
   "jeffersongoncalves/laravel-rust-gdpr-dsar",
   "jeffersongoncalves/laravel-rust-gdpr-records",
   "jeffersongoncalves/laravel-rust-gdpr-retention",
+  "jeffersongoncalves/laravel-rust-gdpr-vendors",
   "jeffersongoncalves/laravel-rust-github-client",
   "jeffersongoncalves/laravel-rust-github-contributions",
   "jeffersongoncalves/laravel-rust-github-readme",
