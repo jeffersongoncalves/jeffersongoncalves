@@ -3698,6 +3698,11 @@
       "title": "Laravel Go Queue Worker",
       "package": "jeffersongoncalves/laravel-go-queue-worker",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Google Search Console",
+      "package": "jeffersongoncalves/laravel-go-google-search-console",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
