@@ -3798,6 +3798,11 @@
       "title": "Laravel Go WooCommerce",
       "package": "jeffersongoncalves/laravel-go-woocommerce",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go WordPress",
+      "package": "jeffersongoncalves/laravel-go-wordpress",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
