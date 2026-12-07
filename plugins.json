@@ -2923,6 +2923,11 @@
       "title": "Laravel Go Scanner Guard AWS WAF",
       "package": "jeffersongoncalves/laravel-go-scanner-guard-aws-waf",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Translation Manager",
+      "package": "jeffersongoncalves/laravel-go-translation-manager",
+      "category": "content"
     }
   ],
   "laravelZero": [
