@@ -3978,6 +3978,11 @@
       "title": "Laravel Go US Privacy Vendors",
       "package": "jeffersongoncalves/laravel-go-us-privacy-vendors",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Go US Privacy Notices",
+      "package": "jeffersongoncalves/laravel-go-us-privacy-notices",
+      "category": "us-privacy"
     }
   ],
   "laravelZero": [
