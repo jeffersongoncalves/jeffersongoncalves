@@ -1218,12 +1218,13 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚜️ Privacy — Quebec Law 25</b> (2)</summary>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Quebec**](https://github.com/jeffersongoncalves/laravel-go-quebec) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec?style=flat-square) |
 | [**Laravel Go Quebec Consent**](https://github.com/jeffersongoncalves/laravel-go-quebec-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square) |
+| [**Laravel Go Quebec Requests**](https://github.com/jeffersongoncalves/laravel-go-quebec-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square) |
 
 </details>
 
