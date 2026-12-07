@@ -3888,6 +3888,11 @@
       "title": "Laravel Go CCPA Requests",
       "package": "jeffersongoncalves/laravel-go-ccpa-requests",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Retention",
+      "package": "jeffersongoncalves/laravel-go-ccpa-retention",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
