@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Quebec Consent
 - Add Laravel Go CCPA Notices
 - Add Laravel Go CCPA Minors
 - Add Laravel Go CCPA Vendors
@@ -645,6 +646,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
