@@ -3213,6 +3213,11 @@
       "title": "Laravel Go Semrush",
       "package": "jeffersongoncalves/laravel-go-semrush",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Webhook Signatures",
+      "package": "jeffersongoncalves/laravel-go-webhook-signatures",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
