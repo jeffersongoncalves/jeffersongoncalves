@@ -538,6 +538,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Resend](https://github.com/jeffersongoncalves/laravel-rust-resend)
 - [Laravel Rust Rewardful](https://github.com/jeffersongoncalves/laravel-rust-rewardful)
 - [Laravel Rust Salesforce](https://github.com/jeffersongoncalves/laravel-rust-salesforce)
+- [Laravel Rust SAML2](https://github.com/jeffersongoncalves/laravel-rust-saml2)
 - [Laravel Rust Saved Filter](https://github.com/jeffersongoncalves/laravel-rust-saved-filter)
 - [Laravel Rust SavvyCal](https://github.com/jeffersongoncalves/laravel-rust-savvycal)
 - [Laravel Rust Scanner Guard](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard)
