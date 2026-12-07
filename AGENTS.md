@@ -426,6 +426,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [Laravel Rust Admin](https://github.com/jeffersongoncalves/laravel-rust-admin)
 - [Laravel Rust Autentique](https://github.com/jeffersongoncalves/laravel-rust-autentique)
+- [Laravel Rust Auto Translate](https://github.com/jeffersongoncalves/laravel-rust-auto-translate)
 - [Laravel Rust Brazil Holidays](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays)
 - [Laravel Rust Centrifugo](https://github.com/jeffersongoncalves/laravel-rust-centrifugo)
 - [Laravel Rust CEP](https://github.com/jeffersongoncalves/laravel-rust-cep)

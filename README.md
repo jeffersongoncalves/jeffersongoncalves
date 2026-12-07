@@ -919,10 +919,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📝 Content & Localization</b> (5)</summary>
+<summary><b>📝 Content & Localization</b> (6)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Auto Translate**](https://github.com/jeffersongoncalves/laravel-rust-auto-translate) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-auto-translate?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-auto-translate/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-auto-translate?style=flat-square) |
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square) |
 | [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown?style=flat-square) |
 | [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-markdown-for-agents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-markdown-for-agents?style=flat-square) |
