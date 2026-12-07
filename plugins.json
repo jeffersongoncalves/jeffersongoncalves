@@ -3258,6 +3258,11 @@
       "title": "Laravel Go Adobe Analytics",
       "package": "jeffersongoncalves/laravel-go-adobe-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Service Desk",
+      "package": "jeffersongoncalves/laravel-go-service-desk",
+      "category": "support"
     }
   ],
   "laravelZero": [
