@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **610+ repositories** and still counting
+- ⚡ Fun fact: I've published **620+ repositories** and still counting
 
 ---
 
@@ -801,7 +801,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (12)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (13)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -813,6 +813,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Clearbit**](https://github.com/jeffersongoncalves/laravel-rust-clearbit) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-clearbit?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-clearbit/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-clearbit?style=flat-square) |
 | [**Laravel Rust ConvertKit**](https://github.com/jeffersongoncalves/laravel-rust-convertkit) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-convertkit?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-convertkit/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-convertkit?style=flat-square) |
 | [**Laravel Rust Customer.io**](https://github.com/jeffersongoncalves/laravel-rust-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) |
+| [**Laravel Rust Dub**](https://github.com/jeffersongoncalves/laravel-rust-dub) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-dub?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dub/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dub?style=flat-square) |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
 | [**Laravel Rust SendGrid**](https://github.com/jeffersongoncalves/laravel-rust-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) |
