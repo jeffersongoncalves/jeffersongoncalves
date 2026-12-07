@@ -3693,6 +3693,11 @@
       "title": "Laravel Go Queue Consumer",
       "package": "jeffersongoncalves/laravel-go-queue-consumer",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Queue Worker",
+      "package": "jeffersongoncalves/laravel-go-queue-worker",
+      "category": "infra"
     }
   ],
   "laravelZero": [
