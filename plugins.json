@@ -3653,6 +3653,11 @@
       "title": "Laravel Go LGPD Incidents",
       "package": "jeffersongoncalves/laravel-go-lgpd-incidents",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Records",
+      "package": "jeffersongoncalves/laravel-go-lgpd-records",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
