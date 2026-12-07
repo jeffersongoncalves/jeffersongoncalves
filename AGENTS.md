@@ -618,6 +618,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Html Sanitizer](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer)
 - [Laravel Go Image Cache](https://github.com/jeffersongoncalves/laravel-go-image-cache)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
+- [Laravel Go LGPD](https://github.com/jeffersongoncalves/laravel-go-lgpd)
 - [Laravel Go LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads)
 - [Laravel Go Locale Cookie](https://github.com/jeffersongoncalves/laravel-go-locale-cookie)
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)

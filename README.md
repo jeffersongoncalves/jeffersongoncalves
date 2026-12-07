@@ -1145,6 +1145,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go LGPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
