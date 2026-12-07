@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **620+ repositories** and still counting
+- ⚡ Fun fact: I've published **630+ repositories** and still counting
 
 ---
 
@@ -1010,11 +1010,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (7)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (8)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go ActiveCampaign**](https://github.com/jeffersongoncalves/laravel-go-activecampaign) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-activecampaign?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-activecampaign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-activecampaign?style=flat-square) |
+| [**Laravel Go Apollo**](https://github.com/jeffersongoncalves/laravel-go-apollo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-apollo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-apollo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-apollo?style=flat-square) |
 | [**Laravel Go Beehiiv**](https://github.com/jeffersongoncalves/laravel-go-beehiiv) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-beehiiv?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-beehiiv/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-beehiiv?style=flat-square) |
 | [**Laravel Go Customer.io**](https://github.com/jeffersongoncalves/laravel-go-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-customer-io?style=flat-square) |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) |
