@@ -3658,6 +3658,11 @@
       "title": "Laravel Go LGPD Records",
       "package": "jeffersongoncalves/laravel-go-lgpd-records",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Vendors",
+      "package": "jeffersongoncalves/laravel-go-lgpd-vendors",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
