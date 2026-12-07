@@ -1235,7 +1235,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚙️ Infrastructure, Queues & Logging</b> (5)</summary>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (6)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1243,6 +1243,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
 | [**Laravel Go Image Cache**](https://github.com/jeffersongoncalves/laravel-go-image-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-image-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-image-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-image-cache?style=flat-square) |
 | [**Laravel Go Page Cache**](https://github.com/jeffersongoncalves/laravel-go-page-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-page-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-page-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-page-cache?style=flat-square) |
+| [**Laravel Go Queue Management**](https://github.com/jeffersongoncalves/laravel-go-queue-management) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-queue-management?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-queue-management/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-queue-management?style=flat-square) |
 | [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) |
 
 </details>
