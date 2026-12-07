@@ -1007,10 +1007,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (5)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (6)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go ActiveCampaign**](https://github.com/jeffersongoncalves/laravel-go-activecampaign) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-activecampaign?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-activecampaign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-activecampaign?style=flat-square) |
 | [**Laravel Go Customer.io**](https://github.com/jeffersongoncalves/laravel-go-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-customer-io?style=flat-square) |
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) |
 | [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-postmark?style=flat-square) |
