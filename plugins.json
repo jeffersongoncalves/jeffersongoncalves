@@ -2931,6 +2931,11 @@
       "title": "Laravel Rust Keywords Everywhere",
       "package": "jeffersongoncalves/laravel-rust-keywords-everywhere",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Klaviyo",
+      "package": "jeffersongoncalves/laravel-rust-klaviyo",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
