@@ -531,6 +531,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Snov](https://github.com/jeffersongoncalves/laravel-go-snov)
 - [Laravel Go Telegram Logger](https://github.com/jeffersongoncalves/laravel-go-telegram-logger)
 - [Laravel Go Tolt](https://github.com/jeffersongoncalves/laravel-go-tolt)
+- [Laravel Go Topic Normalizer](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer)
 - [Laravel Go Translation Manager](https://github.com/jeffersongoncalves/laravel-go-translation-manager)
 - [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
