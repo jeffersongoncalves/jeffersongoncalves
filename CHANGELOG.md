@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Google Search Console
 - Add Laravel Go Queue Worker
 - Add Laravel Go Queue Consumer
 - Add Laravel Go Short URL
@@ -601,6 +602,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
