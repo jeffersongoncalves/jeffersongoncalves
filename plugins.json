@@ -2836,11 +2836,6 @@
       "title": "Laravel Rust LGPD Minors",
       "package": "jeffersongoncalves/laravel-rust-lgpd-minors",
       "category": "lgpd"
-    },
-    {
-      "title": "Laravel Rust LGPD Takedown",
-      "package": "jeffersongoncalves/laravel-rust-lgpd-takedown",
-      "category": "lgpd"
     }
   ],
   "laravelGo": [
