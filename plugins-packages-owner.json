@@ -349,6 +349,7 @@
   "jeffersongoncalves/laravel-go-pwa-favicon",
   "jeffersongoncalves/laravel-go-pwa-service-worker",
   "jeffersongoncalves/laravel-go-quebec",
+  "jeffersongoncalves/laravel-go-quebec-consent",
   "jeffersongoncalves/laravel-go-queue-consumer",
   "jeffersongoncalves/laravel-go-queue-management",
   "jeffersongoncalves/laravel-go-queue-worker",

@@ -3918,6 +3918,11 @@
       "title": "Laravel Go CCPA Notices",
       "package": "jeffersongoncalves/laravel-go-ccpa-notices",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go Quebec Consent",
+      "package": "jeffersongoncalves/laravel-go-quebec-consent",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
