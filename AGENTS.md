@@ -541,6 +541,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Markdown](https://github.com/jeffersongoncalves/laravel-go-markdown)
 - [Laravel Go Markdown for Agents](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents)
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
+- [Laravel Go Meta Ads](https://github.com/jeffersongoncalves/laravel-go-meta-ads)
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
 - [Laravel Go Page Cache](https://github.com/jeffersongoncalves/laravel-go-page-cache)
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
