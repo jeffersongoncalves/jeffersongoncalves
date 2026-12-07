@@ -3126,6 +3126,11 @@
       "title": "Laravel Rust CCPA Minors",
       "package": "jeffersongoncalves/laravel-rust-ccpa-minors",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Rust US Privacy",
+      "package": "jeffersongoncalves/laravel-rust-us-privacy",
+      "category": "us-privacy"
     }
   ],
   "laravelGo": [
