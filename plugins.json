@@ -2996,6 +2996,11 @@
       "title": "Laravel Rust WooCommerce",
       "package": "jeffersongoncalves/laravel-rust-woocommerce",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust WordPress",
+      "package": "jeffersongoncalves/laravel-rust-wordpress",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
