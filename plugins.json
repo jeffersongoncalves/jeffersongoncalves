@@ -3928,6 +3928,11 @@
       "title": "Laravel Go Quebec Requests",
       "package": "jeffersongoncalves/laravel-go-quebec-requests",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Retention",
+      "package": "jeffersongoncalves/laravel-go-quebec-retention",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
