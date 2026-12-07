@@ -3748,6 +3748,11 @@
       "title": "Laravel Go Livestorm",
       "package": "jeffersongoncalves/laravel-go-livestorm",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go OneSignal",
+      "package": "jeffersongoncalves/laravel-go-onesignal",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
