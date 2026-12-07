@@ -1255,7 +1255,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (12)</summary>
+<summary><b>🔗 Integrations & Automation</b> (13)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1271,6 +1271,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Webflow**](https://github.com/jeffersongoncalves/laravel-go-webflow) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webflow?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webflow/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-webflow?style=flat-square) |
 | [**Laravel Go Wistia**](https://github.com/jeffersongoncalves/laravel-go-wistia) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-wistia?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-wistia/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-wistia?style=flat-square) |
 | [**Laravel Go WordPress**](https://github.com/jeffersongoncalves/laravel-go-wordpress) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-wordpress?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-wordpress/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-wordpress?style=flat-square) |
+| [**Laravel Go Zapier**](https://github.com/jeffersongoncalves/laravel-go-zapier) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-zapier?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-zapier/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-zapier?style=flat-square) |
 
 </details>
 
