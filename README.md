@@ -1254,7 +1254,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (9)</summary>
+<summary><b>🔗 Integrations & Automation</b> (10)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1267,6 +1267,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go npm Readme**](https://github.com/jeffersongoncalves/laravel-go-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) |
 | [**Laravel Go SavvyCal**](https://github.com/jeffersongoncalves/laravel-go-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-savvycal?style=flat-square) |
 | [**Laravel Go Typeform**](https://github.com/jeffersongoncalves/laravel-go-typeform) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-typeform?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-typeform/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-typeform?style=flat-square) |
+| [**Laravel Go Webflow**](https://github.com/jeffersongoncalves/laravel-go-webflow) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webflow?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webflow/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-webflow?style=flat-square) |
 
 </details>
 
