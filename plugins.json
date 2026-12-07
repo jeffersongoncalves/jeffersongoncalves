@@ -3023,6 +3023,11 @@
       "title": "Laravel Go Github Contributions",
       "package": "jeffersongoncalves/laravel-go-github-contributions",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Html Sanitizer",
+      "package": "jeffersongoncalves/laravel-go-html-sanitizer",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
