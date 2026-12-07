@@ -3138,6 +3138,11 @@
       "title": "Laravel Go Google Ads",
       "package": "jeffersongoncalves/laravel-go-google-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Meta Ads",
+      "package": "jeffersongoncalves/laravel-go-meta-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
