@@ -914,11 +914,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>💳 Payments, Commerce & Affiliates</b> (4)</summary>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust Mention Me**](https://github.com/jeffersongoncalves/laravel-rust-mention-me) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mention-me/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mention-me?style=flat-square) |
+| [**Laravel Rust Paddle**](https://github.com/jeffersongoncalves/laravel-rust-paddle) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-paddle?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-paddle/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-paddle?style=flat-square) |
 | [**Laravel Rust PartnerStack**](https://github.com/jeffersongoncalves/laravel-rust-partnerstack) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square) |
 | [**Laravel Rust Shopify**](https://github.com/jeffersongoncalves/laravel-rust-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-shopify?style=flat-square) |
 | [**Laravel Rust Tolt**](https://github.com/jeffersongoncalves/laravel-rust-tolt) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tolt?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-tolt?style=flat-square) |
