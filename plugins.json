@@ -3193,6 +3193,11 @@
       "title": "Laravel Go SavvyCal",
       "package": "jeffersongoncalves/laravel-go-savvycal",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Segment",
+      "package": "jeffersongoncalves/laravel-go-segment",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
