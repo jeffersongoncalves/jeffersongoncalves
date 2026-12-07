@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust OneSignal
 - Add Laravel Go Clearbit
 - Add Laravel Go Calendly
 - Add Laravel Rust Livestorm
@@ -524,6 +525,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
