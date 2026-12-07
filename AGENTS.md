@@ -619,6 +619,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Image Cache](https://github.com/jeffersongoncalves/laravel-go-image-cache)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
 - [Laravel Go LGPD](https://github.com/jeffersongoncalves/laravel-go-lgpd)
+- [Laravel Go LGPD Audit Log](https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log)
 - [Laravel Go LGPD Consent](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent)
 - [Laravel Go LGPD DSAR](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar)
 - [Laravel Go LGPD Retention](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention)
