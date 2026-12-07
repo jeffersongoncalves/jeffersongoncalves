@@ -556,6 +556,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Trustpilot](https://github.com/jeffersongoncalves/laravel-rust-trustpilot)
 - [Laravel Rust Typeform](https://github.com/jeffersongoncalves/laravel-rust-typeform)
 - [Laravel Rust US Privacy](https://github.com/jeffersongoncalves/laravel-rust-us-privacy)
+- [Laravel Rust US Privacy Notices](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices)
 - [Laravel Rust US Privacy Opt-Out](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out)
 - [Laravel Rust US Privacy Requests](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests)
 - [Laravel Rust User](https://github.com/jeffersongoncalves/laravel-rust-user)
