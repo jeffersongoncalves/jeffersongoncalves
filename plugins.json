@@ -4013,6 +4013,11 @@
       "title": "Laravel Go SAML2",
       "package": "jeffersongoncalves/laravel-go-saml2",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Github Stats",
+      "package": "jeffersongoncalves/laravel-go-github-stats",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
