@@ -3708,6 +3708,11 @@
       "title": "Laravel Go Favicon",
       "package": "jeffersongoncalves/laravel-go-favicon",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Pwa Favicon",
+      "package": "jeffersongoncalves/laravel-go-pwa-favicon",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
