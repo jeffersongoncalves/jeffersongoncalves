@@ -439,6 +439,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust CCPA](https://github.com/jeffersongoncalves/laravel-rust-ccpa)
 - [Laravel Rust CCPA Audit Log](https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log)
 - [Laravel Rust CCPA Breaches](https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches)
+- [Laravel Rust CCPA Minors](https://github.com/jeffersongoncalves/laravel-rust-ccpa-minors)
 - [Laravel Rust CCPA Notices](https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices)
 - [Laravel Rust CCPA Opt-Out](https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out)
 - [Laravel Rust CCPA Requests](https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests)
