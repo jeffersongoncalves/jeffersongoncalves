@@ -3006,6 +3006,11 @@
       "title": "Laravel Rust Zapier",
       "package": "jeffersongoncalves/laravel-rust-zapier",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Salesforce",
+      "package": "jeffersongoncalves/laravel-rust-salesforce",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
