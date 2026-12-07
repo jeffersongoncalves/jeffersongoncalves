@@ -3196,6 +3196,11 @@
       "title": "Laravel Rust Quebec Governance",
       "package": "jeffersongoncalves/laravel-rust-quebec-governance",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Vendors",
+      "package": "jeffersongoncalves/laravel-rust-quebec-vendors",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
