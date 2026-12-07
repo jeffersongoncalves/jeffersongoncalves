@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **730+ repositories** and still counting
+- ⚡ Fun fact: I've published **740+ repositories** and still counting
 
 ---
 
@@ -1171,6 +1171,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) |
 | [**Laravel Go LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-takedown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square) |
 | [**Laravel Go LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square) |
+
+</details>
+
+<details>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go GDPR**](https://github.com/jeffersongoncalves/laravel-go-gdpr) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr?style=flat-square) |
 
 </details>
 

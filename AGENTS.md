@@ -612,6 +612,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Favicon Proxy](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy)
 - [Laravel Go G2](https://github.com/jeffersongoncalves/laravel-go-g2)
 - [Laravel Go GA4](https://github.com/jeffersongoncalves/laravel-go-ga4)
+- [Laravel Go GDPR](https://github.com/jeffersongoncalves/laravel-go-gdpr)
 - [Laravel Go Github Client](https://github.com/jeffersongoncalves/laravel-go-github-client)
 - [Laravel Go Github Contributions](https://github.com/jeffersongoncalves/laravel-go-github-contributions)
 - [Laravel Go Github Readme](https://github.com/jeffersongoncalves/laravel-go-github-readme)
