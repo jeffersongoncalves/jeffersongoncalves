@@ -2986,6 +2986,11 @@
       "title": "Laravel Rust Webflow",
       "package": "jeffersongoncalves/laravel-rust-webflow",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Wistia",
+      "package": "jeffersongoncalves/laravel-rust-wistia",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
