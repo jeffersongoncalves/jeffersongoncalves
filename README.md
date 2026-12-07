@@ -1184,6 +1184,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
+<summary><b>🇺🇸 Privacy — CCPA (California)</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go CCPA**](https://github.com/jeffersongoncalves/laravel-go-ccpa) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
