@@ -2911,6 +2911,11 @@
       "title": "Laravel Rust Dub",
       "package": "jeffersongoncalves/laravel-rust-dub",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Google Search Console",
+      "package": "jeffersongoncalves/laravel-rust-google-search-console",
+      "category": "ads-seo"
     }
   ],
   "laravelGo": [
