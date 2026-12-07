@@ -1220,11 +1220,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>💬 Support & Help Desk</b> (2)</summary>
+<summary><b>💬 Support & Help Desk</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-help-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-help-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-help-desk?style=flat-square) |
+| [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-intercom?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-intercom/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-intercom?style=flat-square) |
 | [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-service-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-service-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-service-desk?style=flat-square) |
 
 </details>
