@@ -3051,6 +3051,11 @@
       "title": "Laravel Rust GDPR Audit Log",
       "package": "jeffersongoncalves/laravel-rust-gdpr-audit-log",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust GDPR Breaches",
+      "package": "jeffersongoncalves/laravel-rust-gdpr-breaches",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [
