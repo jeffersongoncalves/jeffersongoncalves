@@ -3743,6 +3743,11 @@
       "title": "Laravel Go Lemlist",
       "package": "jeffersongoncalves/laravel-go-lemlist",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Livestorm",
+      "package": "jeffersongoncalves/laravel-go-livestorm",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
