@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust ConvertKit
 - Add Laravel Go Segment
 - Add Laravel Rust Clearbit
 - Add Laravel Go SavvyCal
@@ -500,6 +501,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
