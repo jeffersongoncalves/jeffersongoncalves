@@ -2801,6 +2801,11 @@
       "title": "Laravel Rust LGPD Consent",
       "package": "jeffersongoncalves/laravel-rust-lgpd-consent",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD DSAR",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-dsar",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
