@@ -2806,6 +2806,11 @@
       "title": "Laravel Rust LGPD DSAR",
       "package": "jeffersongoncalves/laravel-rust-lgpd-dsar",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD Retention",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-retention",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
