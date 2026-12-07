@@ -3191,6 +3191,11 @@
       "title": "Laravel Rust Quebec Incidents",
       "package": "jeffersongoncalves/laravel-rust-quebec-incidents",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Governance",
+      "package": "jeffersongoncalves/laravel-rust-quebec-governance",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
