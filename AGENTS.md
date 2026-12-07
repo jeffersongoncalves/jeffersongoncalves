@@ -597,6 +597,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Buffer](https://github.com/jeffersongoncalves/laravel-go-buffer)
 - [Laravel Go Calendly](https://github.com/jeffersongoncalves/laravel-go-calendly)
 - [Laravel Go CCPA](https://github.com/jeffersongoncalves/laravel-go-ccpa)
+- [Laravel Go CCPA Opt-Out](https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out)
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
 - [Laravel Go Clearbit](https://github.com/jeffersongoncalves/laravel-go-clearbit)
