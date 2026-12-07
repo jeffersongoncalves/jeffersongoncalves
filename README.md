@@ -1214,7 +1214,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>💳 Payments, Commerce & Affiliates</b> (7)</summary>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (8)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1225,6 +1225,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
 | [**Laravel Go Stripe**](https://github.com/jeffersongoncalves/laravel-go-stripe) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-stripe?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-stripe/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-stripe?style=flat-square) |
 | [**Laravel Go Tolt**](https://github.com/jeffersongoncalves/laravel-go-tolt) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tolt?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-tolt?style=flat-square) |
+| [**Laravel Go WooCommerce**](https://github.com/jeffersongoncalves/laravel-go-woocommerce) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-woocommerce?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-woocommerce/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-woocommerce?style=flat-square) |
 
 </details>
 
