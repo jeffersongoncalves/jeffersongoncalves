@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Hunter
 - Add Laravel Go Pwa Favicon
 - Add Laravel Go Favicon
 - Add Laravel Go Google Search Console
@@ -604,6 +605,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
