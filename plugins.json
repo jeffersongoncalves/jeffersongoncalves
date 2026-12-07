@@ -3673,6 +3673,11 @@
       "title": "Laravel Go LGPD Minors",
       "package": "jeffersongoncalves/laravel-go-lgpd-minors",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Takedown",
+      "package": "jeffersongoncalves/laravel-go-lgpd-takedown",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
