@@ -435,6 +435,7 @@
   "jeffersongoncalves/laravel-rust-ccpa-opt-out",
   "jeffersongoncalves/laravel-rust-ccpa-requests",
   "jeffersongoncalves/laravel-rust-ccpa-retention",
+  "jeffersongoncalves/laravel-rust-ccpa-vendors",
   "jeffersongoncalves/laravel-rust-centrifugo",
   "jeffersongoncalves/laravel-rust-cep",
   "jeffersongoncalves/laravel-rust-clearbit",
