@@ -876,7 +876,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (7)</summary>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (8)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -887,6 +887,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square) |
 | [**Laravel Rust GDPR Records**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-records) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-records?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-records/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-records?style=flat-square) |
 | [**Laravel Rust GDPR Retention**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-retention?style=flat-square) |
+| [**Laravel Rust GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-vendors?style=flat-square) |
 
 </details>
 
