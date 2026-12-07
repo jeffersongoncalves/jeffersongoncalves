@@ -298,6 +298,7 @@
   "jeffersongoncalves/laravel-go-shopify",
   "jeffersongoncalves/laravel-go-snov",
   "jeffersongoncalves/laravel-go-sso-client",
+  "jeffersongoncalves/laravel-go-sso-server",
   "jeffersongoncalves/laravel-go-ssrf-guard",
   "jeffersongoncalves/laravel-go-telegram-logger",
   "jeffersongoncalves/laravel-go-tolt",
