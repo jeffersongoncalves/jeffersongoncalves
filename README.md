@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **570+ repositories** and still counting
+- ⚡ Fun fact: I've published **580+ repositories** and still counting
 
 ---
 
@@ -838,7 +838,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (8)</summary>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (9)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -849,6 +849,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-incidents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-incidents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-incidents?style=flat-square) |
 | [**Laravel Rust LGPD Records**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square) |
 | [**Laravel Rust LGPD Retention**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square) |
+| [**Laravel Rust LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square) |
 | [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
 
 </details>
