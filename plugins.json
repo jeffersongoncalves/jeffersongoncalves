@@ -2901,6 +2901,11 @@
       "title": "Laravel Rust ConvertKit",
       "package": "jeffersongoncalves/laravel-rust-convertkit",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Demio",
+      "package": "jeffersongoncalves/laravel-rust-demio",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
