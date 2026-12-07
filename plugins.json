@@ -2941,6 +2941,11 @@
       "title": "Laravel Rust Lemlist",
       "package": "jeffersongoncalves/laravel-rust-lemlist",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Livestorm",
+      "package": "jeffersongoncalves/laravel-rust-livestorm",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
