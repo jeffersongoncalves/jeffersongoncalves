@@ -474,6 +474,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy)
 - [Laravel Rust Pwa Service Worker](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker)
 - [Laravel Rust Queue Management](https://github.com/jeffersongoncalves/laravel-rust-queue-management)
+- [Laravel Rust Queue Worker](https://github.com/jeffersongoncalves/laravel-rust-queue-worker)
 - [Laravel Rust Report Url](https://github.com/jeffersongoncalves/laravel-rust-report-url)
 - [Laravel Rust Saved Filter](https://github.com/jeffersongoncalves/laravel-rust-saved-filter)
 - [Laravel Rust SavvyCal](https://github.com/jeffersongoncalves/laravel-rust-savvycal)
