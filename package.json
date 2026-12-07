@@ -5,6 +5,7 @@
     "update:plugins": "node update-plugins-compatibility.js",
     "build:readme": "node update-readme.js",
     "build:packages": "node extract-plugin-packages.js",
+    "build:awesome": "node awesome.js",
     "prepare": "husky"
   },
   "devDependencies": {

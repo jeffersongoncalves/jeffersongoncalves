@@ -1,0 +1,61 @@
+name: Update awesome lists
+
+# Renders one README per plugins.json section (awesome.js) and pushes each to its
+# jeffersongoncalves/awesome-* repo: on every plugins.json change, and daily so the
+# metrics from stats.jeffersongoncalves.dev.br stay fresh.
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'plugins.json'
+      - 'awesome.js'
+      - '.github/workflows/update-awesome.yml'
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-awesome
+  cancel-in-progress: true
+
+jobs:
+  update-awesome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+
+      - name: Render awesome lists
+        run: node awesome.js
+
+      - name: Push each list to its repo
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          set -e
+          for dir in dist/*/; do
+            repo=$(basename "$dir")
+            work="$RUNNER_TEMP/$repo"
+            git clone --depth 1 "https://x-access-token:${PAT_TOKEN}@github.com/jeffersongoncalves/${repo}.git" "$work"
+            cp "$dir/README.md" "$work/README.md"
+            git -C "$work" config user.name "github-actions[bot]"
+            git -C "$work" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git -C "$work" add README.md
+            if git -C "$work" diff --cached --quiet; then
+              echo "$repo: no changes"
+            else
+              git -C "$work" commit -m "Update list from plugins.json"
+              git -C "$work" push
+              echo "$repo: updated"
+            fi
+          done

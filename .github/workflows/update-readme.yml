@@ -8,6 +8,7 @@ on:
       - 'plugins.json'
       - 'README_plugin.md'
       - 'update-readme.js'
+      - 'awesome.js'
       - '.github/workflows/update-readme.yml'
 
 permissions:
