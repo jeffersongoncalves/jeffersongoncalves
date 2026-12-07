@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **580+ repositories** and still counting
+- ⚡ Fun fact: I've published **590+ repositories** and still counting
 
 ---
 
@@ -960,7 +960,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (6)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (7)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -970,6 +970,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-pwa-service-worker?style=flat-square) |
 | [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-report-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-report-url?style=flat-square) |
 | [**Laravel Rust Saved Filter**](https://github.com/jeffersongoncalves/laravel-rust-saved-filter) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-saved-filter/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square) |
+| [**Laravel Rust Short URL**](https://github.com/jeffersongoncalves/laravel-rust-short-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-short-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-short-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-short-url?style=flat-square) |
 
 </details>
 
@@ -978,6 +979,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 ## 🐹 Laravel for Go Packages
 
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
+
+<details>
+<summary><b>📊 Analytics & Tracking</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Page Visits**](https://github.com/jeffersongoncalves/laravel-go-page-visits) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-page-visits?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-page-visits/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-page-visits?style=flat-square) |
+
+</details>
 
 <details>
 <summary><b>📣 Marketing, CRM & Email</b> (4)</summary>
