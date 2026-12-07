@@ -3718,6 +3718,11 @@
       "title": "Laravel Go Hunter",
       "package": "jeffersongoncalves/laravel-go-hunter",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Instantly",
+      "package": "jeffersongoncalves/laravel-go-instantly",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
