@@ -104,6 +104,8 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add missing Laravel Rust and Laravel Go ports
+- Split catalog into per-section awesome-* repos
 - Add Laravel Go Mail Editor
 - Add Laravel Go Knowledge Base
 - Add Laravel Go Github Stats
@@ -667,6 +669,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
