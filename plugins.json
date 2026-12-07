@@ -3073,6 +3073,11 @@
       "title": "Laravel Go CEP",
       "package": "jeffersongoncalves/laravel-go-cep",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Go CNPJ",
+      "package": "jeffersongoncalves/laravel-go-cnpj",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
