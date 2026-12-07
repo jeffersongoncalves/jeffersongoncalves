@@ -3121,6 +3121,11 @@
       "title": "Laravel Rust CCPA Risk Assessments",
       "package": "jeffersongoncalves/laravel-rust-ccpa-risk-assessments",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Rust CCPA Minors",
+      "package": "jeffersongoncalves/laravel-rust-ccpa-minors",
+      "category": "ccpa"
     }
   ],
   "laravelGo": [
