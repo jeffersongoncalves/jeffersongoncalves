@@ -3236,6 +3236,11 @@
       "title": "Laravel Rust Github Stats",
       "package": "jeffersongoncalves/laravel-rust-github-stats",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust SAML2",
+      "package": "jeffersongoncalves/laravel-rust-saml2",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [
