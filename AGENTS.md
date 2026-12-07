@@ -436,6 +436,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Brevo](https://github.com/jeffersongoncalves/laravel-rust-brevo)
 - [Laravel Rust Buffer](https://github.com/jeffersongoncalves/laravel-rust-buffer)
 - [Laravel Rust Calendly](https://github.com/jeffersongoncalves/laravel-rust-calendly)
+- [Laravel Rust CCPA](https://github.com/jeffersongoncalves/laravel-rust-ccpa)
 - [Laravel Rust Centrifugo](https://github.com/jeffersongoncalves/laravel-rust-centrifugo)
 - [Laravel Rust CEP](https://github.com/jeffersongoncalves/laravel-rust-cep)
 - [Laravel Rust Clearbit](https://github.com/jeffersongoncalves/laravel-rust-clearbit)
