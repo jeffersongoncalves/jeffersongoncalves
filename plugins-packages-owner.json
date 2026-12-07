@@ -511,6 +511,7 @@
   "jeffersongoncalves/laravel-rust-pwa-favicon",
   "jeffersongoncalves/laravel-rust-pwa-service-worker",
   "jeffersongoncalves/laravel-rust-quebec",
+  "jeffersongoncalves/laravel-rust-quebec-audit-log",
   "jeffersongoncalves/laravel-rust-quebec-consent",
   "jeffersongoncalves/laravel-rust-quebec-requests",
   "jeffersongoncalves/laravel-rust-quebec-retention",
