@@ -528,6 +528,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [Laravel Go ActiveCampaign](https://github.com/jeffersongoncalves/laravel-go-activecampaign)
 - [Laravel Go Autentique](https://github.com/jeffersongoncalves/laravel-go-autentique)
+- [Laravel Go Beehiiv](https://github.com/jeffersongoncalves/laravel-go-beehiiv)
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
