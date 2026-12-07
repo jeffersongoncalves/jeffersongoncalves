@@ -3628,6 +3628,11 @@
       "title": "Laravel Go LGPD",
       "package": "jeffersongoncalves/laravel-go-lgpd",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Consent",
+      "package": "jeffersongoncalves/laravel-go-lgpd-consent",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
