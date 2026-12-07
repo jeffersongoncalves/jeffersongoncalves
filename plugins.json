@@ -2881,6 +2881,11 @@
       "title": "Laravel Rust Brevo",
       "package": "jeffersongoncalves/laravel-rust-brevo",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Buffer",
+      "package": "jeffersongoncalves/laravel-rust-buffer",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
