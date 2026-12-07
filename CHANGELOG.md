@@ -654,6 +654,7 @@ All notable changes to this project will be documented in this file.
 
 ### Miscellaneous Tasks
 
+- Drop stats site link from awesome list footer
 - Run lint-staged through pnpm exec in the pre-commit hook
 - **deps-dev:** Bump lint-staged
 - **deps-dev:** Bump lint-staged in the actions-deps group
@@ -670,6 +671,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
