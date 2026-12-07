@@ -3988,6 +3988,11 @@
       "title": "Laravel Go GDPR DPIA",
       "package": "jeffersongoncalves/laravel-go-gdpr-dpia",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go CCPA Risk Assessments",
+      "package": "jeffersongoncalves/laravel-go-ccpa-risk-assessments",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
