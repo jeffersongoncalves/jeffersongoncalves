@@ -3738,6 +3738,11 @@
       "title": "Laravel Go Klaviyo",
       "package": "jeffersongoncalves/laravel-go-klaviyo",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Lemlist",
+      "package": "jeffersongoncalves/laravel-go-lemlist",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
