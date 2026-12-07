@@ -3011,6 +3011,11 @@
       "title": "Laravel Rust Salesforce",
       "package": "jeffersongoncalves/laravel-rust-salesforce",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust HubSpot",
+      "package": "jeffersongoncalves/laravel-rust-hubspot",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
