@@ -304,6 +304,7 @@
   "jeffersongoncalves/laravel-go-postmark",
   "jeffersongoncalves/laravel-go-privacy",
   "jeffersongoncalves/laravel-go-pwa-service-worker",
+  "jeffersongoncalves/laravel-go-queue-management",
   "jeffersongoncalves/laravel-go-report-url",
   "jeffersongoncalves/laravel-go-saved-filter",
   "jeffersongoncalves/laravel-go-savvycal",
