@@ -663,6 +663,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Report Url](https://github.com/jeffersongoncalves/laravel-go-report-url)
 - [Laravel Go Resend](https://github.com/jeffersongoncalves/laravel-go-resend)
 - [Laravel Go Rewardful](https://github.com/jeffersongoncalves/laravel-go-rewardful)
+- [Laravel Go Salesforce](https://github.com/jeffersongoncalves/laravel-go-salesforce)
 - [Laravel Go Saved Filter](https://github.com/jeffersongoncalves/laravel-go-saved-filter)
 - [Laravel Go SavvyCal](https://github.com/jeffersongoncalves/laravel-go-savvycal)
 - [Laravel Go Scanner Guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard)
