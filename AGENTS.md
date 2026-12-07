@@ -663,6 +663,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Service Desk](https://github.com/jeffersongoncalves/laravel-go-service-desk)
 - [Laravel Go Session Management](https://github.com/jeffersongoncalves/laravel-go-session-management)
 - [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)
+- [Laravel Go Short URL](https://github.com/jeffersongoncalves/laravel-go-short-url)
 - [Laravel Go Snov](https://github.com/jeffersongoncalves/laravel-go-snov)
 - [Laravel Go SSO Client](https://github.com/jeffersongoncalves/laravel-go-sso-client)
 - [Laravel Go SSO Server](https://github.com/jeffersongoncalves/laravel-go-sso-server)
