@@ -3783,6 +3783,11 @@
       "title": "Laravel Go Typeform",
       "package": "jeffersongoncalves/laravel-go-typeform",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Webflow",
+      "package": "jeffersongoncalves/laravel-go-webflow",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
