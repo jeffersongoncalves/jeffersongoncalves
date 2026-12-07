@@ -3723,6 +3723,11 @@
       "title": "Laravel Go Instantly",
       "package": "jeffersongoncalves/laravel-go-instantly",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Intercom",
+      "package": "jeffersongoncalves/laravel-go-intercom",
+      "category": "support"
     }
   ],
   "laravelZero": [
