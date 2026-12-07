@@ -3663,6 +3663,11 @@
       "title": "Laravel Go LGPD Vendors",
       "package": "jeffersongoncalves/laravel-go-lgpd-vendors",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD RIPD",
+      "package": "jeffersongoncalves/laravel-go-lgpd-ripd",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
