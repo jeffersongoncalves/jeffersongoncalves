@@ -3608,6 +3608,11 @@
       "title": "Laravel Go User",
       "package": "jeffersongoncalves/laravel-go-user",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Admin",
+      "package": "jeffersongoncalves/laravel-go-admin",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
