@@ -3943,6 +3943,11 @@
       "title": "Laravel Go Quebec Incidents",
       "package": "jeffersongoncalves/laravel-go-quebec-incidents",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Vendors",
+      "package": "jeffersongoncalves/laravel-go-quebec-vendors",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
