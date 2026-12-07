@@ -3848,6 +3848,11 @@
       "title": "Laravel Go GDPR DSAR",
       "package": "jeffersongoncalves/laravel-go-gdpr-dsar",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go GDPR Retention",
+      "package": "jeffersongoncalves/laravel-go-gdpr-retention",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
