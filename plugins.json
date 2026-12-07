@@ -3066,6 +3066,11 @@
       "title": "Laravel Rust GDPR Vendors",
       "package": "jeffersongoncalves/laravel-rust-gdpr-vendors",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust GDPR DPIA",
+      "package": "jeffersongoncalves/laravel-rust-gdpr-dpia",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [

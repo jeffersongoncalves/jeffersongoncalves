@@ -448,6 +448,7 @@
   "jeffersongoncalves/laravel-rust-gdpr-audit-log",
   "jeffersongoncalves/laravel-rust-gdpr-breaches",
   "jeffersongoncalves/laravel-rust-gdpr-consent",
+  "jeffersongoncalves/laravel-rust-gdpr-dpia",
   "jeffersongoncalves/laravel-rust-gdpr-dsar",
   "jeffersongoncalves/laravel-rust-gdpr-records",
   "jeffersongoncalves/laravel-rust-gdpr-retention",
