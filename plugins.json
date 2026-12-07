@@ -3283,6 +3283,11 @@
       "title": "Laravel Go Ahrefs",
       "package": "jeffersongoncalves/laravel-go-ahrefs",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Brevo",
+      "package": "jeffersongoncalves/laravel-go-brevo",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
