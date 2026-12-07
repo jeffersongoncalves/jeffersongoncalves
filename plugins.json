@@ -3293,6 +3293,11 @@
       "title": "Laravel Go Brevo",
       "package": "jeffersongoncalves/laravel-go-brevo",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Buffer",
+      "package": "jeffersongoncalves/laravel-go-buffer",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
