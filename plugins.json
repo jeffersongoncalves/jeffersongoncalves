@@ -2921,6 +2921,11 @@
       "title": "Laravel Rust Hunter",
       "package": "jeffersongoncalves/laravel-rust-hunter",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Instantly",
+      "package": "jeffersongoncalves/laravel-rust-instantly",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
@@ -3242,6 +3247,11 @@
     {
       "title": "Laravel Go ActiveCampaign",
       "package": "jeffersongoncalves/laravel-go-activecampaign",
+      "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Beehiiv",
+      "package": "jeffersongoncalves/laravel-go-beehiiv",
       "category": "marketing"
     }
   ],
