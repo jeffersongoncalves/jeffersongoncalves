@@ -3038,6 +3038,11 @@
       "title": "Laravel Go Markdown",
       "package": "jeffersongoncalves/laravel-go-markdown",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Markdown for Agents",
+      "package": "jeffersongoncalves/laravel-go-markdown-for-agents",
+      "category": "content"
     }
   ],
   "laravelZero": [
