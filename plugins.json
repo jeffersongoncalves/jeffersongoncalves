@@ -2998,6 +2998,11 @@
       "title": "Laravel Go Centrifugo",
       "package": "jeffersongoncalves/laravel-go-centrifugo",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Locale Cookie",
+      "package": "jeffersongoncalves/laravel-go-locale-cookie",
+      "category": "content"
     }
   ],
   "laravelZero": [
