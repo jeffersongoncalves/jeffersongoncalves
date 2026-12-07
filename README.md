@@ -1098,7 +1098,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (4)</summary>
+<summary><b>🔗 Integrations & Automation</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1106,6 +1106,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Github Contributions**](https://github.com/jeffersongoncalves/laravel-go-github-contributions) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-contributions?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-github-contributions?style=flat-square) |
 | [**Laravel Go Github Readme**](https://github.com/jeffersongoncalves/laravel-go-github-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-github-readme?style=flat-square) |
 | [**Laravel Go npm Readme**](https://github.com/jeffersongoncalves/laravel-go-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) |
+| [**Laravel Go SavvyCal**](https://github.com/jeffersongoncalves/laravel-go-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-savvycal?style=flat-square) |
 
 </details>
 
