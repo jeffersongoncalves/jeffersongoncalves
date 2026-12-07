@@ -3793,6 +3793,11 @@
       "title": "Laravel Go Wistia",
       "package": "jeffersongoncalves/laravel-go-wistia",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go WooCommerce",
+      "package": "jeffersongoncalves/laravel-go-woocommerce",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
