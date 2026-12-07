@@ -3758,6 +3758,11 @@
       "title": "Laravel Go Optimizely",
       "package": "jeffersongoncalves/laravel-go-optimizely",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Paddle",
+      "package": "jeffersongoncalves/laravel-go-paddle",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
