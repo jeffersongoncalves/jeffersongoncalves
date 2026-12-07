@@ -2968,6 +2968,11 @@
       "title": "Laravel Go npm Readme",
       "package": "jeffersongoncalves/laravel-go-npm-readme",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Topic Normalizer",
+      "package": "jeffersongoncalves/laravel-go-topic-normalizer",
+      "category": "content"
     }
   ],
   "laravelZero": [
