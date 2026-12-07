@@ -3643,6 +3643,11 @@
       "title": "Laravel Go LGPD Retention",
       "package": "jeffersongoncalves/laravel-go-lgpd-retention",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Audit Log",
+      "package": "jeffersongoncalves/laravel-go-lgpd-audit-log",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [

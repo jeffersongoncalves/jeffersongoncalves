@@ -291,6 +291,7 @@
   "jeffersongoncalves/laravel-go-image-cache",
   "jeffersongoncalves/laravel-go-ip-reputation",
   "jeffersongoncalves/laravel-go-lgpd",
+  "jeffersongoncalves/laravel-go-lgpd-audit-log",
   "jeffersongoncalves/laravel-go-lgpd-consent",
   "jeffersongoncalves/laravel-go-lgpd-dsar",
   "jeffersongoncalves/laravel-go-lgpd-retention",
