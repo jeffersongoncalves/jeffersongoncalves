@@ -3883,6 +3883,11 @@
       "title": "Laravel Go CCPA Opt-Out",
       "package": "jeffersongoncalves/laravel-go-ccpa-opt-out",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Requests",
+      "package": "jeffersongoncalves/laravel-go-ccpa-requests",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
