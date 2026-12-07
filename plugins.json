@@ -3623,6 +3623,11 @@
       "title": "Laravel Go Session Management",
       "package": "jeffersongoncalves/laravel-go-session-management",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go LGPD",
+      "package": "jeffersongoncalves/laravel-go-lgpd",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
