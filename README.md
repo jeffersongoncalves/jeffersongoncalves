@@ -1193,6 +1193,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Quebec**](https://github.com/jeffersongoncalves/laravel-go-quebec) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Package | Release | Tests | Stars |

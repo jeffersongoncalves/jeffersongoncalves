@@ -660,6 +660,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Privacy](https://github.com/jeffersongoncalves/laravel-go-privacy)
 - [Laravel Go Pwa Favicon](https://github.com/jeffersongoncalves/laravel-go-pwa-favicon)
 - [Laravel Go Pwa Service Worker](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker)
+- [Laravel Go Quebec](https://github.com/jeffersongoncalves/laravel-go-quebec)
 - [Laravel Go Queue Consumer](https://github.com/jeffersongoncalves/laravel-go-queue-consumer)
 - [Laravel Go Queue Management](https://github.com/jeffersongoncalves/laravel-go-queue-management)
 - [Laravel Go Queue Worker](https://github.com/jeffersongoncalves/laravel-go-queue-worker)
