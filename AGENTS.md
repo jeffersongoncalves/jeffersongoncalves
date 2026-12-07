@@ -518,6 +518,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
 - [Laravel Go CNPJ](https://github.com/jeffersongoncalves/laravel-go-cnpj)
+- [Laravel Go Created By](https://github.com/jeffersongoncalves/laravel-go-created-by)
 - [Laravel Go Customer.io](https://github.com/jeffersongoncalves/laravel-go-customer-io)
 - [Laravel Go DataForSEO](https://github.com/jeffersongoncalves/laravel-go-dataforseo)
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
