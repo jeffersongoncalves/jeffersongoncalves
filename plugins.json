@@ -3753,6 +3753,11 @@
       "title": "Laravel Go OneSignal",
       "package": "jeffersongoncalves/laravel-go-onesignal",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Optimizely",
+      "package": "jeffersongoncalves/laravel-go-optimizely",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
