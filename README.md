@@ -838,7 +838,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (10)</summary>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (11)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -851,6 +851,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust LGPD Records**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-records?style=flat-square) |
 | [**Laravel Rust LGPD Retention**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square) |
 | [**Laravel Rust LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square) |
+| [**Laravel Rust LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-takedown?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-takedown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-takedown?style=flat-square) |
 | [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
 
 </details>
@@ -1070,12 +1071,13 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚙️ Infrastructure, Queues & Logging</b> (3)</summary>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (4)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Centrifugo**](https://github.com/jeffersongoncalves/laravel-go-centrifugo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-centrifugo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-centrifugo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-centrifugo?style=flat-square) |
 | [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
+| [**Laravel Go Page Cache**](https://github.com/jeffersongoncalves/laravel-go-page-cache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-page-cache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-page-cache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-page-cache?style=flat-square) |
 | [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) |
 
 </details>
