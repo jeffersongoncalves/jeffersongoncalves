@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go LGPD Retention
 - Add Laravel Go LGPD DSAR
 - Add Laravel Go LGPD Consent
 - Add Laravel Go LGPD
@@ -589,6 +590,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
