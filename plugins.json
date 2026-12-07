@@ -3983,6 +3983,11 @@
       "title": "Laravel Go US Privacy Notices",
       "package": "jeffersongoncalves/laravel-go-us-privacy-notices",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Go GDPR DPIA",
+      "package": "jeffersongoncalves/laravel-go-gdpr-dpia",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
