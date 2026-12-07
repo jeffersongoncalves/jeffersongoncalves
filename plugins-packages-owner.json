@@ -392,6 +392,7 @@
   "jeffersongoncalves/laravel-rust-image-cache",
   "jeffersongoncalves/laravel-rust-ip-reputation",
   "jeffersongoncalves/laravel-rust-lgpd",
+  "jeffersongoncalves/laravel-rust-lgpd-consent",
   "jeffersongoncalves/laravel-rust-lgpd-vendors",
   "jeffersongoncalves/laravel-rust-linkedin-ads",
   "jeffersongoncalves/laravel-rust-locale-cookie",
