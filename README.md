@@ -1175,7 +1175,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (6)</summary>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (7)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1185,6 +1185,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go GDPR Consent**](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square) |
 | [**Laravel Go GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square) |
 | [**Laravel Go GDPR Retention**](https://github.com/jeffersongoncalves/laravel-go-gdpr-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-retention?style=flat-square) |
+| [**Laravel Go GDPR Vendors**](https://github.com/jeffersongoncalves/laravel-go-gdpr-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-vendors?style=flat-square) |
 
 </details>
 
