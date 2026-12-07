@@ -940,10 +940,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (5)</summary>
+<summary><b>🔗 Integrations & Automation</b> (6)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Calendly**](https://github.com/jeffersongoncalves/laravel-rust-calendly) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-calendly?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-calendly/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-calendly?style=flat-square) |
 | [**Laravel Rust Github Client**](https://github.com/jeffersongoncalves/laravel-rust-github-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-client?style=flat-square) |
 | [**Laravel Rust Github Contributions**](https://github.com/jeffersongoncalves/laravel-rust-github-contributions) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) |
 | [**Laravel Rust Github Readme**](https://github.com/jeffersongoncalves/laravel-rust-github-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) |
