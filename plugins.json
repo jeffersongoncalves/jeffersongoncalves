@@ -3071,6 +3071,11 @@
       "title": "Laravel Rust GDPR DPIA",
       "package": "jeffersongoncalves/laravel-rust-gdpr-dpia",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust GDPR Children",
+      "package": "jeffersongoncalves/laravel-rust-gdpr-children",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [
