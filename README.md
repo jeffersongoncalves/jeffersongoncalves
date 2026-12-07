@@ -1056,10 +1056,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (1)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (2)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-report-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-report-url?style=flat-square) |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-saved-filter?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-saved-filter/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-saved-filter?style=flat-square) |
 
 </details>
