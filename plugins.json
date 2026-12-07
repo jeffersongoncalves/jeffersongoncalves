@@ -3618,6 +3618,11 @@
       "title": "Laravel Go Queue Management",
       "package": "jeffersongoncalves/laravel-go-queue-management",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Session Management",
+      "package": "jeffersongoncalves/laravel-go-session-management",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
