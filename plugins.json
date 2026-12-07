@@ -3241,6 +3241,11 @@
       "title": "Laravel Rust SAML2",
       "package": "jeffersongoncalves/laravel-rust-saml2",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Mail Editor",
+      "package": "jeffersongoncalves/laravel-rust-mail-editor",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
