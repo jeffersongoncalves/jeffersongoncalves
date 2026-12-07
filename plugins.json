@@ -2876,6 +2876,11 @@
       "title": "Laravel Rust Ahrefs",
       "package": "jeffersongoncalves/laravel-rust-ahrefs",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Brevo",
+      "package": "jeffersongoncalves/laravel-rust-brevo",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
