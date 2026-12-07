@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **670+ repositories** and still counting
+- ⚡ Fun fact: I've published **680+ repositories** and still counting
 
 ---
 
@@ -912,12 +912,13 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇺🇸 Privacy — US state laws</b> (2)</summary>
+<summary><b>🇺🇸 Privacy — US state laws</b> (3)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust US Privacy**](https://github.com/jeffersongoncalves/laravel-rust-us-privacy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square) |
 | [**Laravel Rust US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-opt-out/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square) |
+| [**Laravel Rust US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-us-privacy-requests?style=flat-square) |
 
 </details>
 
