@@ -4023,6 +4023,11 @@
       "title": "Laravel Go Knowledge Base",
       "package": "jeffersongoncalves/laravel-go-knowledge-base",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go Mail Editor",
+      "package": "jeffersongoncalves/laravel-go-mail-editor",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
