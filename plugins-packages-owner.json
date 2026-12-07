@@ -286,6 +286,7 @@
   "jeffersongoncalves/laravel-go-g2",
   "jeffersongoncalves/laravel-go-ga4",
   "jeffersongoncalves/laravel-go-gdpr",
+  "jeffersongoncalves/laravel-go-gdpr-audit-log",
   "jeffersongoncalves/laravel-go-gdpr-consent",
   "jeffersongoncalves/laravel-go-gdpr-dsar",
   "jeffersongoncalves/laravel-go-gdpr-retention",

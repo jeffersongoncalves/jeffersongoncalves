@@ -3853,6 +3853,11 @@
       "title": "Laravel Go GDPR Retention",
       "package": "jeffersongoncalves/laravel-go-gdpr-retention",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go GDPR Audit Log",
+      "package": "jeffersongoncalves/laravel-go-gdpr-audit-log",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
