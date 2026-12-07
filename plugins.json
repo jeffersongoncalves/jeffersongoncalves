@@ -2821,6 +2821,11 @@
       "title": "Laravel Rust LGPD Incidents",
       "package": "jeffersongoncalves/laravel-rust-lgpd-incidents",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD Records",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-records",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
