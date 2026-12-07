@@ -3318,6 +3318,11 @@
       "title": "Laravel Go Clearbit",
       "package": "jeffersongoncalves/laravel-go-clearbit",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go ConvertKit",
+      "package": "jeffersongoncalves/laravel-go-convertkit",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
