@@ -3206,6 +3206,11 @@
       "title": "Laravel Rust Quebec PIA",
       "package": "jeffersongoncalves/laravel-rust-quebec-pia",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Minors",
+      "package": "jeffersongoncalves/laravel-rust-quebec-minors",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
