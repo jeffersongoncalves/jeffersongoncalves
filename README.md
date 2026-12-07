@@ -800,11 +800,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (6)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (7)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust ActiveCampaign**](https://github.com/jeffersongoncalves/laravel-rust-activecampaign) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-activecampaign?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-activecampaign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-activecampaign?style=flat-square) |
+| [**Laravel Rust Beehiiv**](https://github.com/jeffersongoncalves/laravel-rust-beehiiv) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-beehiiv/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square) |
 | [**Laravel Rust Customer.io**](https://github.com/jeffersongoncalves/laravel-rust-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
