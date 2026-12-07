@@ -514,6 +514,7 @@
   "jeffersongoncalves/laravel-rust-sso-client",
   "jeffersongoncalves/laravel-rust-sso-server",
   "jeffersongoncalves/laravel-rust-ssrf-guard",
+  "jeffersongoncalves/laravel-rust-stripe",
   "jeffersongoncalves/laravel-rust-teams",
   "jeffersongoncalves/laravel-rust-telegram-logger",
   "jeffersongoncalves/laravel-rust-tiktok-ads",

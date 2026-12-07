@@ -2971,6 +2971,11 @@
       "title": "Laravel Rust Rewardful",
       "package": "jeffersongoncalves/laravel-rust-rewardful",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust Stripe",
+      "package": "jeffersongoncalves/laravel-rust-stripe",
+      "category": "commerce"
     }
   ],
   "laravelGo": [
