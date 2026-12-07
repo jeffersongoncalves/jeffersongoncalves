@@ -286,6 +286,7 @@
   "jeffersongoncalves/laravel-go-g2",
   "jeffersongoncalves/laravel-go-ga4",
   "jeffersongoncalves/laravel-go-gdpr",
+  "jeffersongoncalves/laravel-go-gdpr-consent",
   "jeffersongoncalves/laravel-go-github-client",
   "jeffersongoncalves/laravel-go-github-contributions",
   "jeffersongoncalves/laravel-go-github-readme",
