@@ -2866,6 +2866,11 @@
       "title": "Laravel Rust Adobe Analytics",
       "package": "jeffersongoncalves/laravel-rust-adobe-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Apollo",
+      "package": "jeffersongoncalves/laravel-rust-apollo",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
