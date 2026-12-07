@@ -3688,6 +3688,11 @@
       "title": "Laravel Go Short URL",
       "package": "jeffersongoncalves/laravel-go-short-url",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Queue Consumer",
+      "package": "jeffersongoncalves/laravel-go-queue-consumer",
+      "category": "infra"
     }
   ],
   "laravelZero": [
