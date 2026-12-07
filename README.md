@@ -1055,7 +1055,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (15)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (16)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1074,6 +1074,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go SSO Server**](https://github.com/jeffersongoncalves/laravel-go-sso-server) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sso-server?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sso-server/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sso-server?style=flat-square) |
 | [**Laravel Go Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square) |
 | [**Laravel Go Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square) |
+| [**Laravel Go Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webhook-signatures?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webhook-signatures/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-webhook-signatures?style=flat-square) |
 
 </details>
 

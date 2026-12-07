@@ -583,6 +583,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Translation Manager](https://github.com/jeffersongoncalves/laravel-go-translation-manager)
 - [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
+- [Laravel Go Webhook Signatures](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures)
 - [Laravel Go ZapSign](https://github.com/jeffersongoncalves/laravel-go-zapsign)
 
 ## Laravel Zero Packages
