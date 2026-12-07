@@ -623,6 +623,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go LGPD Consent](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent)
 - [Laravel Go LGPD DSAR](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar)
 - [Laravel Go LGPD Incidents](https://github.com/jeffersongoncalves/laravel-go-lgpd-incidents)
+- [Laravel Go LGPD Records](https://github.com/jeffersongoncalves/laravel-go-lgpd-records)
 - [Laravel Go LGPD Retention](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention)
 - [Laravel Go LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads)
 - [Laravel Go Locale Cookie](https://github.com/jeffersongoncalves/laravel-go-locale-cookie)
