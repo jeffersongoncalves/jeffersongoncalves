@@ -2926,6 +2926,11 @@
       "title": "Laravel Rust Intercom",
       "package": "jeffersongoncalves/laravel-rust-intercom",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Keywords Everywhere",
+      "package": "jeffersongoncalves/laravel-rust-keywords-everywhere",
+      "category": "ads-seo"
     }
   ],
   "laravelGo": [
