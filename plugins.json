@@ -3733,6 +3733,11 @@
       "title": "Laravel Go Keywords Everywhere",
       "package": "jeffersongoncalves/laravel-go-keywords-everywhere",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Klaviyo",
+      "package": "jeffersongoncalves/laravel-go-klaviyo",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
