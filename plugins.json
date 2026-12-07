@@ -3068,11 +3068,6 @@
       "title": "Laravel Go Image Cache",
       "package": "jeffersongoncalves/laravel-go-image-cache",
       "category": "infra"
-    },
-    {
-      "title": "Laravel Go Page Visits",
-      "package": "jeffersongoncalves/laravel-go-page-visits",
-      "category": "analytics"
     }
   ],
   "laravelZero": [
