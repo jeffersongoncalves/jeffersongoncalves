@@ -646,6 +646,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Pwa Service Worker](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker)
 - [Laravel Go Queue Consumer](https://github.com/jeffersongoncalves/laravel-go-queue-consumer)
 - [Laravel Go Queue Management](https://github.com/jeffersongoncalves/laravel-go-queue-management)
+- [Laravel Go Queue Worker](https://github.com/jeffersongoncalves/laravel-go-queue-worker)
 - [Laravel Go Report Url](https://github.com/jeffersongoncalves/laravel-go-report-url)
 - [Laravel Go Saved Filter](https://github.com/jeffersongoncalves/laravel-go-saved-filter)
 - [Laravel Go SavvyCal](https://github.com/jeffersongoncalves/laravel-go-savvycal)
