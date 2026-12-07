@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **750+ repositories** and still counting
+- ⚡ Fun fact: I've published **760+ repositories** and still counting
 
 ---
 
@@ -1218,11 +1218,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚜️ Privacy — Quebec Law 25</b> (1)</summary>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (2)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Quebec**](https://github.com/jeffersongoncalves/laravel-go-quebec) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec?style=flat-square) |
+| [**Laravel Go Quebec Consent**](https://github.com/jeffersongoncalves/laravel-go-quebec-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-consent?style=flat-square) |
 
 </details>
 
