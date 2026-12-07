@@ -1005,6 +1005,15 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
+<summary><b>🛡️ Privacy & Consent</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Privacy**](https://github.com/jeffersongoncalves/laravel-go-privacy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-privacy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-privacy?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
