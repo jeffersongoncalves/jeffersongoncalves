@@ -3083,6 +3083,11 @@
       "title": "Laravel Go CNPJ",
       "package": "jeffersongoncalves/laravel-go-cnpj",
       "category": "brazil"
+    },
+    {
+      "title": "Laravel Go Privacy",
+      "package": "jeffersongoncalves/laravel-go-privacy",
+      "category": "privacy"
     }
   ],
   "laravelZero": [
