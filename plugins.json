@@ -3093,6 +3093,11 @@
       "title": "Laravel Go Privacy",
       "package": "jeffersongoncalves/laravel-go-privacy",
       "category": "privacy"
+    },
+    {
+      "title": "Laravel Go Created By",
+      "package": "jeffersongoncalves/laravel-go-created-by",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
