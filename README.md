@@ -1016,7 +1016,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (7)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (8)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1025,6 +1025,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Google Ads**](https://github.com/jeffersongoncalves/laravel-go-google-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-google-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-google-ads?style=flat-square) |
 | [**Laravel Go LinkedIn Ads**](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-linkedin-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-linkedin-ads?style=flat-square) |
 | [**Laravel Go Meta Ads**](https://github.com/jeffersongoncalves/laravel-go-meta-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-meta-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-meta-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-meta-ads?style=flat-square) |
+| [**Laravel Go Semrush**](https://github.com/jeffersongoncalves/laravel-go-semrush) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-semrush?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-semrush/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-semrush?style=flat-square) |
 | [**Laravel Go TikTok Ads**](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tiktok-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-tiktok-ads?style=flat-square) |
 | [**Laravel Go Trustpilot**](https://github.com/jeffersongoncalves/laravel-go-trustpilot) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-trustpilot/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-trustpilot?style=flat-square) |
 
