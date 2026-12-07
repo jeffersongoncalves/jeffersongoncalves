@@ -2826,6 +2826,11 @@
       "title": "Laravel Rust LGPD Records",
       "package": "jeffersongoncalves/laravel-rust-lgpd-records",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD RIPD",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-ripd",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
