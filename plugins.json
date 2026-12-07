@@ -3633,6 +3633,11 @@
       "title": "Laravel Go LGPD Consent",
       "package": "jeffersongoncalves/laravel-go-lgpd-consent",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD DSAR",
+      "package": "jeffersongoncalves/laravel-go-lgpd-dsar",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
