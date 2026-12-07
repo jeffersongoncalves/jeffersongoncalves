@@ -507,6 +507,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [Laravel Go Autentique](https://github.com/jeffersongoncalves/laravel-go-autentique)
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
+- [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go Customer.io](https://github.com/jeffersongoncalves/laravel-go-customer-io)
 - [Laravel Go DataForSEO](https://github.com/jeffersongoncalves/laravel-go-dataforseo)
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)

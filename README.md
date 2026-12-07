@@ -1060,10 +1060,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚙️ Infrastructure, Queues & Logging</b> (2)</summary>
+<summary><b>⚙️ Infrastructure, Queues & Logging</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Centrifugo**](https://github.com/jeffersongoncalves/laravel-go-centrifugo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-centrifugo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-centrifugo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-centrifugo?style=flat-square) |
 | [**Laravel Go Discord Logger**](https://github.com/jeffersongoncalves/laravel-go-discord-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-discord-logger?style=flat-square) |
 | [**Laravel Go Telegram Logger**](https://github.com/jeffersongoncalves/laravel-go-telegram-logger) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-telegram-logger/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-telegram-logger?style=flat-square) |
 
