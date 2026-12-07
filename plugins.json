@@ -3833,6 +3833,11 @@
       "title": "Laravel Go Quebec",
       "package": "jeffersongoncalves/laravel-go-quebec",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go US Privacy",
+      "package": "jeffersongoncalves/laravel-go-us-privacy",
+      "category": "us-privacy"
     }
   ],
   "laravelZero": [
