@@ -2948,6 +2948,11 @@
       "title": "Laravel Go Saved Filter",
       "package": "jeffersongoncalves/laravel-go-saved-filter",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Report Url",
+      "package": "jeffersongoncalves/laravel-go-report-url",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
