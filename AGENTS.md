@@ -624,6 +624,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Instantly](https://github.com/jeffersongoncalves/laravel-go-instantly)
 - [Laravel Go Intercom](https://github.com/jeffersongoncalves/laravel-go-intercom)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
+- [Laravel Go Keywords Everywhere](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere)
 - [Laravel Go LGPD](https://github.com/jeffersongoncalves/laravel-go-lgpd)
 - [Laravel Go LGPD Audit Log](https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log)
 - [Laravel Go LGPD Consent](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent)
