@@ -927,7 +927,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>⚜️ Privacy — Quebec Law 25</b> (7)</summary>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (8)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -938,6 +938,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-incidents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-incidents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-quebec-incidents?style=flat-square) |
 | [**Laravel Rust Quebec Requests**](https://github.com/jeffersongoncalves/laravel-rust-quebec-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-quebec-requests?style=flat-square) |
 | [**Laravel Rust Quebec Retention**](https://github.com/jeffersongoncalves/laravel-rust-quebec-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-quebec-retention?style=flat-square) |
+| [**Laravel Rust Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-quebec-vendors?style=flat-square) |
 
 </details>
 
