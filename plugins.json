@@ -3713,6 +3713,11 @@
       "title": "Laravel Go Pwa Favicon",
       "package": "jeffersongoncalves/laravel-go-pwa-favicon",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Hunter",
+      "package": "jeffersongoncalves/laravel-go-hunter",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
