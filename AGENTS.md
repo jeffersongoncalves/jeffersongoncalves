@@ -521,6 +521,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Quebec](https://github.com/jeffersongoncalves/laravel-rust-quebec)
 - [Laravel Rust Quebec Audit Log](https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log)
 - [Laravel Rust Quebec Consent](https://github.com/jeffersongoncalves/laravel-rust-quebec-consent)
+- [Laravel Rust Quebec Incidents](https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents)
 - [Laravel Rust Quebec Requests](https://github.com/jeffersongoncalves/laravel-rust-quebec-requests)
 - [Laravel Rust Quebec Retention](https://github.com/jeffersongoncalves/laravel-rust-quebec-retention)
 - [Laravel Rust Queue Management](https://github.com/jeffersongoncalves/laravel-rust-queue-management)
