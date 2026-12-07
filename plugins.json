@@ -3163,6 +3163,11 @@
       "title": "Laravel Go GA4",
       "package": "jeffersongoncalves/laravel-go-ga4",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Mixpanel API",
+      "package": "jeffersongoncalves/laravel-go-mixpanel-api",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
