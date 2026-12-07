@@ -3968,6 +3968,11 @@
       "title": "Laravel Go US Privacy Requests",
       "package": "jeffersongoncalves/laravel-go-us-privacy-requests",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Go US Privacy Minors",
+      "package": "jeffersongoncalves/laravel-go-us-privacy-minors",
+      "category": "us-privacy"
     }
   ],
   "laravelZero": [
