@@ -3016,6 +3016,11 @@
       "title": "Laravel Rust HubSpot",
       "package": "jeffersongoncalves/laravel-rust-hubspot",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Favicon",
+      "package": "jeffersongoncalves/laravel-rust-favicon",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
