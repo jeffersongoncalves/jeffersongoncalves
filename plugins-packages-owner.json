@@ -430,6 +430,7 @@
   "jeffersongoncalves/laravel-rust-calendly",
   "jeffersongoncalves/laravel-rust-ccpa",
   "jeffersongoncalves/laravel-rust-ccpa-audit-log",
+  "jeffersongoncalves/laravel-rust-ccpa-breaches",
   "jeffersongoncalves/laravel-rust-ccpa-opt-out",
   "jeffersongoncalves/laravel-rust-ccpa-requests",
   "jeffersongoncalves/laravel-rust-ccpa-retention",
