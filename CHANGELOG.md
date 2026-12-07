@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Pwa Service Worker
 - Add Laravel Rust Quebec Minors
 - Add Laravel Rust Quebec PIA
 - Add Laravel Rust Quebec Vendors
@@ -580,6 +581,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
