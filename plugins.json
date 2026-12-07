@@ -3773,6 +3773,11 @@
       "title": "Laravel Go Rewardful",
       "package": "jeffersongoncalves/laravel-go-rewardful",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Go Stripe",
+      "package": "jeffersongoncalves/laravel-go-stripe",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
