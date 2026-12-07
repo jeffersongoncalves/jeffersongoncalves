@@ -3171,6 +3171,11 @@
       "title": "Laravel Rust Quebec Consent",
       "package": "jeffersongoncalves/laravel-rust-quebec-consent",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Requests",
+      "package": "jeffersongoncalves/laravel-rust-quebec-requests",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
