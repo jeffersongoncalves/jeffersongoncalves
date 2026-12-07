@@ -271,6 +271,7 @@
   "jeffersongoncalves/laravel-go-ccpa",
   "jeffersongoncalves/laravel-go-ccpa-audit-log",
   "jeffersongoncalves/laravel-go-ccpa-breaches",
+  "jeffersongoncalves/laravel-go-ccpa-minors",
   "jeffersongoncalves/laravel-go-ccpa-opt-out",
   "jeffersongoncalves/laravel-go-ccpa-requests",
   "jeffersongoncalves/laravel-go-ccpa-retention",

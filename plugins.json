@@ -3908,6 +3908,11 @@
       "title": "Laravel Go CCPA Vendors",
       "package": "jeffersongoncalves/laravel-go-ccpa-vendors",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Minors",
+      "package": "jeffersongoncalves/laravel-go-ccpa-minors",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
