@@ -3923,6 +3923,11 @@
       "title": "Laravel Go Quebec Consent",
       "package": "jeffersongoncalves/laravel-go-quebec-consent",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Requests",
+      "package": "jeffersongoncalves/laravel-go-quebec-requests",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
