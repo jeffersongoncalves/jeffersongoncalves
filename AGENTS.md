@@ -560,6 +560,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust US Privacy Notices](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices)
 - [Laravel Rust US Privacy Opt-Out](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out)
 - [Laravel Rust US Privacy Requests](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests)
+- [Laravel Rust US Privacy Vendors](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors)
 - [Laravel Rust User](https://github.com/jeffersongoncalves/laravel-rust-user)
 - [Laravel Rust Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint)
 - [Laravel Rust Webflow](https://github.com/jeffersongoncalves/laravel-rust-webflow)
