@@ -698,6 +698,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
 - [Laravel Go Webflow](https://github.com/jeffersongoncalves/laravel-go-webflow)
 - [Laravel Go Webhook Signatures](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures)
+- [Laravel Go Wistia](https://github.com/jeffersongoncalves/laravel-go-wistia)
 - [Laravel Go ZapSign](https://github.com/jeffersongoncalves/laravel-go-zapsign)
 
 ## Laravel Zero Packages
