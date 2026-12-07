@@ -3001,6 +3001,11 @@
       "title": "Laravel Rust WordPress",
       "package": "jeffersongoncalves/laravel-rust-wordpress",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Zapier",
+      "package": "jeffersongoncalves/laravel-rust-zapier",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
