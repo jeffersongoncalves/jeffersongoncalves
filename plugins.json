@@ -3648,6 +3648,11 @@
       "title": "Laravel Go LGPD Audit Log",
       "package": "jeffersongoncalves/laravel-go-lgpd-audit-log",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Incidents",
+      "package": "jeffersongoncalves/laravel-go-lgpd-incidents",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
