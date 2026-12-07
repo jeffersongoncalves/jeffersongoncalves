@@ -513,6 +513,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
+- [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
 - [Laravel Go Report Url](https://github.com/jeffersongoncalves/laravel-go-report-url)
 - [Laravel Go Saved Filter](https://github.com/jeffersongoncalves/laravel-go-saved-filter)
