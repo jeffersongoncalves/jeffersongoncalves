@@ -3048,6 +3048,11 @@
       "title": "Laravel Go Page Cache",
       "package": "jeffersongoncalves/laravel-go-page-cache",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go Ssrf Guard",
+      "package": "jeffersongoncalves/laravel-go-ssrf-guard",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
