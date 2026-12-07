@@ -1145,7 +1145,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (10)</summary>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (11)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1158,6 +1158,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go LGPD Records**](https://github.com/jeffersongoncalves/laravel-go-lgpd-records) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square) |
 | [**Laravel Go LGPD Retention**](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square) |
 | [**Laravel Go LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) |
+| [**Laravel Go LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-takedown/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square) |
 | [**Laravel Go LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square) |
 
 </details>
