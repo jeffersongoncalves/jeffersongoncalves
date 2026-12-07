@@ -664,6 +664,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads)
 - [Laravel Go Livestorm](https://github.com/jeffersongoncalves/laravel-go-livestorm)
 - [Laravel Go Locale Cookie](https://github.com/jeffersongoncalves/laravel-go-locale-cookie)
+- [Laravel Go Mail Editor](https://github.com/jeffersongoncalves/laravel-go-mail-editor)
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)
 - [Laravel Go Markdown](https://github.com/jeffersongoncalves/laravel-go-markdown)
 - [Laravel Go Markdown for Agents](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents)
