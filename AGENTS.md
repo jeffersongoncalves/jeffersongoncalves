@@ -451,6 +451,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust LGPD Consent](https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent)
 - [Laravel Rust LGPD DSAR](https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar)
 - [Laravel Rust LGPD Incidents](https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents)
+- [Laravel Rust LGPD Minors](https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors)
 - [Laravel Rust LGPD Records](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records)
 - [Laravel Rust LGPD Retention](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention)
 - [Laravel Rust LGPD RIPD](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd)
