@@ -4018,6 +4018,11 @@
       "title": "Laravel Go Github Stats",
       "package": "jeffersongoncalves/laravel-go-github-stats",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Knowledge Base",
+      "package": "jeffersongoncalves/laravel-go-knowledge-base",
+      "category": "support"
     }
   ],
   "laravelZero": [
