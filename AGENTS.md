@@ -604,6 +604,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go CCPA Opt-Out](https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out)
 - [Laravel Go CCPA Requests](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests)
 - [Laravel Go CCPA Retention](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention)
+- [Laravel Go CCPA Risk Assessments](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments)
 - [Laravel Go CCPA Vendors](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors)
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)

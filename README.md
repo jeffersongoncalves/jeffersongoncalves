@@ -1193,7 +1193,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇺🇸 Privacy — CCPA (California)</b> (9)</summary>
+<summary><b>🇺🇸 Privacy — CCPA (California)</b> (10)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1205,6 +1205,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-opt-out?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-opt-out/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa-opt-out?style=flat-square) |
 | [**Laravel Go CCPA Requests**](https://github.com/jeffersongoncalves/laravel-go-ccpa-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa-requests?style=flat-square) |
 | [**Laravel Go CCPA Retention**](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa-retention?style=flat-square) |
+| [**Laravel Go CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-risk-assessments?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-risk-assessments/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa-risk-assessments?style=flat-square) |
 | [**Laravel Go CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ccpa-vendors?style=flat-square) |
 
 </details>
