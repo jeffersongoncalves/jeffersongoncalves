@@ -3173,6 +3173,11 @@
       "title": "Laravel Go Mixpanel API",
       "package": "jeffersongoncalves/laravel-go-mixpanel-api",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Postmark",
+      "package": "jeffersongoncalves/laravel-go-postmark",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
