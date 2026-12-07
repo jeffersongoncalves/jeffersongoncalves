@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Demio
 - Add Laravel Rust Optimizely
 - Add Laravel Go ConvertKit
 - Add Laravel Rust OneSignal
@@ -527,6 +528,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
