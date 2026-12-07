@@ -3598,6 +3598,11 @@
       "title": "Laravel Go Pwa Service Worker",
       "package": "jeffersongoncalves/laravel-go-pwa-service-worker",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Teams",
+      "package": "jeffersongoncalves/laravel-go-teams",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
