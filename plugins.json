@@ -2831,6 +2831,11 @@
       "title": "Laravel Rust LGPD RIPD",
       "package": "jeffersongoncalves/laravel-rust-lgpd-ripd",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD Minors",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-minors",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
