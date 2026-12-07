@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go US Privacy Opt-Out
 - Add Laravel Go Quebec Governance
 - Add Laravel Go Quebec Minors
 - Add Laravel Go Quebec Vendors
@@ -653,6 +654,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
