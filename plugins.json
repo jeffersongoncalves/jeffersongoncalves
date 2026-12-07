@@ -2861,6 +2861,11 @@
       "title": "Laravel Rust Beehiiv",
       "package": "jeffersongoncalves/laravel-rust-beehiiv",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Adobe Analytics",
+      "package": "jeffersongoncalves/laravel-rust-adobe-analytics",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
