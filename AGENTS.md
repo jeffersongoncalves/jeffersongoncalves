@@ -556,6 +556,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go SendGrid](https://github.com/jeffersongoncalves/laravel-go-sendgrid)
 - [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)
 - [Laravel Go Snov](https://github.com/jeffersongoncalves/laravel-go-snov)
+- [Laravel Go SSO Client](https://github.com/jeffersongoncalves/laravel-go-sso-client)
 - [Laravel Go Ssrf Guard](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard)
 - [Laravel Go Telegram Logger](https://github.com/jeffersongoncalves/laravel-go-telegram-logger)
 - [Laravel Go Tolt](https://github.com/jeffersongoncalves/laravel-go-tolt)
