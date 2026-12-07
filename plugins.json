@@ -2936,6 +2936,11 @@
       "title": "Laravel Rust Klaviyo",
       "package": "jeffersongoncalves/laravel-rust-klaviyo",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Lemlist",
+      "package": "jeffersongoncalves/laravel-rust-lemlist",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
