@@ -4008,6 +4008,11 @@
       "title": "Laravel Go WhatsApp Widget",
       "package": "jeffersongoncalves/laravel-go-whatsapp-widget",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go SAML2",
+      "package": "jeffersongoncalves/laravel-go-saml2",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
