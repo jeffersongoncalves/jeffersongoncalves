@@ -3091,6 +3091,11 @@
       "title": "Laravel Rust CCPA Requests",
       "package": "jeffersongoncalves/laravel-rust-ccpa-requests",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Rust CCPA Retention",
+      "package": "jeffersongoncalves/laravel-rust-ccpa-retention",
+      "category": "ccpa"
     }
   ],
   "laravelGo": [
