@@ -927,6 +927,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (1)</summary>
+
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Quebec**](https://github.com/jeffersongoncalves/laravel-rust-quebec) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-quebec?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
