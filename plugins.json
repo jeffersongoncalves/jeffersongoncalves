@@ -3813,6 +3813,11 @@
       "title": "Laravel Go Salesforce",
       "package": "jeffersongoncalves/laravel-go-salesforce",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go HubSpot",
+      "package": "jeffersongoncalves/laravel-go-hubspot",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
