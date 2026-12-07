@@ -3938,6 +3938,11 @@
       "title": "Laravel Go Quebec Audit Log",
       "package": "jeffersongoncalves/laravel-go-quebec-audit-log",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Incidents",
+      "package": "jeffersongoncalves/laravel-go-quebec-incidents",
+      "category": "quebec"
     }
   ],
   "laravelZero": [

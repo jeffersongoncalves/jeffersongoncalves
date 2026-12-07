@@ -351,6 +351,7 @@
   "jeffersongoncalves/laravel-go-quebec",
   "jeffersongoncalves/laravel-go-quebec-audit-log",
   "jeffersongoncalves/laravel-go-quebec-consent",
+  "jeffersongoncalves/laravel-go-quebec-incidents",
   "jeffersongoncalves/laravel-go-quebec-requests",
   "jeffersongoncalves/laravel-go-quebec-retention",
   "jeffersongoncalves/laravel-go-queue-consumer",
