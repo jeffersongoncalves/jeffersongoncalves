@@ -1041,10 +1041,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>📝 Content & Localization</b> (2)</summary>
+<summary><b>📝 Content & Localization</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Locale Cookie**](https://github.com/jeffersongoncalves/laravel-go-locale-cookie) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-locale-cookie?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-locale-cookie?style=flat-square) |
 | [**Laravel Go Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-topic-normalizer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-topic-normalizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-topic-normalizer?style=flat-square) |
 | [**Laravel Go Translation Manager**](https://github.com/jeffersongoncalves/laravel-go-translation-manager) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-translation-manager?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-translation-manager/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-translation-manager?style=flat-square) |
 

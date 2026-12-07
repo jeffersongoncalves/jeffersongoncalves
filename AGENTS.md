@@ -516,6 +516,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go G2](https://github.com/jeffersongoncalves/laravel-go-g2)
 - [Laravel Go Github Readme](https://github.com/jeffersongoncalves/laravel-go-github-readme)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
+- [Laravel Go Locale Cookie](https://github.com/jeffersongoncalves/laravel-go-locale-cookie)
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
