@@ -424,6 +424,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## Laravel for Rust Crates
 
+- [Laravel Rust ActiveCampaign](https://github.com/jeffersongoncalves/laravel-rust-activecampaign)
 - [Laravel Rust Admin](https://github.com/jeffersongoncalves/laravel-rust-admin)
 - [Laravel Rust Autentique](https://github.com/jeffersongoncalves/laravel-rust-autentique)
 - [Laravel Rust Auto Translate](https://github.com/jeffersongoncalves/laravel-rust-auto-translate)
