@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Github Stats
 - Add Laravel Rust WhatsApp Widget
 - Add missing Laravel Rust and Laravel Go ports
 - Split catalog into per-section awesome-* repos
