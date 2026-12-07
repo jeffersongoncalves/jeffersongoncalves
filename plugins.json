@@ -3268,6 +3268,11 @@
       "title": "Laravel Go Service Desk",
       "package": "jeffersongoncalves/laravel-go-service-desk",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go Apollo",
+      "package": "jeffersongoncalves/laravel-go-apollo",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
