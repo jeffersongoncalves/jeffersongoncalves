@@ -3903,6 +3903,11 @@
       "title": "Laravel Go CCPA Breaches",
       "package": "jeffersongoncalves/laravel-go-ccpa-breaches",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Vendors",
+      "package": "jeffersongoncalves/laravel-go-ccpa-vendors",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
