@@ -699,6 +699,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Translation Manager](https://github.com/jeffersongoncalves/laravel-go-translation-manager)
 - [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
 - [Laravel Go Typeform](https://github.com/jeffersongoncalves/laravel-go-typeform)
+- [Laravel Go US Privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy)
 - [Laravel Go User](https://github.com/jeffersongoncalves/laravel-go-user)
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
 - [Laravel Go Webflow](https://github.com/jeffersongoncalves/laravel-go-webflow)
