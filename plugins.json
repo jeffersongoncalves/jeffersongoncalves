@@ -3136,6 +3136,11 @@
       "title": "Laravel Rust US Privacy Opt-Out",
       "package": "jeffersongoncalves/laravel-rust-us-privacy-opt-out",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Rust US Privacy Requests",
+      "package": "jeffersongoncalves/laravel-rust-us-privacy-requests",
+      "category": "us-privacy"
     }
   ],
   "laravelGo": [
