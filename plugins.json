@@ -3678,6 +3678,11 @@
       "title": "Laravel Go LGPD Takedown",
       "package": "jeffersongoncalves/laravel-go-lgpd-takedown",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go Auto Translate",
+      "package": "jeffersongoncalves/laravel-go-auto-translate",
+      "category": "content"
     }
   ],
   "laravelZero": [
