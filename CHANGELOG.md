@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Apollo
 - Add Laravel Rust Keywords Everywhere
 - Add Laravel Go Service Desk
 - Add Laravel Rust Intercom
@@ -515,6 +516,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
