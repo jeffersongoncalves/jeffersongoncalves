@@ -1100,11 +1100,12 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🧰 Developer Tools & Utilities</b> (4)</summary>
+<summary><b>🧰 Developer Tools & Utilities</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Created By**](https://github.com/jeffersongoncalves/laravel-go-created-by) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-created-by?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-created-by/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-created-by?style=flat-square) |
+| [**Laravel Go Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-fake-cartoons?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-fake-cartoons?style=flat-square) |
 | [**Laravel Go Favicon Proxy**](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-favicon-proxy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-favicon-proxy?style=flat-square) |
 | [**Laravel Go Report Url**](https://github.com/jeffersongoncalves/laravel-go-report-url) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-report-url?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-report-url/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-report-url?style=flat-square) |
 | [**Laravel Go Saved Filter**](https://github.com/jeffersongoncalves/laravel-go-saved-filter) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-saved-filter?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-saved-filter/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-saved-filter?style=flat-square) |
