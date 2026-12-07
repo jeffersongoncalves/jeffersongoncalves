@@ -192,7 +192,7 @@ ${toc}${body}
 
 ---
 
-<sub>Generated from [\`plugins.json\`](https://github.com/${OWNER}/${OWNER}/blob/master/plugins.json) — updated on every change and daily. Metrics from [stats.jeffersongoncalves.dev.br](${STATS_URL}), last refreshed ${updated}. See every list on [my profile](https://github.com/${OWNER}).</sub>
+<sub>Generated from [\`plugins.json\`](https://github.com/${OWNER}/${OWNER}/blob/master/plugins.json) — updated on every change and daily. Last refreshed ${updated}. See every list on [my profile](https://github.com/${OWNER}).</sub>
 `;
 }
 
