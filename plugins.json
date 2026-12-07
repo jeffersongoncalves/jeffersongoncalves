@@ -3823,6 +3823,11 @@
       "title": "Laravel Go GDPR",
       "package": "jeffersongoncalves/laravel-go-gdpr",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go CCPA",
+      "package": "jeffersongoncalves/laravel-go-ccpa",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
