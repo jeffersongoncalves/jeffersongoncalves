@@ -455,6 +455,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust GDPR](https://github.com/jeffersongoncalves/laravel-rust-gdpr)
 - [Laravel Rust GDPR Audit Log](https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log)
 - [Laravel Rust GDPR Breaches](https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches)
+- [Laravel Rust GDPR Children](https://github.com/jeffersongoncalves/laravel-rust-gdpr-children)
 - [Laravel Rust GDPR Consent](https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent)
 - [Laravel Rust GDPR DPIA](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia)
 - [Laravel Rust GDPR DSAR](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar)
