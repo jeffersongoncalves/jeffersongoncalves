@@ -3133,6 +3133,11 @@
       "title": "Laravel Go SSO Server",
       "package": "jeffersongoncalves/laravel-go-sso-server",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Google Ads",
+      "package": "jeffersongoncalves/laravel-go-google-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
