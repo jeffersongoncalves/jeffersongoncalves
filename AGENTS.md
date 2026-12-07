@@ -679,6 +679,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Quebec](https://github.com/jeffersongoncalves/laravel-go-quebec)
 - [Laravel Go Quebec Consent](https://github.com/jeffersongoncalves/laravel-go-quebec-consent)
 - [Laravel Go Quebec Requests](https://github.com/jeffersongoncalves/laravel-go-quebec-requests)
+- [Laravel Go Quebec Retention](https://github.com/jeffersongoncalves/laravel-go-quebec-retention)
 - [Laravel Go Queue Consumer](https://github.com/jeffersongoncalves/laravel-go-queue-consumer)
 - [Laravel Go Queue Management](https://github.com/jeffersongoncalves/laravel-go-queue-management)
 - [Laravel Go Queue Worker](https://github.com/jeffersongoncalves/laravel-go-queue-worker)
