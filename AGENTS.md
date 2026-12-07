@@ -458,6 +458,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Google Search Console](https://github.com/jeffersongoncalves/laravel-rust-google-search-console)
 - [Laravel Rust Help Desk](https://github.com/jeffersongoncalves/laravel-rust-help-desk)
 - [Laravel Rust Html Sanitizer](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer)
+- [Laravel Rust Hunter](https://github.com/jeffersongoncalves/laravel-rust-hunter)
 - [Laravel Rust Image Cache](https://github.com/jeffersongoncalves/laravel-rust-image-cache)
 - [Laravel Rust IP Reputation](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation)
 - [Laravel Rust LGPD](https://github.com/jeffersongoncalves/laravel-rust-lgpd)
