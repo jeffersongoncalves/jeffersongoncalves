@@ -3113,6 +3113,11 @@
       "title": "Laravel Go Fake Cartoons",
       "package": "jeffersongoncalves/laravel-go-fake-cartoons",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go SSO Client",
+      "package": "jeffersongoncalves/laravel-go-sso-client",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
