@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go CCPA Audit Log
 - Add Laravel Go CCPA Retention
 - Add Laravel Go CCPA Requests
 - Add Laravel Go CCPA Opt-Out
@@ -640,6 +641,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
