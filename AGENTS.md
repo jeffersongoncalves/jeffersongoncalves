@@ -585,6 +585,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## Laravel for Go Packages
 
 - [Laravel Go ActiveCampaign](https://github.com/jeffersongoncalves/laravel-go-activecampaign)
+- [Laravel Go Admin](https://github.com/jeffersongoncalves/laravel-go-admin)
 - [Laravel Go Adobe Analytics](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics)
 - [Laravel Go Ahrefs](https://github.com/jeffersongoncalves/laravel-go-ahrefs)
 - [Laravel Go Apollo](https://github.com/jeffersongoncalves/laravel-go-apollo)
