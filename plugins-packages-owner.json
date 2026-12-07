@@ -288,6 +288,7 @@
   "jeffersongoncalves/laravel-go-gdpr",
   "jeffersongoncalves/laravel-go-gdpr-audit-log",
   "jeffersongoncalves/laravel-go-gdpr-breaches",
+  "jeffersongoncalves/laravel-go-gdpr-children",
   "jeffersongoncalves/laravel-go-gdpr-consent",
   "jeffersongoncalves/laravel-go-gdpr-dsar",
   "jeffersongoncalves/laravel-go-gdpr-retention",

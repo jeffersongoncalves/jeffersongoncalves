@@ -3868,6 +3868,11 @@
       "title": "Laravel Go GDPR Vendors",
       "package": "jeffersongoncalves/laravel-go-gdpr-vendors",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go GDPR Children",
+      "package": "jeffersongoncalves/laravel-go-gdpr-children",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
