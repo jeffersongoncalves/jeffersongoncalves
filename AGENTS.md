@@ -519,6 +519,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Pwa Favicon](https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon)
 - [Laravel Rust Pwa Service Worker](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker)
 - [Laravel Rust Quebec](https://github.com/jeffersongoncalves/laravel-rust-quebec)
+- [Laravel Rust Quebec Audit Log](https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log)
 - [Laravel Rust Quebec Consent](https://github.com/jeffersongoncalves/laravel-rust-quebec-consent)
 - [Laravel Rust Quebec Requests](https://github.com/jeffersongoncalves/laravel-rust-quebec-requests)
 - [Laravel Rust Quebec Retention](https://github.com/jeffersongoncalves/laravel-rust-quebec-retention)
