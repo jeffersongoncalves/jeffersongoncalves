@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **600+ repositories** and still counting
+- ⚡ Fun fact: I've published **610+ repositories** and still counting
 
 ---
 
@@ -801,7 +801,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (9)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (10)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -809,6 +809,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Apollo**](https://github.com/jeffersongoncalves/laravel-rust-apollo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-apollo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-apollo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-apollo?style=flat-square) |
 | [**Laravel Rust Beehiiv**](https://github.com/jeffersongoncalves/laravel-rust-beehiiv) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-beehiiv/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-beehiiv?style=flat-square) |
 | [**Laravel Rust Brevo**](https://github.com/jeffersongoncalves/laravel-rust-brevo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-brevo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-brevo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-brevo?style=flat-square) |
+| [**Laravel Rust Buffer**](https://github.com/jeffersongoncalves/laravel-rust-buffer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-buffer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-buffer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-buffer?style=flat-square) |
 | [**Laravel Rust Customer.io**](https://github.com/jeffersongoncalves/laravel-rust-customer-io) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-customer-io?style=flat-square) |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
