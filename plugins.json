@@ -2836,6 +2836,11 @@
       "title": "Laravel Rust LGPD Minors",
       "package": "jeffersongoncalves/laravel-rust-lgpd-minors",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust Auto Translate",
+      "package": "jeffersongoncalves/laravel-rust-auto-translate",
+      "category": "content"
     }
   ],
   "laravelGo": [
