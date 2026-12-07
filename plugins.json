@@ -3863,6 +3863,11 @@
       "title": "Laravel Go GDPR Breaches",
       "package": "jeffersongoncalves/laravel-go-gdpr-breaches",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go GDPR Vendors",
+      "package": "jeffersongoncalves/laravel-go-gdpr-vendors",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
