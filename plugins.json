@@ -2891,6 +2891,11 @@
       "title": "Laravel Rust Calendly",
       "package": "jeffersongoncalves/laravel-rust-calendly",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Clearbit",
+      "package": "jeffersongoncalves/laravel-rust-clearbit",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
