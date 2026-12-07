@@ -2963,6 +2963,11 @@
       "title": "Laravel Go Github Readme",
       "package": "jeffersongoncalves/laravel-go-github-readme",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go npm Readme",
+      "package": "jeffersongoncalves/laravel-go-npm-readme",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
