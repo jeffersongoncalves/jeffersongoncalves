@@ -3223,6 +3223,11 @@
       "title": "Laravel Go Webhook Signatures",
       "package": "jeffersongoncalves/laravel-go-webhook-signatures",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Help Desk",
+      "package": "jeffersongoncalves/laravel-go-help-desk",
+      "category": "support"
     }
   ],
   "laravelZero": [
