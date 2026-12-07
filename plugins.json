@@ -3878,6 +3878,11 @@
       "title": "Laravel Go GDPR Records",
       "package": "jeffersongoncalves/laravel-go-gdpr-records",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go CCPA Opt-Out",
+      "package": "jeffersongoncalves/laravel-go-ccpa-opt-out",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
