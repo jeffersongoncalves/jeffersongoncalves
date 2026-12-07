@@ -3203,6 +3203,11 @@
       "title": "Laravel Go Segment",
       "package": "jeffersongoncalves/laravel-go-segment",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Semrush",
+      "package": "jeffersongoncalves/laravel-go-semrush",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
