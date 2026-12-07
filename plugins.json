@@ -3106,6 +3106,11 @@
       "title": "Laravel Rust CCPA Breaches",
       "package": "jeffersongoncalves/laravel-rust-ccpa-breaches",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Rust CCPA Notices",
+      "package": "jeffersongoncalves/laravel-rust-ccpa-notices",
+      "category": "ccpa"
     }
   ],
   "laravelGo": [
