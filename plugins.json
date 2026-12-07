@@ -2791,6 +2791,11 @@
       "title": "Laravel Rust Queue Management",
       "package": "jeffersongoncalves/laravel-rust-queue-management",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust LGPD",
+      "package": "jeffersongoncalves/laravel-rust-lgpd",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
@@ -2933,6 +2938,11 @@
       "title": "Laravel Go Translation Manager",
       "package": "jeffersongoncalves/laravel-go-translation-manager",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Saved Filter",
+      "package": "jeffersongoncalves/laravel-go-saved-filter",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
