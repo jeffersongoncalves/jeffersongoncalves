@@ -802,7 +802,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (17)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (18)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -821,6 +821,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-mailchimp?style=flat-square) |
 | [**Laravel Rust OneSignal**](https://github.com/jeffersongoncalves/laravel-rust-onesignal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-onesignal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-onesignal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-onesignal?style=flat-square) |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-postmark?style=flat-square) |
+| [**Laravel Rust Resend**](https://github.com/jeffersongoncalves/laravel-rust-resend) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-resend?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-resend/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-resend?style=flat-square) |
 | [**Laravel Rust SendGrid**](https://github.com/jeffersongoncalves/laravel-rust-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square) |
 | [**Laravel Rust Snov**](https://github.com/jeffersongoncalves/laravel-rust-snov) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-snov?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-snov?style=flat-square) |
 
