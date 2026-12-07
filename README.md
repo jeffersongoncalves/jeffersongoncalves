@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **650+ repositories** and still counting
+- ⚡ Fun fact: I've published **660+ repositories** and still counting
 
 ---
 
@@ -876,12 +876,13 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (2)</summary>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (3)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust GDPR**](https://github.com/jeffersongoncalves/laravel-rust-gdpr) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) |
 | [**Laravel Rust GDPR Consent**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-consent?style=flat-square) |
+| [**Laravel Rust GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-dsar?style=flat-square) |
 
 </details>
 
