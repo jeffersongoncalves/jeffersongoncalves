@@ -447,6 +447,7 @@
   "jeffersongoncalves/laravel-rust-gdpr",
   "jeffersongoncalves/laravel-rust-gdpr-consent",
   "jeffersongoncalves/laravel-rust-gdpr-dsar",
+  "jeffersongoncalves/laravel-rust-gdpr-retention",
   "jeffersongoncalves/laravel-rust-github-client",
   "jeffersongoncalves/laravel-rust-github-contributions",
   "jeffersongoncalves/laravel-rust-github-readme",

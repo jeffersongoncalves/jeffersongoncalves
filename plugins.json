@@ -3041,6 +3041,11 @@
       "title": "Laravel Rust GDPR DSAR",
       "package": "jeffersongoncalves/laravel-rust-gdpr-dsar",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust GDPR Retention",
+      "package": "jeffersongoncalves/laravel-rust-gdpr-retention",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [
