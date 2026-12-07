@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **700+ repositories** and still counting
+- ⚡ Fun fact: I've published **710+ repositories** and still counting
 
 ---
 
@@ -1145,7 +1145,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (9)</summary>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (10)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1154,6 +1154,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go LGPD Consent**](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-consent?style=flat-square) |
 | [**Laravel Go LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-dsar?style=flat-square) |
 | [**Laravel Go LGPD Incidents**](https://github.com/jeffersongoncalves/laravel-go-lgpd-incidents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-incidents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-incidents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-incidents?style=flat-square) |
+| [**Laravel Go LGPD Minors**](https://github.com/jeffersongoncalves/laravel-go-lgpd-minors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-minors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-minors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-minors?style=flat-square) |
 | [**Laravel Go LGPD Records**](https://github.com/jeffersongoncalves/laravel-go-lgpd-records) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-records/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-records?style=flat-square) |
 | [**Laravel Go LGPD Retention**](https://github.com/jeffersongoncalves/laravel-go-lgpd-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-retention?style=flat-square) |
 | [**Laravel Go LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-go-lgpd-ripd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-lgpd-ripd?style=flat-square) |
