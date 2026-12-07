@@ -3998,6 +3998,11 @@
       "title": "Laravel Go Quebec PIA",
       "package": "jeffersongoncalves/laravel-go-quebec-pia",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go US Privacy Assessments",
+      "package": "jeffersongoncalves/laravel-go-us-privacy-assessments",
+      "category": "us-privacy"
     }
   ],
   "laravelZero": [
