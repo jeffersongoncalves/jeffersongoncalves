@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **640+ repositories** and still counting
+- ⚡ Fun fact: I've published **650+ repositories** and still counting
 
 ---
 
@@ -955,7 +955,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (10)</summary>
+<summary><b>🔗 Integrations & Automation</b> (11)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -969,6 +969,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
 | [**Laravel Rust Typeform**](https://github.com/jeffersongoncalves/laravel-rust-typeform) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-typeform?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-typeform/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-typeform?style=flat-square) |
 | [**Laravel Rust Webflow**](https://github.com/jeffersongoncalves/laravel-rust-webflow) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webflow?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webflow/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-webflow?style=flat-square) |
+| [**Laravel Rust Wistia**](https://github.com/jeffersongoncalves/laravel-rust-wistia) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-wistia?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-wistia/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-wistia?style=flat-square) |
 
 </details>
 
