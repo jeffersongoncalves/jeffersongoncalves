@@ -2836,6 +2836,11 @@
       "title": "Laravel Rust LGPD Minors",
       "package": "jeffersongoncalves/laravel-rust-lgpd-minors",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD Takedown",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-takedown",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
@@ -3043,6 +3048,11 @@
       "title": "Laravel Go Markdown for Agents",
       "package": "jeffersongoncalves/laravel-go-markdown-for-agents",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Page Cache",
+      "package": "jeffersongoncalves/laravel-go-page-cache",
+      "category": "infra"
     }
   ],
   "laravelZero": [
