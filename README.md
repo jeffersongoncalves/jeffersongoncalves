@@ -894,7 +894,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇺🇸 Privacy — CCPA (California)</b> (8)</summary>
+<summary><b>🇺🇸 Privacy — CCPA (California)</b> (9)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -905,6 +905,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust CCPA Opt-Out**](https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-opt-out?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-opt-out/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ccpa-opt-out?style=flat-square) |
 | [**Laravel Rust CCPA Requests**](https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ccpa-requests?style=flat-square) |
 | [**Laravel Rust CCPA Retention**](https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ccpa-retention?style=flat-square) |
+| [**Laravel Rust CCPA Risk Assessments**](https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-risk-assessments?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-risk-assessments/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ccpa-risk-assessments?style=flat-square) |
 | [**Laravel Rust CCPA Vendors**](https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ccpa-vendors?style=flat-square) |
 
 </details>
