@@ -3993,6 +3993,11 @@
       "title": "Laravel Go CCPA Risk Assessments",
       "package": "jeffersongoncalves/laravel-go-ccpa-risk-assessments",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go Quebec PIA",
+      "package": "jeffersongoncalves/laravel-go-quebec-pia",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
