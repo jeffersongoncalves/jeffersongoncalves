@@ -3668,6 +3668,11 @@
       "title": "Laravel Go LGPD RIPD",
       "package": "jeffersongoncalves/laravel-go-lgpd-ripd",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Go LGPD Minors",
+      "package": "jeffersongoncalves/laravel-go-lgpd-minors",
+      "category": "lgpd"
     }
   ],
   "laravelZero": [
