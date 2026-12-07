@@ -737,6 +737,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
 - [Laravel Go Webflow](https://github.com/jeffersongoncalves/laravel-go-webflow)
 - [Laravel Go Webhook Signatures](https://github.com/jeffersongoncalves/laravel-go-webhook-signatures)
+- [Laravel Go WhatsApp Widget](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget)
 - [Laravel Go Wistia](https://github.com/jeffersongoncalves/laravel-go-wistia)
 - [Laravel Go WooCommerce](https://github.com/jeffersongoncalves/laravel-go-woocommerce)
 - [Laravel Go WordPress](https://github.com/jeffersongoncalves/laravel-go-wordpress)
