@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust CCPA Opt-Out
 - Add Laravel Rust CCPA
 - Add Laravel Rust GDPR Children
 - Add Laravel Rust GDPR DPIA
@@ -554,6 +555,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
