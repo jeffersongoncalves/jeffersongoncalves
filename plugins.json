@@ -2786,6 +2786,11 @@
       "title": "Laravel Rust Scanner Guard AWS WAF",
       "package": "jeffersongoncalves/laravel-rust-scanner-guard-aws-waf",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Queue Management",
+      "package": "jeffersongoncalves/laravel-rust-queue-management",
+      "category": "infra"
     }
   ],
   "laravelGo": [
