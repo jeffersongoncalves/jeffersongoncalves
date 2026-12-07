@@ -956,7 +956,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (11)</summary>
+<summary><b>🔗 Integrations & Automation</b> (12)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -971,6 +971,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Typeform**](https://github.com/jeffersongoncalves/laravel-rust-typeform) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-typeform?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-typeform/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-typeform?style=flat-square) |
 | [**Laravel Rust Webflow**](https://github.com/jeffersongoncalves/laravel-rust-webflow) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webflow?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webflow/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-webflow?style=flat-square) |
 | [**Laravel Rust Wistia**](https://github.com/jeffersongoncalves/laravel-rust-wistia) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-wistia?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-wistia/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-wistia?style=flat-square) |
+| [**Laravel Rust WordPress**](https://github.com/jeffersongoncalves/laravel-rust-wordpress) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-wordpress?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-wordpress/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-wordpress?style=flat-square) |
 
 </details>
 
