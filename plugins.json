@@ -3603,6 +3603,11 @@
       "title": "Laravel Go Teams",
       "package": "jeffersongoncalves/laravel-go-teams",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go User",
+      "package": "jeffersongoncalves/laravel-go-user",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
