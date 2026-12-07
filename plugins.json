@@ -3328,6 +3328,11 @@
       "title": "Laravel Go ConvertKit",
       "package": "jeffersongoncalves/laravel-go-convertkit",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Demio",
+      "package": "jeffersongoncalves/laravel-go-demio",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
