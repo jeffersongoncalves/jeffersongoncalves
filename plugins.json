@@ -3153,6 +3153,11 @@
       "title": "Laravel Go TikTok Ads",
       "package": "jeffersongoncalves/laravel-go-tiktok-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go GA4",
+      "package": "jeffersongoncalves/laravel-go-ga4",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
