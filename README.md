@@ -876,6 +876,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (1)</summary>
+
+| Crate | Release | Tests | Stars |
+|:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust GDPR**](https://github.com/jeffersongoncalves/laravel-rust-gdpr) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Crate | Release | Tests | Stars |
