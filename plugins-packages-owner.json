@@ -333,6 +333,7 @@
   "jeffersongoncalves/laravel-go-queue-management",
   "jeffersongoncalves/laravel-go-queue-worker",
   "jeffersongoncalves/laravel-go-report-url",
+  "jeffersongoncalves/laravel-go-resend",
   "jeffersongoncalves/laravel-go-saved-filter",
   "jeffersongoncalves/laravel-go-savvycal",
   "jeffersongoncalves/laravel-go-scanner-guard",
