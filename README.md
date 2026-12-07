@@ -1099,7 +1099,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>📣 Marketing, CRM & Email</b> (18)</summary>
+<summary><b>📣 Marketing, CRM & Email</b> (19)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1119,6 +1119,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Mailchimp**](https://github.com/jeffersongoncalves/laravel-go-mailchimp) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mailchimp/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mailchimp?style=flat-square) |
 | [**Laravel Go OneSignal**](https://github.com/jeffersongoncalves/laravel-go-onesignal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-onesignal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-onesignal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-onesignal?style=flat-square) |
 | [**Laravel Go Postmark**](https://github.com/jeffersongoncalves/laravel-go-postmark) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-postmark?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-postmark/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-postmark?style=flat-square) |
+| [**Laravel Go Resend**](https://github.com/jeffersongoncalves/laravel-go-resend) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-resend?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-resend/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-resend?style=flat-square) |
 | [**Laravel Go SendGrid**](https://github.com/jeffersongoncalves/laravel-go-sendgrid) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sendgrid/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sendgrid?style=flat-square) |
 | [**Laravel Go Snov**](https://github.com/jeffersongoncalves/laravel-go-snov) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-snov?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-snov?style=flat-square) |
 
