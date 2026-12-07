@@ -519,6 +519,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Github Client](https://github.com/jeffersongoncalves/laravel-go-github-client)
 - [Laravel Go Github Contributions](https://github.com/jeffersongoncalves/laravel-go-github-contributions)
 - [Laravel Go Github Readme](https://github.com/jeffersongoncalves/laravel-go-github-readme)
+- [Laravel Go Html Sanitizer](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
 - [Laravel Go Locale Cookie](https://github.com/jeffersongoncalves/laravel-go-locale-cookie)
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)

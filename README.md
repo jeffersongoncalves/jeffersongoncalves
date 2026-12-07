@@ -1012,10 +1012,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (11)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (12)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-html-sanitizer?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-html-sanitizer/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-html-sanitizer?style=flat-square) |
 | [**Laravel Go IP Reputation**](https://github.com/jeffersongoncalves/laravel-go-ip-reputation) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ip-reputation?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ip-reputation/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ip-reputation?style=flat-square) |
 | [**Laravel Go Scanner Guard**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard?style=flat-square) |
 | [**Laravel Go Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-apache/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square) |
