@@ -2976,6 +2976,11 @@
       "title": "Laravel Rust Stripe",
       "package": "jeffersongoncalves/laravel-rust-stripe",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust Typeform",
+      "package": "jeffersongoncalves/laravel-rust-typeform",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
