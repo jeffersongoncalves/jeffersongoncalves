@@ -3238,6 +3238,11 @@
       "title": "Laravel Go Help Desk",
       "package": "jeffersongoncalves/laravel-go-help-desk",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go ActiveCampaign",
+      "package": "jeffersongoncalves/laravel-go-activecampaign",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
