@@ -3058,6 +3058,11 @@
       "title": "Laravel Go Ssrf Guard",
       "package": "jeffersongoncalves/laravel-go-ssrf-guard",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Image Cache",
+      "package": "jeffersongoncalves/laravel-go-image-cache",
+      "category": "infra"
     }
   ],
   "laravelZero": [
