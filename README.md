@@ -817,10 +817,11 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (8)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (9)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
+| [**Laravel Rust Ahrefs**](https://github.com/jeffersongoncalves/laravel-rust-ahrefs) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ahrefs?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ahrefs/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-ahrefs?style=flat-square) |
 | [**Laravel Rust DataForSEO**](https://github.com/jeffersongoncalves/laravel-rust-dataforseo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-dataforseo?style=flat-square) |
 | [**Laravel Rust G2**](https://github.com/jeffersongoncalves/laravel-rust-g2) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-g2?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-g2/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-g2?style=flat-square) |
 | [**Laravel Rust Google Ads**](https://github.com/jeffersongoncalves/laravel-rust-google-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-google-ads?style=flat-square) |
