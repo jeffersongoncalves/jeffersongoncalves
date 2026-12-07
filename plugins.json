@@ -3963,6 +3963,11 @@
       "title": "Laravel Go US Privacy Opt-Out",
       "package": "jeffersongoncalves/laravel-go-us-privacy-opt-out",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Go US Privacy Requests",
+      "package": "jeffersongoncalves/laravel-go-us-privacy-requests",
+      "category": "us-privacy"
     }
   ],
   "laravelZero": [
