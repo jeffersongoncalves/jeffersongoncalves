@@ -2951,6 +2951,11 @@
       "title": "Laravel Rust OneSignal",
       "package": "jeffersongoncalves/laravel-rust-onesignal",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Optimizely",
+      "package": "jeffersongoncalves/laravel-rust-optimizely",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
