@@ -3683,6 +3683,11 @@
       "title": "Laravel Go Auto Translate",
       "package": "jeffersongoncalves/laravel-go-auto-translate",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Short URL",
+      "package": "jeffersongoncalves/laravel-go-short-url",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
