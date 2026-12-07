@@ -616,6 +616,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go GDPR](https://github.com/jeffersongoncalves/laravel-go-gdpr)
 - [Laravel Go GDPR Audit Log](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log)
 - [Laravel Go GDPR Breaches](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches)
+- [Laravel Go GDPR Children](https://github.com/jeffersongoncalves/laravel-go-gdpr-children)
 - [Laravel Go GDPR Consent](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent)
 - [Laravel Go GDPR DSAR](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar)
 - [Laravel Go GDPR Retention](https://github.com/jeffersongoncalves/laravel-go-gdpr-retention)

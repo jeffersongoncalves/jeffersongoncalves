@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **740+ repositories** and still counting
+- ⚡ Fun fact: I've published **750+ repositories** and still counting
 
 ---
 
@@ -1175,13 +1175,14 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (7)</summary>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (8)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go GDPR**](https://github.com/jeffersongoncalves/laravel-go-gdpr) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr?style=flat-square) |
 | [**Laravel Go GDPR Audit Log**](https://github.com/jeffersongoncalves/laravel-go-gdpr-audit-log) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-audit-log?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-audit-log/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-audit-log?style=flat-square) |
 | [**Laravel Go GDPR Breaches**](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-breaches?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-breaches/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-breaches?style=flat-square) |
+| [**Laravel Go GDPR Children**](https://github.com/jeffersongoncalves/laravel-go-gdpr-children) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-children?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-children/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-children?style=flat-square) |
 | [**Laravel Go GDPR Consent**](https://github.com/jeffersongoncalves/laravel-go-gdpr-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-consent?style=flat-square) |
 | [**Laravel Go GDPR DSAR**](https://github.com/jeffersongoncalves/laravel-go-gdpr-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-dsar?style=flat-square) |
 | [**Laravel Go GDPR Retention**](https://github.com/jeffersongoncalves/laravel-go-gdpr-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-gdpr-retention?style=flat-square) |
