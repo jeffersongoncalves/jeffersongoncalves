@@ -3176,6 +3176,11 @@
       "title": "Laravel Rust Quebec Requests",
       "package": "jeffersongoncalves/laravel-rust-quebec-requests",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec Retention",
+      "package": "jeffersongoncalves/laravel-rust-quebec-retention",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
