@@ -1026,10 +1026,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🎯 Ads, SEO & Reviews</b> (8)</summary>
+<summary><b>🎯 Ads, SEO & Reviews</b> (9)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Ahrefs**](https://github.com/jeffersongoncalves/laravel-go-ahrefs) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ahrefs?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ahrefs/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ahrefs?style=flat-square) |
 | [**Laravel Go DataForSEO**](https://github.com/jeffersongoncalves/laravel-go-dataforseo) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-dataforseo?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-dataforseo/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-dataforseo?style=flat-square) |
 | [**Laravel Go G2**](https://github.com/jeffersongoncalves/laravel-go-g2) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-g2?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-g2/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-g2?style=flat-square) |
 | [**Laravel Go Google Ads**](https://github.com/jeffersongoncalves/laravel-go-google-ads) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-google-ads?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-google-ads/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-google-ads?style=flat-square) |
