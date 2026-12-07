@@ -3788,6 +3788,11 @@
       "title": "Laravel Go Webflow",
       "package": "jeffersongoncalves/laravel-go-webflow",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Wistia",
+      "package": "jeffersongoncalves/laravel-go-wistia",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
