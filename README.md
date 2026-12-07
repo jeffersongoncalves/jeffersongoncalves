@@ -987,6 +987,15 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
 <details>
+<summary><b>📊 Analytics & Tracking</b> (1)</summary>
+
+| Package | Release | Tests | Stars |
+|:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ga4?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ga4?style=flat-square) |
+
+</details>
+
+<details>
 <summary><b>📣 Marketing, CRM & Email</b> (4)</summary>
 
 | Package | Release | Tests | Stars |
