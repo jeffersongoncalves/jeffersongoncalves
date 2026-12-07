@@ -2978,6 +2978,11 @@
       "title": "Laravel Go Topic Normalizer",
       "package": "jeffersongoncalves/laravel-go-topic-normalizer",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Favicon Proxy",
+      "package": "jeffersongoncalves/laravel-go-favicon-proxy",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
