@@ -685,6 +685,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go SSO Client](https://github.com/jeffersongoncalves/laravel-go-sso-client)
 - [Laravel Go SSO Server](https://github.com/jeffersongoncalves/laravel-go-sso-server)
 - [Laravel Go Ssrf Guard](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard)
+- [Laravel Go Stripe](https://github.com/jeffersongoncalves/laravel-go-stripe)
 - [Laravel Go Teams](https://github.com/jeffersongoncalves/laravel-go-teams)
 - [Laravel Go Telegram Logger](https://github.com/jeffersongoncalves/laravel-go-telegram-logger)
 - [Laravel Go TikTok Ads](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads)

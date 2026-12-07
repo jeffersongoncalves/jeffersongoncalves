@@ -1214,7 +1214,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>💳 Payments, Commerce & Affiliates</b> (6)</summary>
+<summary><b>💳 Payments, Commerce & Affiliates</b> (7)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1223,6 +1223,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go PartnerStack**](https://github.com/jeffersongoncalves/laravel-go-partnerstack) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-partnerstack?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-partnerstack/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-partnerstack?style=flat-square) |
 | [**Laravel Go Rewardful**](https://github.com/jeffersongoncalves/laravel-go-rewardful) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-rewardful?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-rewardful/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-rewardful?style=flat-square) |
 | [**Laravel Go Shopify**](https://github.com/jeffersongoncalves/laravel-go-shopify) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-shopify?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-shopify?style=flat-square) |
+| [**Laravel Go Stripe**](https://github.com/jeffersongoncalves/laravel-go-stripe) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-stripe?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-stripe/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-stripe?style=flat-square) |
 | [**Laravel Go Tolt**](https://github.com/jeffersongoncalves/laravel-go-tolt) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tolt?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tolt/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-tolt?style=flat-square) |
 
 </details>
