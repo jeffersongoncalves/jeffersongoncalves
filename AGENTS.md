@@ -538,6 +538,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Beehiiv](https://github.com/jeffersongoncalves/laravel-go-beehiiv)
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
 - [Laravel Go Brevo](https://github.com/jeffersongoncalves/laravel-go-brevo)
+- [Laravel Go Buffer](https://github.com/jeffersongoncalves/laravel-go-buffer)
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
 - [Laravel Go CNPJ](https://github.com/jeffersongoncalves/laravel-go-cnpj)
