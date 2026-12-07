@@ -3843,6 +3843,11 @@
       "title": "Laravel Go GDPR Consent",
       "package": "jeffersongoncalves/laravel-go-gdpr-consent",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Go GDPR DSAR",
+      "package": "jeffersongoncalves/laravel-go-gdpr-dsar",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
