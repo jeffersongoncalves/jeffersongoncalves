@@ -876,11 +876,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (1)</summary>
+<summary><b>🇪🇺 Privacy — GDPR (EU)</b> (2)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust GDPR**](https://github.com/jeffersongoncalves/laravel-rust-gdpr) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr?style=flat-square) |
+| [**Laravel Rust GDPR Consent**](https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-gdpr-consent?style=flat-square) |
 
 </details>
 
