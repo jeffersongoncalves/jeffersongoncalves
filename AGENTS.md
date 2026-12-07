@@ -727,6 +727,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go US Privacy Minors](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors)
 - [Laravel Go US Privacy Opt-Out](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out)
 - [Laravel Go US Privacy Requests](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests)
+- [Laravel Go US Privacy Vendors](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors)
 - [Laravel Go User](https://github.com/jeffersongoncalves/laravel-go-user)
 - [Laravel Go Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint)
 - [Laravel Go Webflow](https://github.com/jeffersongoncalves/laravel-go-webflow)

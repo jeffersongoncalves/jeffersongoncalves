@@ -1209,7 +1209,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇺🇸 Privacy — US state laws</b> (4)</summary>
+<summary><b>🇺🇸 Privacy — US state laws</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1217,6 +1217,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go US Privacy Minors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-minors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-minors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-us-privacy-minors?style=flat-square) |
 | [**Laravel Go US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-opt-out?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-opt-out/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-us-privacy-opt-out?style=flat-square) |
 | [**Laravel Go US Privacy Requests**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-us-privacy-requests?style=flat-square) |
+| [**Laravel Go US Privacy Vendors**](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-us-privacy-vendors?style=flat-square) |
 
 </details>
 
