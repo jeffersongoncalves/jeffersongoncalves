@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Lemlist
 - Add Laravel Go Brevo
 - Add Laravel Rust Klaviyo
 - Add Laravel Go Ahrefs
@@ -519,6 +520,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
