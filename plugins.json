@@ -2916,6 +2916,11 @@
       "title": "Laravel Rust Google Search Console",
       "package": "jeffersongoncalves/laravel-rust-google-search-console",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Rust Hunter",
+      "package": "jeffersongoncalves/laravel-rust-hunter",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
