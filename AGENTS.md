@@ -522,6 +522,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust SSO Client](https://github.com/jeffersongoncalves/laravel-rust-sso-client)
 - [Laravel Rust SSO Server](https://github.com/jeffersongoncalves/laravel-rust-sso-server)
 - [Laravel Rust Ssrf Guard](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard)
+- [Laravel Rust Stripe](https://github.com/jeffersongoncalves/laravel-rust-stripe)
 - [Laravel Rust Teams](https://github.com/jeffersongoncalves/laravel-rust-teams)
 - [Laravel Rust Telegram Logger](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger)
 - [Laravel Rust TikTok Ads](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads)
