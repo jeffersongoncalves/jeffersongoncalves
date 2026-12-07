@@ -3898,6 +3898,11 @@
       "title": "Laravel Go CCPA Audit Log",
       "package": "jeffersongoncalves/laravel-go-ccpa-audit-log",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Breaches",
+      "package": "jeffersongoncalves/laravel-go-ccpa-breaches",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
