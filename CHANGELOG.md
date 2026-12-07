@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Help Desk
 - Add Laravel Rust Dub
 - Add Laravel Go Webhook Signatures
 - Add Laravel Rust Demio
@@ -505,6 +506,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
