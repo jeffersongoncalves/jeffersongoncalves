@@ -538,6 +538,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Wistia](https://github.com/jeffersongoncalves/laravel-rust-wistia)
 - [Laravel Rust WooCommerce](https://github.com/jeffersongoncalves/laravel-rust-woocommerce)
 - [Laravel Rust WordPress](https://github.com/jeffersongoncalves/laravel-rust-wordpress)
+- [Laravel Rust Zapier](https://github.com/jeffersongoncalves/laravel-rust-zapier)
 - [Laravel Rust ZapSign](https://github.com/jeffersongoncalves/laravel-rust-zapsign)
 
 ## Laravel for Go Packages
