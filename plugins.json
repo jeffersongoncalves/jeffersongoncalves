@@ -2961,6 +2961,11 @@
       "title": "Laravel Rust Paddle",
       "package": "jeffersongoncalves/laravel-rust-paddle",
       "category": "commerce"
+    },
+    {
+      "title": "Laravel Rust Resend",
+      "package": "jeffersongoncalves/laravel-rust-resend",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
