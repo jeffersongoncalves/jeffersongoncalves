@@ -2871,6 +2871,11 @@
       "title": "Laravel Rust Apollo",
       "package": "jeffersongoncalves/laravel-rust-apollo",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Ahrefs",
+      "package": "jeffersongoncalves/laravel-rust-ahrefs",
+      "category": "ads-seo"
     }
   ],
   "laravelGo": [
