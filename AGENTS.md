@@ -648,6 +648,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
 - [Laravel Go Keywords Everywhere](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere)
 - [Laravel Go Klaviyo](https://github.com/jeffersongoncalves/laravel-go-klaviyo)
+- [Laravel Go Knowledge Base](https://github.com/jeffersongoncalves/laravel-go-knowledge-base)
 - [Laravel Go Lemlist](https://github.com/jeffersongoncalves/laravel-go-lemlist)
 - [Laravel Go LGPD](https://github.com/jeffersongoncalves/laravel-go-lgpd)
 - [Laravel Go LGPD Audit Log](https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log)

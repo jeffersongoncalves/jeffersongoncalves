@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **770+ repositories** and still counting
+- ⚡ Fun fact: I've published **780+ repositories** and still counting
 
 ---
 
@@ -1302,12 +1302,13 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>💬 Support & Help Desk</b> (4)</summary>
+<summary><b>💬 Support & Help Desk</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Help Desk**](https://github.com/jeffersongoncalves/laravel-go-help-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-help-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-help-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-help-desk?style=flat-square) |
 | [**Laravel Go Intercom**](https://github.com/jeffersongoncalves/laravel-go-intercom) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-intercom?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-intercom/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-intercom?style=flat-square) |
+| [**Laravel Go Knowledge Base**](https://github.com/jeffersongoncalves/laravel-go-knowledge-base) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-knowledge-base?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-knowledge-base/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-knowledge-base?style=flat-square) |
 | [**Laravel Go Service Desk**](https://github.com/jeffersongoncalves/laravel-go-service-desk) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-service-desk?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-service-desk/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-service-desk?style=flat-square) |
 | [**Laravel Go WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-go-whatsapp-widget) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-whatsapp-widget?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-whatsapp-widget/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-whatsapp-widget?style=flat-square) |
 
