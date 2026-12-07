@@ -2956,6 +2956,11 @@
       "title": "Laravel Rust Optimizely",
       "package": "jeffersongoncalves/laravel-rust-optimizely",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Paddle",
+      "package": "jeffersongoncalves/laravel-rust-paddle",
+      "category": "commerce"
     }
   ],
   "laravelGo": [
