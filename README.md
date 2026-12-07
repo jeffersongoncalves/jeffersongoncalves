@@ -912,11 +912,12 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇺🇸 Privacy — US state laws</b> (1)</summary>
+<summary><b>🇺🇸 Privacy — US state laws</b> (2)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust US Privacy**](https://github.com/jeffersongoncalves/laravel-rust-us-privacy) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square) |
+| [**Laravel Rust US Privacy Opt-Out**](https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy-opt-out/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-us-privacy-opt-out?style=flat-square) |
 
 </details>
 
