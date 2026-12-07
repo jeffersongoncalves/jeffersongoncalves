@@ -724,6 +724,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Trustpilot](https://github.com/jeffersongoncalves/laravel-go-trustpilot)
 - [Laravel Go Typeform](https://github.com/jeffersongoncalves/laravel-go-typeform)
 - [Laravel Go US Privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy)
+- [Laravel Go US Privacy Minors](https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors)
 - [Laravel Go US Privacy Opt-Out](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out)
 - [Laravel Go US Privacy Requests](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests)
 - [Laravel Go User](https://github.com/jeffersongoncalves/laravel-go-user)
