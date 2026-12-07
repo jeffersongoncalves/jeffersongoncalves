@@ -3201,6 +3201,11 @@
       "title": "Laravel Rust Quebec Vendors",
       "package": "jeffersongoncalves/laravel-rust-quebec-vendors",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Rust Quebec PIA",
+      "package": "jeffersongoncalves/laravel-rust-quebec-pia",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
