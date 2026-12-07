@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go GDPR Consent
 - Add Laravel Go US Privacy
 - Add Laravel Go Quebec
 - Add Laravel Go CCPA
@@ -629,6 +630,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
