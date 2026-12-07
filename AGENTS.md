@@ -679,6 +679,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Quebec](https://github.com/jeffersongoncalves/laravel-go-quebec)
 - [Laravel Go Quebec Audit Log](https://github.com/jeffersongoncalves/laravel-go-quebec-audit-log)
 - [Laravel Go Quebec Consent](https://github.com/jeffersongoncalves/laravel-go-quebec-consent)
+- [Laravel Go Quebec Governance](https://github.com/jeffersongoncalves/laravel-go-quebec-governance)
 - [Laravel Go Quebec Incidents](https://github.com/jeffersongoncalves/laravel-go-quebec-incidents)
 - [Laravel Go Quebec Minors](https://github.com/jeffersongoncalves/laravel-go-quebec-minors)
 - [Laravel Go Quebec Requests](https://github.com/jeffersongoncalves/laravel-go-quebec-requests)
