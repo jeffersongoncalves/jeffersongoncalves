@@ -3308,6 +3308,11 @@
       "title": "Laravel Go Calendly",
       "package": "jeffersongoncalves/laravel-go-calendly",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Clearbit",
+      "package": "jeffersongoncalves/laravel-go-clearbit",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
