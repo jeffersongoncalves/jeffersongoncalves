@@ -2886,6 +2886,11 @@
       "title": "Laravel Rust Buffer",
       "package": "jeffersongoncalves/laravel-rust-buffer",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Calendly",
+      "package": "jeffersongoncalves/laravel-rust-calendly",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
