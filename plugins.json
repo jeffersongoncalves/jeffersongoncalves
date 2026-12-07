@@ -3768,6 +3768,11 @@
       "title": "Laravel Go Resend",
       "package": "jeffersongoncalves/laravel-go-resend",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Rewardful",
+      "package": "jeffersongoncalves/laravel-go-rewardful",
+      "category": "commerce"
     }
   ],
   "laravelZero": [
