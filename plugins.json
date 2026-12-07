@@ -2856,6 +2856,11 @@
       "title": "Laravel Rust ActiveCampaign",
       "package": "jeffersongoncalves/laravel-rust-activecampaign",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Beehiiv",
+      "package": "jeffersongoncalves/laravel-rust-beehiiv",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
