@@ -2896,6 +2896,11 @@
       "title": "Laravel Rust Clearbit",
       "package": "jeffersongoncalves/laravel-rust-clearbit",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust ConvertKit",
+      "package": "jeffersongoncalves/laravel-rust-convertkit",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
