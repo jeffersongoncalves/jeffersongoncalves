@@ -447,6 +447,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Image Cache](https://github.com/jeffersongoncalves/laravel-rust-image-cache)
 - [Laravel Rust IP Reputation](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation)
 - [Laravel Rust LGPD](https://github.com/jeffersongoncalves/laravel-rust-lgpd)
+- [Laravel Rust LGPD Consent](https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent)
 - [Laravel Rust LGPD Vendors](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors)
 - [Laravel Rust LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads)
 - [Laravel Rust Locale Cookie](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie)
