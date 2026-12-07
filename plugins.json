@@ -2846,6 +2846,11 @@
       "title": "Laravel Rust Short URL",
       "package": "jeffersongoncalves/laravel-rust-short-url",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Queue Worker",
+      "package": "jeffersongoncalves/laravel-rust-queue-worker",
+      "category": "infra"
     }
   ],
   "laravelGo": [

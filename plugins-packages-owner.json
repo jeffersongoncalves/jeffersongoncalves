@@ -436,6 +436,7 @@
   "jeffersongoncalves/laravel-rust-privacy",
   "jeffersongoncalves/laravel-rust-pwa-service-worker",
   "jeffersongoncalves/laravel-rust-queue-management",
+  "jeffersongoncalves/laravel-rust-queue-worker",
   "jeffersongoncalves/laravel-rust-report-url",
   "jeffersongoncalves/laravel-rust-saved-filter",
   "jeffersongoncalves/laravel-rust-savvycal",
