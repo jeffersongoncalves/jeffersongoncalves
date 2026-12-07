@@ -1052,10 +1052,11 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (2)</summary>
+<summary><b>🔗 Integrations & Automation</b> (3)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
+| [**Laravel Go Github Client**](https://github.com/jeffersongoncalves/laravel-go-github-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-github-client?style=flat-square) |
 | [**Laravel Go Github Readme**](https://github.com/jeffersongoncalves/laravel-go-github-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-github-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-github-readme?style=flat-square) |
 | [**Laravel Go npm Readme**](https://github.com/jeffersongoncalves/laravel-go-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-npm-readme?style=flat-square) |
 
