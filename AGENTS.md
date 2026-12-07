@@ -455,7 +455,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust LGPD Records](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records)
 - [Laravel Rust LGPD Retention](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention)
 - [Laravel Rust LGPD RIPD](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd)
-- [Laravel Rust LGPD Takedown](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown)
 - [Laravel Rust LGPD Vendors](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors)
 - [Laravel Rust LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads)
 - [Laravel Rust Locale Cookie](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie)
