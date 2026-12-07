@@ -1004,13 +1004,14 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🇧🇷 Brazil</b> (4)</summary>
+<summary><b>🇧🇷 Brazil</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Autentique**](https://github.com/jeffersongoncalves/laravel-go-autentique) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-autentique?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-autentique/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-autentique?style=flat-square) |
 | [**Laravel Go Brazil Holidays**](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square) |
 | [**Laravel Go CEP**](https://github.com/jeffersongoncalves/laravel-go-cep) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-cep?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-cep/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-cep?style=flat-square) |
+| [**Laravel Go CNPJ**](https://github.com/jeffersongoncalves/laravel-go-cnpj) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-cnpj?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-cnpj/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-cnpj?style=flat-square) |
 | [**Laravel Go ZapSign**](https://github.com/jeffersongoncalves/laravel-go-zapsign) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-zapsign?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-zapsign/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-zapsign?style=flat-square) |
 
 </details>
