@@ -532,7 +532,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
 - [Laravel Go Page Cache](https://github.com/jeffersongoncalves/laravel-go-page-cache)
-- [Laravel Go Page Visits](https://github.com/jeffersongoncalves/laravel-go-page-visits)
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
 - [Laravel Go Report Url](https://github.com/jeffersongoncalves/laravel-go-report-url)
 - [Laravel Go Saved Filter](https://github.com/jeffersongoncalves/laravel-go-saved-filter)
