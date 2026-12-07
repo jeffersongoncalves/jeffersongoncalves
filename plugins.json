@@ -2953,6 +2953,11 @@
       "title": "Laravel Go Report Url",
       "package": "jeffersongoncalves/laravel-go-report-url",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Github Readme",
+      "package": "jeffersongoncalves/laravel-go-github-readme",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
