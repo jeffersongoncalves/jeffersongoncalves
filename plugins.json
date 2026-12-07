@@ -3248,6 +3248,11 @@
       "title": "Laravel Go Beehiiv",
       "package": "jeffersongoncalves/laravel-go-beehiiv",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Adobe Analytics",
+      "package": "jeffersongoncalves/laravel-go-adobe-analytics",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
