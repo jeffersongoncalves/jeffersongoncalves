@@ -3031,6 +3031,11 @@
       "title": "Laravel Rust GDPR",
       "package": "jeffersongoncalves/laravel-rust-gdpr",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust GDPR Consent",
+      "package": "jeffersongoncalves/laravel-rust-gdpr-consent",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [
