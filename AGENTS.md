@@ -444,6 +444,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Created By](https://github.com/jeffersongoncalves/laravel-rust-created-by)
 - [Laravel Rust Customer.io](https://github.com/jeffersongoncalves/laravel-rust-customer-io)
 - [Laravel Rust DataForSEO](https://github.com/jeffersongoncalves/laravel-rust-dataforseo)
+- [Laravel Rust Demio](https://github.com/jeffersongoncalves/laravel-rust-demio)
 - [Laravel Rust Discord Logger](https://github.com/jeffersongoncalves/laravel-rust-discord-logger)
 - [Laravel Rust Fake Cartoons](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons)
 - [Laravel Rust Favicon Proxy](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy)
