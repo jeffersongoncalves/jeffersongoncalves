@@ -2816,6 +2816,11 @@
       "title": "Laravel Rust LGPD Audit Log",
       "package": "jeffersongoncalves/laravel-rust-lgpd-audit-log",
       "category": "lgpd"
+    },
+    {
+      "title": "Laravel Rust LGPD Incidents",
+      "package": "jeffersongoncalves/laravel-rust-lgpd-incidents",
+      "category": "lgpd"
     }
   ],
   "laravelGo": [
