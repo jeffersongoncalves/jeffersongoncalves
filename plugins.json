@@ -2946,6 +2946,11 @@
       "title": "Laravel Rust Livestorm",
       "package": "jeffersongoncalves/laravel-rust-livestorm",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust OneSignal",
+      "package": "jeffersongoncalves/laravel-rust-onesignal",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
