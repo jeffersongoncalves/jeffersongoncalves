@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Ssrf Guard
 - Add Laravel Go Page Cache
 - Add Laravel Rust LGPD Takedown
 - Add Laravel Go Markdown for Agents
@@ -469,6 +470,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
