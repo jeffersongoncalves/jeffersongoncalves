@@ -3703,6 +3703,11 @@
       "title": "Laravel Go Google Search Console",
       "package": "jeffersongoncalves/laravel-go-google-search-console",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go Favicon",
+      "package": "jeffersongoncalves/laravel-go-favicon",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
