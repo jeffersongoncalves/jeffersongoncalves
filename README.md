@@ -955,7 +955,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (8)</summary>
+<summary><b>🔗 Integrations & Automation</b> (9)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -967,6 +967,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Livestorm**](https://github.com/jeffersongoncalves/laravel-rust-livestorm) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-livestorm?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-livestorm/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-livestorm?style=flat-square) |
 | [**Laravel Rust npm Readme**](https://github.com/jeffersongoncalves/laravel-rust-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) |
 | [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
+| [**Laravel Rust Typeform**](https://github.com/jeffersongoncalves/laravel-rust-typeform) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-typeform?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-typeform/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-typeform?style=flat-square) |
 
 </details>
 
