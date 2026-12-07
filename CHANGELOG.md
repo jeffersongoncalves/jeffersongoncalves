@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust CCPA Breaches
 - Add Laravel Rust CCPA Audit Log
 - Add Laravel Rust CCPA Retention
 - Add Laravel Rust CCPA Requests
@@ -558,6 +559,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
