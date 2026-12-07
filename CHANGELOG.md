@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go SSO Client
 - Add Laravel Rust Adobe Analytics
 - Add Laravel Go Fake Cartoons
 - Add Laravel Rust Beehiiv
@@ -483,6 +484,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
