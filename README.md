@@ -838,12 +838,13 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (3)</summary>
+<summary><b>🇧🇷 Privacy — LGPD (Brazil)</b> (4)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
 | [**Laravel Rust LGPD**](https://github.com/jeffersongoncalves/laravel-rust-lgpd) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd?style=flat-square) |
 | [**Laravel Rust LGPD Consent**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-consent?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-consent/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-consent?style=flat-square) |
+| [**Laravel Rust LGPD DSAR**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-dsar?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-dsar/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-dsar?style=flat-square) |
 | [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-lgpd-vendors?style=flat-square) |
 
 </details>
