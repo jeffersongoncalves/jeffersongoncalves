@@ -3333,6 +3333,11 @@
       "title": "Laravel Go Demio",
       "package": "jeffersongoncalves/laravel-go-demio",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Dub",
+      "package": "jeffersongoncalves/laravel-go-dub",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
