@@ -949,7 +949,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 </details>
 
 <details>
-<summary><b>🔗 Integrations & Automation</b> (7)</summary>
+<summary><b>🔗 Integrations & Automation</b> (8)</summary>
 
 | Crate | Release | Tests | Stars |
 |:------|:-------:|:-----:|:-----:|
@@ -958,6 +958,7 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 | [**Laravel Rust Github Client**](https://github.com/jeffersongoncalves/laravel-rust-github-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-client?style=flat-square) |
 | [**Laravel Rust Github Contributions**](https://github.com/jeffersongoncalves/laravel-rust-github-contributions) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square) |
 | [**Laravel Rust Github Readme**](https://github.com/jeffersongoncalves/laravel-rust-github-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-github-readme?style=flat-square) |
+| [**Laravel Rust Livestorm**](https://github.com/jeffersongoncalves/laravel-rust-livestorm) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-livestorm?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-livestorm/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-livestorm?style=flat-square) |
 | [**Laravel Rust npm Readme**](https://github.com/jeffersongoncalves/laravel-rust-npm-readme) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-npm-readme/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-npm-readme?style=flat-square) |
 | [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-savvycal/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-rust-savvycal?style=flat-square) |
 
