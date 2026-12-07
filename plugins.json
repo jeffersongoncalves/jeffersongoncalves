@@ -2966,6 +2966,11 @@
       "title": "Laravel Rust Resend",
       "package": "jeffersongoncalves/laravel-rust-resend",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Rewardful",
+      "package": "jeffersongoncalves/laravel-rust-rewardful",
+      "category": "commerce"
     }
   ],
   "laravelGo": [

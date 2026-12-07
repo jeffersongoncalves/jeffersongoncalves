@@ -491,6 +491,7 @@
   "jeffersongoncalves/laravel-rust-queue-worker",
   "jeffersongoncalves/laravel-rust-report-url",
   "jeffersongoncalves/laravel-rust-resend",
+  "jeffersongoncalves/laravel-rust-rewardful",
   "jeffersongoncalves/laravel-rust-saved-filter",
   "jeffersongoncalves/laravel-rust-savvycal",
   "jeffersongoncalves/laravel-rust-scanner-guard",
