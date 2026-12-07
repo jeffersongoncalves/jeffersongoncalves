@@ -3818,6 +3818,11 @@
       "title": "Laravel Go HubSpot",
       "package": "jeffersongoncalves/laravel-go-hubspot",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go GDPR",
+      "package": "jeffersongoncalves/laravel-go-gdpr",
+      "category": "gdpr"
     }
   ],
   "laravelZero": [
