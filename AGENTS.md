@@ -649,6 +649,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Semrush](https://github.com/jeffersongoncalves/laravel-go-semrush)
 - [Laravel Go SendGrid](https://github.com/jeffersongoncalves/laravel-go-sendgrid)
 - [Laravel Go Service Desk](https://github.com/jeffersongoncalves/laravel-go-service-desk)
+- [Laravel Go Session Management](https://github.com/jeffersongoncalves/laravel-go-session-management)
 - [Laravel Go Shopify](https://github.com/jeffersongoncalves/laravel-go-shopify)
 - [Laravel Go Snov](https://github.com/jeffersongoncalves/laravel-go-snov)
 - [Laravel Go SSO Client](https://github.com/jeffersongoncalves/laravel-go-sso-client)

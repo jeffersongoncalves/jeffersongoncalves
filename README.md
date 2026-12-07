@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **690+ repositories** and still counting
+- ⚡ Fun fact: I've published **700+ repositories** and still counting
 
 ---
 
@@ -1158,7 +1158,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>🔐 Auth, SSO & Security</b> (19)</summary>
+<summary><b>🔐 Auth, SSO & Security</b> (20)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1174,6 +1174,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Scanner Guard nginx**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-nginx) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-nginx?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-nginx/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-nginx?style=flat-square) |
 | [**Laravel Go Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-traefik?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-traefik/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-scanner-guard-traefik?style=flat-square) |
 | [**Laravel Go Security Headers**](https://github.com/jeffersongoncalves/laravel-go-security-headers) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-security-headers?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-security-headers/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-security-headers?style=flat-square) |
+| [**Laravel Go Session Management**](https://github.com/jeffersongoncalves/laravel-go-session-management) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-session-management?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-session-management/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-session-management?style=flat-square) |
 | [**Laravel Go SSO Client**](https://github.com/jeffersongoncalves/laravel-go-sso-client) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sso-client?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sso-client/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sso-client?style=flat-square) |
 | [**Laravel Go SSO Server**](https://github.com/jeffersongoncalves/laravel-go-sso-server) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sso-server?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sso-server/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-sso-server?style=flat-square) |
 | [**Laravel Go Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square) |
