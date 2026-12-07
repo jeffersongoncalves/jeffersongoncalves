@@ -3026,6 +3026,11 @@
       "title": "Laravel Rust Pwa Favicon",
       "package": "jeffersongoncalves/laravel-rust-pwa-favicon",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust GDPR",
+      "package": "jeffersongoncalves/laravel-rust-gdpr",
+      "category": "gdpr"
     }
   ],
   "laravelGo": [
