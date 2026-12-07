@@ -3303,6 +3303,11 @@
       "title": "Laravel Go Buffer",
       "package": "jeffersongoncalves/laravel-go-buffer",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Calendly",
+      "package": "jeffersongoncalves/laravel-go-calendly",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
