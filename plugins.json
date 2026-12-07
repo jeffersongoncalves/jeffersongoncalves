@@ -2921,6 +2921,11 @@
       "title": "Laravel Rust Hunter",
       "package": "jeffersongoncalves/laravel-rust-hunter",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Intercom",
+      "package": "jeffersongoncalves/laravel-rust-intercom",
+      "category": "support"
     }
   ],
   "laravelGo": [
