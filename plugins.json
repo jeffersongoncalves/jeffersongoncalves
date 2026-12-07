@@ -3231,6 +3231,11 @@
       "title": "Laravel Rust WhatsApp Widget",
       "package": "jeffersongoncalves/laravel-rust-whatsapp-widget",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Github Stats",
+      "package": "jeffersongoncalves/laravel-rust-github-stats",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
