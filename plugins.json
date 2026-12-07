@@ -3226,6 +3226,11 @@
       "title": "Laravel Rust Queue Consumer",
       "package": "jeffersongoncalves/laravel-rust-queue-consumer",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Rust WhatsApp Widget",
+      "package": "jeffersongoncalves/laravel-rust-whatsapp-widget",
+      "category": "support"
     }
   ],
   "laravelGo": [
