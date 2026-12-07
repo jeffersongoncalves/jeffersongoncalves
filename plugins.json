@@ -3728,6 +3728,11 @@
       "title": "Laravel Go Intercom",
       "package": "jeffersongoncalves/laravel-go-intercom",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go Keywords Everywhere",
+      "package": "jeffersongoncalves/laravel-go-keywords-everywhere",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
