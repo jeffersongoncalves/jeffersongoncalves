@@ -3076,6 +3076,11 @@
       "title": "Laravel Rust GDPR Children",
       "package": "jeffersongoncalves/laravel-rust-gdpr-children",
       "category": "gdpr"
+    },
+    {
+      "title": "Laravel Rust CCPA",
+      "package": "jeffersongoncalves/laravel-rust-ccpa",
+      "category": "ccpa"
     }
   ],
   "laravelGo": [
