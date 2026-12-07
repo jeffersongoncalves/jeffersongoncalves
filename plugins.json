@@ -2991,6 +2991,11 @@
       "title": "Laravel Rust Wistia",
       "package": "jeffersongoncalves/laravel-rust-wistia",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust WooCommerce",
+      "package": "jeffersongoncalves/laravel-rust-woocommerce",
+      "category": "commerce"
     }
   ],
   "laravelGo": [
