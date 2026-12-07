@@ -2988,6 +2988,11 @@
       "title": "Laravel Go Favicon Proxy",
       "package": "jeffersongoncalves/laravel-go-favicon-proxy",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Centrifugo",
+      "package": "jeffersongoncalves/laravel-go-centrifugo",
+      "category": "infra"
     }
   ],
   "laravelZero": [
