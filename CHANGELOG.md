@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Favicon
 - Add Laravel Rust HubSpot
 - Add Laravel Rust Salesforce
 - Add Laravel Rust Zapier
@@ -541,6 +542,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
