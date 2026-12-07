@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Lemlist
 - Add Laravel Go Klaviyo
 - Add Laravel Go Keywords Everywhere
 - Add Laravel Go Intercom
@@ -609,6 +610,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
