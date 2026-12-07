@@ -1218,7 +1218,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 </details>
 
 <details>
-<summary><b>⚜️ Privacy — Quebec Law 25</b> (6)</summary>
+<summary><b>⚜️ Privacy — Quebec Law 25</b> (7)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
@@ -1228,6 +1228,7 @@ Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (be
 | [**Laravel Go Quebec Incidents**](https://github.com/jeffersongoncalves/laravel-go-quebec-incidents) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-incidents?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-incidents/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-incidents?style=flat-square) |
 | [**Laravel Go Quebec Requests**](https://github.com/jeffersongoncalves/laravel-go-quebec-requests) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-requests/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-requests?style=flat-square) |
 | [**Laravel Go Quebec Retention**](https://github.com/jeffersongoncalves/laravel-go-quebec-retention) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-retention?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-retention/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-retention?style=flat-square) |
+| [**Laravel Go Quebec Vendors**](https://github.com/jeffersongoncalves/laravel-go-quebec-vendors) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-vendors?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-vendors/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-quebec-vendors?style=flat-square) |
 
 </details>
 
