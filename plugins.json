@@ -3068,6 +3068,11 @@
       "title": "Laravel Go Image Cache",
       "package": "jeffersongoncalves/laravel-go-image-cache",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go CEP",
+      "package": "jeffersongoncalves/laravel-go-cep",
+      "category": "brazil"
     }
   ],
   "laravelZero": [
