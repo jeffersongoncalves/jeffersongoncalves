@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Adobe Analytics
 - Add Laravel Rust Instantly
 - Add Laravel Go Beehiiv
 - Add Laravel Go ActiveCampaign
@@ -511,6 +512,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
