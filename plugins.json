@@ -3948,6 +3948,11 @@
       "title": "Laravel Go Quebec Vendors",
       "package": "jeffersongoncalves/laravel-go-quebec-vendors",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Minors",
+      "package": "jeffersongoncalves/laravel-go-quebec-minors",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
