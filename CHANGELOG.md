@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go LGPD Consent
 - Add Laravel Go LGPD
 - Add Laravel Go Session Management
 - Add Laravel Go Queue Management
@@ -587,6 +588,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
