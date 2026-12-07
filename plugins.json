@@ -3953,6 +3953,11 @@
       "title": "Laravel Go Quebec Minors",
       "package": "jeffersongoncalves/laravel-go-quebec-minors",
       "category": "quebec"
+    },
+    {
+      "title": "Laravel Go Quebec Governance",
+      "package": "jeffersongoncalves/laravel-go-quebec-governance",
+      "category": "quebec"
     }
   ],
   "laravelZero": [
