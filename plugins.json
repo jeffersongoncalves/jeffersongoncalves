@@ -3156,6 +3156,11 @@
       "title": "Laravel Rust US Privacy Vendors",
       "package": "jeffersongoncalves/laravel-rust-us-privacy-vendors",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Rust US Privacy Minors",
+      "package": "jeffersongoncalves/laravel-rust-us-privacy-minors",
+      "category": "us-privacy"
     }
   ],
   "laravelGo": [
