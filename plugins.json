@@ -3028,6 +3028,11 @@
       "title": "Laravel Go Html Sanitizer",
       "package": "jeffersongoncalves/laravel-go-html-sanitizer",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Markdown",
+      "package": "jeffersongoncalves/laravel-go-markdown",
+      "category": "content"
     }
   ],
   "laravelZero": [
