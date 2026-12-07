@@ -3808,6 +3808,11 @@
       "title": "Laravel Go Zapier",
       "package": "jeffersongoncalves/laravel-go-zapier",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Salesforce",
+      "package": "jeffersongoncalves/laravel-go-salesforce",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
