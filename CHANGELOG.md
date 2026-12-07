@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Postmark
 - Add Laravel Go PostHog
 - Add Laravel Go Mixpanel API
 - Add Laravel Rust Brevo
@@ -495,6 +496,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
