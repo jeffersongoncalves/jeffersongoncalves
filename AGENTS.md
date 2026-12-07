@@ -649,6 +649,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Mixpanel API](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api)
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
 - [Laravel Go OneSignal](https://github.com/jeffersongoncalves/laravel-go-onesignal)
+- [Laravel Go Optimizely](https://github.com/jeffersongoncalves/laravel-go-optimizely)
 - [Laravel Go Page Cache](https://github.com/jeffersongoncalves/laravel-go-page-cache)
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
 - [Laravel Go Postmark](https://github.com/jeffersongoncalves/laravel-go-postmark)

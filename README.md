@@ -1086,13 +1086,14 @@ Ports of my Laravel packages to **[Laravel for Rust](https://laravel.com/rust)**
 Ports of my Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category — click a group to expand it.
 
 <details>
-<summary><b>📊 Analytics & Tracking</b> (4)</summary>
+<summary><b>📊 Analytics & Tracking</b> (5)</summary>
 
 | Package | Release | Tests | Stars |
 |:--------|:-------:|:-----:|:-----:|
 | [**Laravel Go Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-adobe-analytics?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-adobe-analytics/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-adobe-analytics?style=flat-square) |
 | [**Laravel Go GA4**](https://github.com/jeffersongoncalves/laravel-go-ga4) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ga4?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ga4/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-ga4?style=flat-square) |
 | [**Laravel Go Mixpanel API**](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mixpanel-api?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-mixpanel-api?style=flat-square) |
+| [**Laravel Go Optimizely**](https://github.com/jeffersongoncalves/laravel-go-optimizely) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-optimizely?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-optimizely/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-optimizely?style=flat-square) |
 | [**Laravel Go Segment**](https://github.com/jeffersongoncalves/laravel-go-segment) | ![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-segment?style=flat-square) | ![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-segment/tests.yml?branch=main&label=tests&style=flat-square) | ![Stars](https://img.shields.io/github/stars/jeffersongoncalves/laravel-go-segment?style=flat-square) |
 
 </details>
