@@ -3161,6 +3161,11 @@
       "title": "Laravel Rust US Privacy Minors",
       "package": "jeffersongoncalves/laravel-rust-us-privacy-minors",
       "category": "us-privacy"
+    },
+    {
+      "title": "Laravel Rust Quebec",
+      "package": "jeffersongoncalves/laravel-rust-quebec",
+      "category": "quebec"
     }
   ],
   "laravelGo": [
