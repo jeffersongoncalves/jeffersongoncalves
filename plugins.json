@@ -3246,6 +3246,11 @@
       "title": "Laravel Rust Mail Editor",
       "package": "jeffersongoncalves/laravel-rust-mail-editor",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Knowledge Base",
+      "package": "jeffersongoncalves/laravel-rust-knowledge-base",
+      "category": "support"
     }
   ],
   "laravelGo": [
