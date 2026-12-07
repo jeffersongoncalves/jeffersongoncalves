@@ -619,6 +619,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Google Search Console](https://github.com/jeffersongoncalves/laravel-go-google-search-console)
 - [Laravel Go Help Desk](https://github.com/jeffersongoncalves/laravel-go-help-desk)
 - [Laravel Go Html Sanitizer](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer)
+- [Laravel Go Hunter](https://github.com/jeffersongoncalves/laravel-go-hunter)
 - [Laravel Go Image Cache](https://github.com/jeffersongoncalves/laravel-go-image-cache)
 - [Laravel Go IP Reputation](https://github.com/jeffersongoncalves/laravel-go-ip-reputation)
 - [Laravel Go LGPD](https://github.com/jeffersongoncalves/laravel-go-lgpd)
