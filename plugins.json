@@ -3148,6 +3148,11 @@
       "title": "Laravel Go LinkedIn Ads",
       "package": "jeffersongoncalves/laravel-go-linkedin-ads",
       "category": "ads-seo"
+    },
+    {
+      "title": "Laravel Go TikTok Ads",
+      "package": "jeffersongoncalves/laravel-go-tiktok-ads",
+      "category": "ads-seo"
     }
   ],
   "laravelZero": [
