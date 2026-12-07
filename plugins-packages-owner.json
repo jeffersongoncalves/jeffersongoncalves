@@ -269,6 +269,7 @@
   "jeffersongoncalves/laravel-go-buffer",
   "jeffersongoncalves/laravel-go-calendly",
   "jeffersongoncalves/laravel-go-ccpa",
+  "jeffersongoncalves/laravel-go-ccpa-audit-log",
   "jeffersongoncalves/laravel-go-ccpa-opt-out",
   "jeffersongoncalves/laravel-go-ccpa-requests",
   "jeffersongoncalves/laravel-go-ccpa-retention",

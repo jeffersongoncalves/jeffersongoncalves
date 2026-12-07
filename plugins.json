@@ -3893,6 +3893,11 @@
       "title": "Laravel Go CCPA Retention",
       "package": "jeffersongoncalves/laravel-go-ccpa-retention",
       "category": "ccpa"
+    },
+    {
+      "title": "Laravel Go CCPA Audit Log",
+      "package": "jeffersongoncalves/laravel-go-ccpa-audit-log",
+      "category": "ccpa"
     }
   ],
   "laravelZero": [
