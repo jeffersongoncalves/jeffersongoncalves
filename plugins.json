@@ -2906,6 +2906,11 @@
       "title": "Laravel Rust Demio",
       "package": "jeffersongoncalves/laravel-rust-demio",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Dub",
+      "package": "jeffersongoncalves/laravel-rust-dub",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
