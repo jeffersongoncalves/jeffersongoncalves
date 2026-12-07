@@ -291,6 +291,7 @@
   "jeffersongoncalves/laravel-go-gdpr-children",
   "jeffersongoncalves/laravel-go-gdpr-consent",
   "jeffersongoncalves/laravel-go-gdpr-dsar",
+  "jeffersongoncalves/laravel-go-gdpr-records",
   "jeffersongoncalves/laravel-go-gdpr-retention",
   "jeffersongoncalves/laravel-go-gdpr-vendors",
   "jeffersongoncalves/laravel-go-github-client",
