@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Quebec
 - Add Laravel Rust US Privacy Minors
 - Add Laravel Rust US Privacy Vendors
 - Add Laravel Rust US Privacy Assessments
@@ -570,6 +571,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
