@@ -3803,6 +3803,11 @@
       "title": "Laravel Go WordPress",
       "package": "jeffersongoncalves/laravel-go-wordpress",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Zapier",
+      "package": "jeffersongoncalves/laravel-go-zapier",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
