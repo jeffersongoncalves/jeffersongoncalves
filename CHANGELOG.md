@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Metrics Plausible
 - Add Laravel Rust Pixel
 - Add Laravel Rust Mixpanel
 - Add Laravel Rust Matomo
@@ -686,6 +687,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
