@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Cookie Consent
 - Add Laravel Rust Metrics GA4
 - Add Laravel Rust Metrics PostHog
 - Add Laravel Rust Metrics Matomo
@@ -699,6 +700,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
