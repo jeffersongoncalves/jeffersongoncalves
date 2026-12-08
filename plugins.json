@@ -4285,10 +4285,6 @@
       "package": "jeffersongoncalves/repos-cli"
     },
     {
-      "title": "Obsidian Notes CLI",
-      "package": "jeffersongoncalves/obsidian-notes-cli"
-    },
-    {
       "title": "Laravel Zero CLI",
       "package": "jeffersongoncalves/laravel-zero-cli"
     },
@@ -4324,6 +4320,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "obsidian-notes-rust",
+      "package": "jeffersongoncalves/obsidian-notes-rust"
     },
     {
       "title": "plump-rust",
