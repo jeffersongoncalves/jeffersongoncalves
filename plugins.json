@@ -4322,11 +4322,6 @@
       "title": "Svg2Png CLI",
       "package": "jeffersongoncalves/svg2png-cli",
       "pypi": "svg2png-cli"
-    },
-    {
-      "title": "Pypdf Merge CLI",
-      "package": "jeffersongoncalves/pypdf-merge-cli",
-      "pypi": "pypdf-merge-cli"
     }
   ],
   "cliGo": [
@@ -4343,6 +4338,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "pdf-merge-rust",
+      "package": "jeffersongoncalves/pdf-merge-rust"
     }
   ],
   "jetbrains": [
