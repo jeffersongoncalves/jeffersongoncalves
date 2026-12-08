@@ -4241,10 +4241,6 @@
   ],
   "cli": [
     {
-      "title": "BB CLI",
-      "package": "jeffersongoncalves/bb-cli"
-    },
-    {
       "title": "Jira CLI",
       "package": "jeffersongoncalves/jira-cli"
     },
@@ -4280,6 +4276,10 @@
     {
       "title": "banners-rust",
       "package": "jeffersongoncalves/banners-rust"
+    },
+    {
+      "title": "bb-rust",
+      "package": "jeffersongoncalves/bb-rust"
     },
     {
       "title": "context7-rust",
