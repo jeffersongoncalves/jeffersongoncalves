@@ -536,6 +536,7 @@
   "jeffersongoncalves/laravel-rust-cloudflare-web-analytics",
   "jeffersongoncalves/laravel-rust-cnpj",
   "jeffersongoncalves/laravel-rust-convertkit",
+  "jeffersongoncalves/laravel-rust-cookie-consent",
   "jeffersongoncalves/laravel-rust-created-by",
   "jeffersongoncalves/laravel-rust-crisp",
   "jeffersongoncalves/laravel-rust-customer-io",

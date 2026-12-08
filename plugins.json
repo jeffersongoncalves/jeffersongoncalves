@@ -3366,6 +3366,11 @@
       "title": "Laravel Rust Metrics GA4",
       "package": "jeffersongoncalves/laravel-rust-metrics-ga4",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Cookie Consent",
+      "package": "jeffersongoncalves/laravel-rust-cookie-consent",
+      "category": "privacy"
     }
   ],
   "laravelGo": [
