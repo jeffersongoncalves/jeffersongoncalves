@@ -794,10 +794,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Zero Self Update](https://github.com/jeffersongoncalves/laravel-zero-self-update)
 - [Laravel Zero Support](https://github.com/jeffersongoncalves/laravel-zero-support)
 
-## CLI Projects
-
-- [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
-
 ## Go CLI Projects
 
 - [Fleet](https://github.com/jeffersongoncalves/fleet)
@@ -825,6 +821,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
 - [repos-rust](https://github.com/jeffersongoncalves/repos-rust)
 - [screentest-rust](https://github.com/jeffersongoncalves/screentest-rust)
+- [secure-lock-rust](https://github.com/jeffersongoncalves/secure-lock-rust)
 - [svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)
 
 ## CakePHP Packages
