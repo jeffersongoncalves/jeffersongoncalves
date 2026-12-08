@@ -32,7 +32,7 @@ On push to `master` touching `plugins.json`/`awesome.js`, daily at 06:00 UTC, an
 ### CI: JSON validation (`.github/workflows/validate-templates.yml`)
 On PRs touching `plugins.json`, validates JSON syntax and required structure (all sections present, all entries have `title` and `package`).
 
-### CI: Filakit CLI notification (`.github/workflows/notify-filakit-cli.yml`)
+### CI: Filakit notification (`.github/workflows/notify-filakit-rust.yml`)
 On push to `master` when `plugins.json` changes, dispatches a `repository_dispatch` event (`update-starterkits`) to `jeffersongoncalves/filakit-rust`, which rebuilds its embedded starter kit list and releases a new patch version (filakit-cli, the PHP version, is archived).
 
 ## Commands

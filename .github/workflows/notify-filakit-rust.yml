@@ -1,4 +1,4 @@
-name: Notify Filakit CLI
+name: Notify Filakit Rust
 
 on:
   push:
