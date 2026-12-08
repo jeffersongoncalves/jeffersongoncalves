@@ -797,7 +797,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## CLI Projects
 
 - [BB CLI](https://github.com/jeffersongoncalves/bb-cli)
-- [Context7 CLI](https://github.com/jeffersongoncalves/context7-cli)
 - [DB CLI](https://github.com/jeffersongoncalves/db-cli)
 - [Filament Plugin CLI](https://github.com/jeffersongoncalves/filament-plugin-cli)
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
@@ -815,6 +814,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## Rust CLI Projects
 
 - [banners-rust](https://github.com/jeffersongoncalves/banners-rust)
+- [context7-rust](https://github.com/jeffersongoncalves/context7-rust)
 - [deps-rust](https://github.com/jeffersongoncalves/deps-rust)
 - [filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
