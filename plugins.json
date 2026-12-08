@@ -4287,10 +4287,6 @@
     {
       "title": "Context7 CLI",
       "package": "jeffersongoncalves/context7-cli"
-    },
-    {
-      "title": "KV CLI",
-      "package": "jeffersongoncalves/kv-cli"
     }
   ],
   "cliPython": [],
@@ -4312,6 +4308,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "kv-rust",
+      "package": "jeffersongoncalves/kv-rust"
     },
     {
       "title": "laravel-package-rust",
