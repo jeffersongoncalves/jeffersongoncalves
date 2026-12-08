@@ -4241,10 +4241,6 @@
   ],
   "cli": [
     {
-      "title": "Git Worktree CLI",
-      "package": "jeffersongoncalves/git-worktree-cli"
-    },
-    {
       "title": "Screentest CLI",
       "package": "jeffersongoncalves/screentest-cli"
     },
@@ -4269,6 +4265,10 @@
     }
   ],
   "cliRust": [
+    {
+      "title": "git-worktree-rust",
+      "package": "jeffersongoncalves/git-worktree-rust"
+    },
     {
       "title": "banners-rust",
       "package": "jeffersongoncalves/banners-rust"
