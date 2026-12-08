@@ -3356,6 +3356,11 @@
       "title": "Laravel Rust Metrics Matomo",
       "package": "jeffersongoncalves/laravel-rust-metrics-matomo",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Metrics PostHog",
+      "package": "jeffersongoncalves/laravel-rust-metrics-posthog",
+      "category": "analytics"
     }
   ],
   "laravelGo": [

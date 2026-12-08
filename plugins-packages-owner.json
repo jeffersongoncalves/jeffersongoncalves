@@ -605,6 +605,7 @@
   "jeffersongoncalves/laravel-rust-metrics-fathom",
   "jeffersongoncalves/laravel-rust-metrics-matomo",
   "jeffersongoncalves/laravel-rust-metrics-plausible",
+  "jeffersongoncalves/laravel-rust-metrics-posthog",
   "jeffersongoncalves/laravel-rust-mixpanel",
   "jeffersongoncalves/laravel-rust-mixpanel-api",
   "jeffersongoncalves/laravel-rust-npm-readme",
