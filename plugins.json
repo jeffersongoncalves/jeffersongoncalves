@@ -4281,10 +4281,6 @@
       "package": "jeffersongoncalves/peek-cli"
     },
     {
-      "title": "Plump CLI",
-      "package": "jeffersongoncalves/plump-cli"
-    },
-    {
       "title": "Deps CLI",
       "package": "jeffersongoncalves/deps-cli"
     },
@@ -4332,6 +4328,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "plump-rust",
+      "package": "jeffersongoncalves/plump-rust"
     },
     {
       "title": "svg2png-rust",
