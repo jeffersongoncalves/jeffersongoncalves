@@ -4265,10 +4265,6 @@
       "package": "jeffersongoncalves/db-cli"
     },
     {
-      "title": "Deps CLI",
-      "package": "jeffersongoncalves/deps-cli"
-    },
-    {
       "title": "Repos CLI",
       "package": "jeffersongoncalves/repos-cli"
     },
@@ -4300,6 +4296,10 @@
     {
       "title": "banners-rust",
       "package": "jeffersongoncalves/banners-rust"
+    },
+    {
+      "title": "deps-rust",
+      "package": "jeffersongoncalves/deps-rust"
     },
     {
       "title": "jq-rust",
