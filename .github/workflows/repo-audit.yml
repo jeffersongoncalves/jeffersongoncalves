@@ -1,6 +1,6 @@
 name: Repo audit
 
-# Weekly hygiene report for every jeffersongoncalves repo (jeffersongoncalves/repos-cli `audit`).
+# Weekly hygiene report for every jeffersongoncalves repo (jeffersongoncalves/repos-rust `audit`).
 # Findings are kept in ONE open issue labelled `repo-audit` (created, refreshed, or closed when clean).
 #
 # Token: the `AUDIT_TOKEN` secret (classic PAT with `repo` read, or fine-grained with read access to
@@ -31,16 +31,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Setup PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
-        with:
-          php-version: '8.4'
-          coverage: none
-
       - name: Download the repos CLI
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download --repo jeffersongoncalves/repos-cli --pattern repos.phar --dir "$RUNNER_TEMP"
+        run: |
+          gh release download --repo jeffersongoncalves/repos-rust --pattern '*-x86_64-unknown-linux-musl.tar.gz' --output "$RUNNER_TEMP/repos.tar.gz"
+          tar -xzf "$RUNNER_TEMP/repos.tar.gz" -C "$RUNNER_TEMP" repos
 
       - name: Configure the GitHub token
         env:
@@ -53,7 +49,7 @@ jobs:
       - name: Audit
         run: |
           # Exits 1 when it finds something; the JSON check below tells findings from a real failure.
-          php "$RUNNER_TEMP/repos.phar" audit jeffersongoncalves \
+          "$RUNNER_TEMP/repos" audit jeffersongoncalves \
             --only=ci,website,dependabot,automerge,immutable,tests,pinned,compat,dependabot-ignore,kit-drift,stale-own,own-major,dependabot-prs,social,catalog \
             --automerge-template=.github/audit/dependabot-auto-merge.yml \
             --catalog=plugins.json \

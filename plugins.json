@@ -4243,10 +4243,6 @@
     {
       "title": "Secure Lock CLI",
       "package": "jeffersongoncalves/secure-lock-cli"
-    },
-    {
-      "title": "Repos CLI",
-      "package": "jeffersongoncalves/repos-cli"
     }
   ],
   "cliPython": [],
@@ -4261,6 +4257,10 @@
     }
   ],
   "cliRust": [
+    {
+      "title": "repos-rust",
+      "package": "jeffersongoncalves/repos-rust"
+    },
     {
       "title": "screentest-rust",
       "package": "jeffersongoncalves/screentest-rust"
