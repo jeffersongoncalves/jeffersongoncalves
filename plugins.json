@@ -4249,10 +4249,6 @@
       "package": "jeffersongoncalves/jira-cli"
     },
     {
-      "title": "Banners CLI",
-      "package": "jeffersongoncalves/banners-cli"
-    },
-    {
       "title": "Git Worktree CLI",
       "package": "jeffersongoncalves/git-worktree-cli"
     },
@@ -4313,6 +4309,10 @@
     }
   ],
   "cliRust": [
+    {
+      "title": "banners-rust",
+      "package": "jeffersongoncalves/banners-rust"
+    },
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
