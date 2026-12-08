@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Replace filakit-cli with filakit-rust
 - Replace plump-cli with plump-rust
 - Add svg2png-rust, drop archived svg2png-cli
 - Add pdf-merge-rust, retire pypdf-merge-cli
@@ -704,6 +705,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
