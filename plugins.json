@@ -3276,6 +3276,11 @@
       "title": "Laravel Rust Hotjar",
       "package": "jeffersongoncalves/laravel-rust-hotjar",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Gtm",
+      "package": "jeffersongoncalves/laravel-rust-gtm",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
