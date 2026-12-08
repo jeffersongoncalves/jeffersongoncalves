@@ -816,10 +816,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Screentest CLI](https://github.com/jeffersongoncalves/screentest-cli)
 - [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
 
-## Python CLI Projects
-
-- [Svg2Png CLI](https://github.com/jeffersongoncalves/svg2png-cli)
-
 ## Go CLI Projects
 
 - [Fleet](https://github.com/jeffersongoncalves/fleet)
@@ -829,6 +825,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
+- [svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)
 
 ## CakePHP Packages
 
