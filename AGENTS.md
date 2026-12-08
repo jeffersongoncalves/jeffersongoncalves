@@ -528,6 +528,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Page Visits](https://github.com/jeffersongoncalves/laravel-rust-page-visits)
 - [Laravel Rust PartnerStack](https://github.com/jeffersongoncalves/laravel-rust-partnerstack)
 - [Laravel Rust Pixel](https://github.com/jeffersongoncalves/laravel-rust-pixel)
+- [Laravel Rust Plausible](https://github.com/jeffersongoncalves/laravel-rust-plausible)
 - [Laravel Rust PostHog](https://github.com/jeffersongoncalves/laravel-rust-posthog)
 - [Laravel Rust Postmark](https://github.com/jeffersongoncalves/laravel-rust-postmark)
 - [Laravel Rust Privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy)
