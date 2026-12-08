@@ -4239,12 +4239,7 @@
       "package": "jeffersongoncalves/laravel-zero-package-scaffold"
     }
   ],
-  "cli": [
-    {
-      "title": "Secure Lock CLI",
-      "package": "jeffersongoncalves/secure-lock-cli"
-    }
-  ],
+  "cli": [],
   "cliPython": [],
   "cliGo": [
     {
@@ -4257,6 +4252,10 @@
     }
   ],
   "cliRust": [
+    {
+      "title": "secure-lock-rust",
+      "package": "jeffersongoncalves/secure-lock-rust"
+    },
     {
       "title": "repos-rust",
       "package": "jeffersongoncalves/repos-rust"
