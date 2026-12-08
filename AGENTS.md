@@ -796,7 +796,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## CLI Projects
 
-- [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Repos CLI](https://github.com/jeffersongoncalves/repos-cli)
 - [Screentest CLI](https://github.com/jeffersongoncalves/screentest-cli)
 - [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
@@ -815,6 +814,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [deps-rust](https://github.com/jeffersongoncalves/deps-rust)
 - [filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)
 - [filament-plugin-rust](https://github.com/jeffersongoncalves/filament-plugin-rust)
+- [git-worktree-rust](https://github.com/jeffersongoncalves/git-worktree-rust)
 - [jira-rust](https://github.com/jeffersongoncalves/jira-rust)
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 - [kv-rust](https://github.com/jeffersongoncalves/kv-rust)
