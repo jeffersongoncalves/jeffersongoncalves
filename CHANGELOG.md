@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add bb-rust, drop bb-cli
 - Add laravel-zero-cli-rust, drop laravel-zero-cli
 - Add filament-plugin-rust, drop filament-plugin-cli
 - Add db-rust, drop db-cli
@@ -718,6 +719,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
