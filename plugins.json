@@ -4261,10 +4261,6 @@
       "package": "jeffersongoncalves/secure-lock-cli"
     },
     {
-      "title": "DB CLI",
-      "package": "jeffersongoncalves/db-cli"
-    },
-    {
       "title": "Repos CLI",
       "package": "jeffersongoncalves/repos-cli"
     },
@@ -4296,6 +4292,10 @@
     {
       "title": "context7-rust",
       "package": "jeffersongoncalves/context7-rust"
+    },
+    {
+      "title": "db-rust",
+      "package": "jeffersongoncalves/db-rust"
     },
     {
       "title": "deps-rust",
