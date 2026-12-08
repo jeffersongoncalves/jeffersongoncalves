@@ -3251,6 +3251,11 @@
       "title": "Laravel Rust Knowledge Base",
       "package": "jeffersongoncalves/laravel-rust-knowledge-base",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Settings",
+      "package": "jeffersongoncalves/laravel-rust-settings",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
