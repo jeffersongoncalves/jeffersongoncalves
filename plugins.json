@@ -3281,6 +3281,11 @@
       "title": "Laravel Rust Gtm",
       "package": "jeffersongoncalves/laravel-rust-gtm",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Gtag",
+      "package": "jeffersongoncalves/laravel-rust-gtag",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
