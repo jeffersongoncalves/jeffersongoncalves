@@ -4,8 +4,9 @@ name: Repo audit
 # Findings are kept in ONE open issue labelled `repo-audit` (created, refreshed, or closed when clean).
 #
 # Token: the `AUDIT_TOKEN` secret (classic PAT with `repo` read, or fine-grained with read access to
-# all repos) when set — then private repos are audited too. Without it, GITHUB_TOKEN covers public
-# repos only (1000 req/h; the selected checks cost ~7 calls per repo, plus ~4 per multi-branch package and 2 per starter kit).
+# all repos) when set, else `PAT_TOKEN` (also used by update-awesome.yml). GITHUB_TOKEN is the last
+# resort: its 1000 req/h is used up by the audit (~7 calls per repo, plus ~4 per multi-branch package
+# and 2 per starter kit), leaving nothing for the issue step.
 #
 # The auto-merge template is a copy of the approved one (~/.claude/tools/clis/dependabot-auto-merge.yml):
 # keep .github/audit/dependabot-auto-merge.yml in sync when the template changes.
@@ -40,7 +41,7 @@ jobs:
 
       - name: Configure the GitHub token
         env:
-          AUDIT_TOKEN: ${{ secrets.AUDIT_TOKEN || github.token }}
+          AUDIT_TOKEN: ${{ secrets.AUDIT_TOKEN || secrets.PAT_TOKEN || github.token }}
         run: |
           mkdir -p ~/.repos-cli
           jq -n --arg token "$AUDIT_TOKEN" '{hosts: {github: {token: $token}}}' > ~/.repos-cli/config.json
