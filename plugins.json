@@ -3256,6 +3256,11 @@
       "title": "Laravel Rust Settings",
       "package": "jeffersongoncalves/laravel-rust-settings",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Settings Discord Logger",
+      "package": "jeffersongoncalves/laravel-rust-settings-discord-logger",
+      "category": "infra"
     }
   ],
   "laravelGo": [
