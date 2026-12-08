@@ -480,6 +480,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Github Contributions](https://github.com/jeffersongoncalves/laravel-rust-github-contributions)
 - [Laravel Rust Github Readme](https://github.com/jeffersongoncalves/laravel-rust-github-readme)
 - [Laravel Rust Github Stats](https://github.com/jeffersongoncalves/laravel-rust-github-stats)
+- [Laravel Rust GoatCounter](https://github.com/jeffersongoncalves/laravel-rust-goatcounter)
 - [Laravel Rust Google Ads](https://github.com/jeffersongoncalves/laravel-rust-google-ads)
 - [Laravel Rust Google Search Console](https://github.com/jeffersongoncalves/laravel-rust-google-search-console)
 - [Laravel Rust Gtag](https://github.com/jeffersongoncalves/laravel-rust-gtag)
