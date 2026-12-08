@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Settings Discord Logger
 - Add Laravel Rust Settings
 - Add cliRust list with jq-rust, Fleet under Go, drop abandoned jq-cli
 - Add Laravel Rust Knowledge Base
@@ -677,6 +678,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
