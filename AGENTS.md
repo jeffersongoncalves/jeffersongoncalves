@@ -455,6 +455,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust CNPJ](https://github.com/jeffersongoncalves/laravel-rust-cnpj)
 - [Laravel Rust ConvertKit](https://github.com/jeffersongoncalves/laravel-rust-convertkit)
 - [Laravel Rust Created By](https://github.com/jeffersongoncalves/laravel-rust-created-by)
+- [Laravel Rust Crisp](https://github.com/jeffersongoncalves/laravel-rust-crisp)
 - [Laravel Rust Customer.io](https://github.com/jeffersongoncalves/laravel-rust-customer-io)
 - [Laravel Rust DataForSEO](https://github.com/jeffersongoncalves/laravel-rust-dataforseo)
 - [Laravel Rust Demio](https://github.com/jeffersongoncalves/laravel-rust-demio)
