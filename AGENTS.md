@@ -454,6 +454,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Cloudflare Web Analytics](https://github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics)
 - [Laravel Rust CNPJ](https://github.com/jeffersongoncalves/laravel-rust-cnpj)
 - [Laravel Rust ConvertKit](https://github.com/jeffersongoncalves/laravel-rust-convertkit)
+- [Laravel Rust Cookie Consent](https://github.com/jeffersongoncalves/laravel-rust-cookie-consent)
 - [Laravel Rust Created By](https://github.com/jeffersongoncalves/laravel-rust-created-by)
 - [Laravel Rust Crisp](https://github.com/jeffersongoncalves/laravel-rust-crisp)
 - [Laravel Rust Customer.io](https://github.com/jeffersongoncalves/laravel-rust-customer-io)
