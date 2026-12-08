@@ -4317,13 +4317,7 @@
       "package": "jeffersongoncalves/kv-cli"
     }
   ],
-  "cliPython": [
-    {
-      "title": "Svg2Png CLI",
-      "package": "jeffersongoncalves/svg2png-cli",
-      "pypi": "svg2png-cli"
-    }
-  ],
+  "cliPython": [],
   "cliGo": [
     {
       "title": "Scanner Guard Agent",
@@ -4338,6 +4332,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "svg2png-rust",
+      "package": "jeffersongoncalves/svg2png-rust"
     },
     {
       "title": "pdf-merge-rust",
