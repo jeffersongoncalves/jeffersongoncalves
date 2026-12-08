@@ -4241,10 +4241,6 @@
   ],
   "cli": [
     {
-      "title": "Jira CLI",
-      "package": "jeffersongoncalves/jira-cli"
-    },
-    {
       "title": "Git Worktree CLI",
       "package": "jeffersongoncalves/git-worktree-cli"
     },
@@ -4292,6 +4288,10 @@
     {
       "title": "deps-rust",
       "package": "jeffersongoncalves/deps-rust"
+    },
+    {
+      "title": "jira-rust",
+      "package": "jeffersongoncalves/jira-rust"
     },
     {
       "title": "filament-plugin-rust",
