@@ -530,6 +530,7 @@
   "jeffersongoncalves/laravel-rust-ccpa-vendors",
   "jeffersongoncalves/laravel-rust-centrifugo",
   "jeffersongoncalves/laravel-rust-cep",
+  "jeffersongoncalves/laravel-rust-clarity",
   "jeffersongoncalves/laravel-rust-clearbit",
   "jeffersongoncalves/laravel-rust-cnpj",
   "jeffersongoncalves/laravel-rust-convertkit",
