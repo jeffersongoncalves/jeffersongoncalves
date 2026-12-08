@@ -3296,6 +3296,11 @@
       "title": "Laravel Rust Mixpanel",
       "package": "jeffersongoncalves/laravel-rust-mixpanel",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Pixel",
+      "package": "jeffersongoncalves/laravel-rust-pixel",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
