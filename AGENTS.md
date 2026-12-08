@@ -516,6 +516,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Matomo](https://github.com/jeffersongoncalves/laravel-rust-matomo)
 - [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
 - [Laravel Rust Meta Ads](https://github.com/jeffersongoncalves/laravel-rust-meta-ads)
+- [Laravel Rust Metrics Fathom](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom)
 - [Laravel Rust Metrics Plausible](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible)
 - [Laravel Rust Mixpanel](https://github.com/jeffersongoncalves/laravel-rust-mixpanel)
 - [Laravel Rust Mixpanel API](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api)
