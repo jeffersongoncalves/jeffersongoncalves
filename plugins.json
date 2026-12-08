@@ -3331,6 +3331,11 @@
       "title": "Laravel Rust Cloudflare Web Analytics",
       "package": "jeffersongoncalves/laravel-rust-cloudflare-web-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Simple Analytics",
+      "package": "jeffersongoncalves/laravel-rust-simple-analytics",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
