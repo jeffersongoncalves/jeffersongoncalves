@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add db-rust, drop db-cli
 - Add context7-rust, drop context7-cli
 - Add deps-rust, drop deps-cli
 - Add peek-rust, drop peek-cli
@@ -715,6 +716,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
