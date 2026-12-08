@@ -818,7 +818,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## Python CLI Projects
 
-- [Pypdf Merge CLI](https://github.com/jeffersongoncalves/pypdf-merge-cli)
 - [Svg2Png CLI](https://github.com/jeffersongoncalves/svg2png-cli)
 
 ## Go CLI Projects
@@ -829,6 +828,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## Rust CLI Projects
 
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
+- [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
 
 ## CakePHP Packages
 
