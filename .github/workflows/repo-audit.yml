@@ -34,7 +34,7 @@ jobs:
 
       - name: Download the repos CLI
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.PAT_TOKEN || github.token }}
         run: |
           gh release download --repo jeffersongoncalves/repos-rust --pattern '*-x86_64-unknown-linux-musl.tar.gz' --output "$RUNNER_TEMP/repos.tar.gz"
           tar -xzf "$RUNNER_TEMP/repos.tar.gz" -C "$RUNNER_TEMP" repos
