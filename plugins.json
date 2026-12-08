@@ -3286,6 +3286,11 @@
       "title": "Laravel Rust Gtag",
       "package": "jeffersongoncalves/laravel-rust-gtag",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Matomo",
+      "package": "jeffersongoncalves/laravel-rust-matomo",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
