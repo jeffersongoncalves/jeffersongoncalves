@@ -4267,10 +4267,6 @@
     {
       "title": "Laravel Zero CLI",
       "package": "jeffersongoncalves/laravel-zero-cli"
-    },
-    {
-      "title": "Filament Plugin CLI",
-      "package": "jeffersongoncalves/filament-plugin-cli"
     }
   ],
   "cliPython": [],
@@ -4300,6 +4296,10 @@
     {
       "title": "deps-rust",
       "package": "jeffersongoncalves/deps-rust"
+    },
+    {
+      "title": "filament-plugin-rust",
+      "package": "jeffersongoncalves/filament-plugin-rust"
     },
     {
       "title": "jq-rust",
