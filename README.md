@@ -85,9 +85,9 @@ Everything I publish, split into one curated list per ecosystem — each with ve
 | 🦀 [**Laravel for Rust Crates**](https://github.com/jeffersongoncalves/awesome-laravel-rust) | 190 | Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category. |
 | 🐹 [**Laravel for Go Packages**](https://github.com/jeffersongoncalves/awesome-laravel-go) | 165 | Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category. |
 | ⚡ [**Laravel Zero Packages**](https://github.com/jeffersongoncalves/awesome-laravel-zero) | 8 | Packages and components for the **Laravel Zero** micro-framework. |
-| 💻 [**PHP CLI Projects**](https://github.com/jeffersongoncalves/awesome-php-cli) | 12 | Command-line tools built with **Laravel Zero** for everyday development workflows. |
+| 💻 [**PHP CLI Projects**](https://github.com/jeffersongoncalves/awesome-php-cli) | 11 | Command-line tools built with **Laravel Zero** for everyday development workflows. |
 | 🐹 [**Go CLI Projects**](https://github.com/jeffersongoncalves/awesome-go-cli) | 2 | Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases. |
-| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 10 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
+| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 11 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
 | 🍰 [**CakePHP Packages**](https://github.com/jeffersongoncalves/awesome-cakephp-plugins) | 10 | Plugins and components for the **CakePHP** framework. |
 | 🧩 [**JetBrains Plugins**](https://github.com/jeffersongoncalves/awesome-jetbrains-plugins) | 5 | PhpStorm / IntelliJ plugins written in Kotlin. |
 | 🧩 [**VS Code Extensions**](https://github.com/jeffersongoncalves/awesome-vscode-extensions) | 5 | Visual Studio Code extensions. |

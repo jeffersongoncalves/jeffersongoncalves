@@ -804,7 +804,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
 - [Laravel Zero CLI](https://github.com/jeffersongoncalves/laravel-zero-cli)
-- [Peek CLI](https://github.com/jeffersongoncalves/peek-cli)
 - [Repos CLI](https://github.com/jeffersongoncalves/repos-cli)
 - [Screentest CLI](https://github.com/jeffersongoncalves/screentest-cli)
 - [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
@@ -824,6 +823,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [obsidian-notes-rust](https://github.com/jeffersongoncalves/obsidian-notes-rust)
 - [packagist-rust](https://github.com/jeffersongoncalves/packagist-rust)
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
+- [peek-rust](https://github.com/jeffersongoncalves/peek-rust)
 - [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
 - [svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)
 
