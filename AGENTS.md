@@ -780,7 +780,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Filament Plugin CLI](https://github.com/jeffersongoncalves/filament-plugin-cli)
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
-- [Jq CLI](https://github.com/jeffersongoncalves/jq-cli)
 - [KV CLI](https://github.com/jeffersongoncalves/kv-cli)
 - [Laravel Package CLI](https://github.com/jeffersongoncalves/laravel-package-cli)
 - [Laravel Zero CLI](https://github.com/jeffersongoncalves/laravel-zero-cli)
@@ -799,7 +798,12 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## Go CLI Projects
 
+- [Fleet](https://github.com/jeffersongoncalves/fleet)
 - [Scanner Guard Agent](https://github.com/jeffersongoncalves/scanner-guard-agent)
+
+## Rust CLI Projects
+
+- [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 
 ## CakePHP Packages
 
