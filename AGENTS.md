@@ -448,6 +448,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust CCPA Vendors](https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors)
 - [Laravel Rust Centrifugo](https://github.com/jeffersongoncalves/laravel-rust-centrifugo)
 - [Laravel Rust CEP](https://github.com/jeffersongoncalves/laravel-rust-cep)
+- [Laravel Rust Clarity](https://github.com/jeffersongoncalves/laravel-rust-clarity)
 - [Laravel Rust Clearbit](https://github.com/jeffersongoncalves/laravel-rust-clearbit)
 - [Laravel Rust CNPJ](https://github.com/jeffersongoncalves/laravel-rust-cnpj)
 - [Laravel Rust ConvertKit](https://github.com/jeffersongoncalves/laravel-rust-convertkit)
