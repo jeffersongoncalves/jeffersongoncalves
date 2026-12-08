@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add secure-lock-rust, drop secure-lock-cli
 - Add repos-rust, drop repos-cli
 - Add screentest-rust, drop screentest-cli
 - Add git-worktree-rust, drop git-worktree-cli
@@ -723,6 +724,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
