@@ -603,6 +603,7 @@
   "jeffersongoncalves/laravel-rust-mention-me",
   "jeffersongoncalves/laravel-rust-meta-ads",
   "jeffersongoncalves/laravel-rust-metrics-fathom",
+  "jeffersongoncalves/laravel-rust-metrics-ga4",
   "jeffersongoncalves/laravel-rust-metrics-matomo",
   "jeffersongoncalves/laravel-rust-metrics-plausible",
   "jeffersongoncalves/laravel-rust-metrics-posthog",
