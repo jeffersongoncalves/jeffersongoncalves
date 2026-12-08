@@ -574,6 +574,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Settings Discord Logger](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger)
 - [Laravel Rust Shopify](https://github.com/jeffersongoncalves/laravel-rust-shopify)
 - [Laravel Rust Short URL](https://github.com/jeffersongoncalves/laravel-rust-short-url)
+- [Laravel Rust Simple Analytics](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics)
 - [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
 - [Laravel Rust SSO Client](https://github.com/jeffersongoncalves/laravel-rust-sso-client)
 - [Laravel Rust SSO Server](https://github.com/jeffersongoncalves/laravel-rust-sso-server)
