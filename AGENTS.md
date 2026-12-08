@@ -557,6 +557,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust SendGrid](https://github.com/jeffersongoncalves/laravel-rust-sendgrid)
 - [Laravel Rust Service Desk](https://github.com/jeffersongoncalves/laravel-rust-service-desk)
 - [Laravel Rust Session Management](https://github.com/jeffersongoncalves/laravel-rust-session-management)
+- [Laravel Rust Settings](https://github.com/jeffersongoncalves/laravel-rust-settings)
 - [Laravel Rust Shopify](https://github.com/jeffersongoncalves/laravel-rust-shopify)
 - [Laravel Rust Short URL](https://github.com/jeffersongoncalves/laravel-rust-short-url)
 - [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
