@@ -4265,10 +4265,6 @@
       "package": "jeffersongoncalves/db-cli"
     },
     {
-      "title": "Peek CLI",
-      "package": "jeffersongoncalves/peek-cli"
-    },
-    {
       "title": "Deps CLI",
       "package": "jeffersongoncalves/deps-cli"
     },
@@ -4324,6 +4320,10 @@
     {
       "title": "packagist-rust",
       "package": "jeffersongoncalves/packagist-rust"
+    },
+    {
+      "title": "peek-rust",
+      "package": "jeffersongoncalves/peek-rust"
     },
     {
       "title": "plump-rust",
