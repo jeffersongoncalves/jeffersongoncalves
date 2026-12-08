@@ -3316,6 +3316,11 @@
       "title": "Laravel Rust Plausible",
       "package": "jeffersongoncalves/laravel-rust-plausible",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Umami",
+      "package": "jeffersongoncalves/laravel-rust-umami",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
