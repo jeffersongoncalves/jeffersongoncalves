@@ -796,7 +796,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## CLI Projects
 
-- [BB CLI](https://github.com/jeffersongoncalves/bb-cli)
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
 - [Repos CLI](https://github.com/jeffersongoncalves/repos-cli)
@@ -811,6 +810,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## Rust CLI Projects
 
 - [banners-rust](https://github.com/jeffersongoncalves/banners-rust)
+- [bb-rust](https://github.com/jeffersongoncalves/bb-rust)
 - [context7-rust](https://github.com/jeffersongoncalves/context7-rust)
 - [db-rust](https://github.com/jeffersongoncalves/db-rust)
 - [deps-rust](https://github.com/jeffersongoncalves/deps-rust)
