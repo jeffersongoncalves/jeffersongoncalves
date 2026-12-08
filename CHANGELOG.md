@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add filament-plugin-rust, drop filament-plugin-cli
 - Add db-rust, drop db-cli
 - Add context7-rust, drop context7-cli
 - Add deps-rust, drop deps-cli
@@ -716,6 +717,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
