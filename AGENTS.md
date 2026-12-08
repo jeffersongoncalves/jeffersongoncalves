@@ -811,7 +811,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Obsidian Notes CLI](https://github.com/jeffersongoncalves/obsidian-notes-cli)
 - [Packagist CLI](https://github.com/jeffersongoncalves/packagist-cli)
 - [Peek CLI](https://github.com/jeffersongoncalves/peek-cli)
-- [Plump CLI](https://github.com/jeffersongoncalves/plump-cli)
 - [Repos CLI](https://github.com/jeffersongoncalves/repos-cli)
 - [Screentest CLI](https://github.com/jeffersongoncalves/screentest-cli)
 - [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
@@ -825,6 +824,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
+- [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
 - [svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)
 
 ## CakePHP Packages
