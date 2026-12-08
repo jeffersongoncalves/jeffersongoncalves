@@ -3271,6 +3271,11 @@
       "title": "Laravel Rust Fathom",
       "package": "jeffersongoncalves/laravel-rust-fathom",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Hotjar",
+      "package": "jeffersongoncalves/laravel-rust-hotjar",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
