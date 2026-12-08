@@ -3346,6 +3346,11 @@
       "title": "Laravel Rust Crisp",
       "package": "jeffersongoncalves/laravel-rust-crisp",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Tawk.to",
+      "package": "jeffersongoncalves/laravel-rust-tawk-to",
+      "category": "support"
     }
   ],
   "laravelGo": [
