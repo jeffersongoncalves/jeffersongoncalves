@@ -3371,6 +3371,11 @@
       "title": "Laravel Rust Cookie Consent",
       "package": "jeffersongoncalves/laravel-rust-cookie-consent",
       "category": "privacy"
+    },
+    {
+      "title": "Laravel Rust Pirsch",
+      "package": "jeffersongoncalves/laravel-rust-pirsch",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
