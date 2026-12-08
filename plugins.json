@@ -3266,6 +3266,11 @@
       "title": "Laravel Rust Clarity",
       "package": "jeffersongoncalves/laravel-rust-clarity",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Fathom",
+      "package": "jeffersongoncalves/laravel-rust-fathom",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
