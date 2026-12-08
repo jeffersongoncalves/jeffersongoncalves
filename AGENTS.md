@@ -801,7 +801,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Context7 CLI](https://github.com/jeffersongoncalves/context7-cli)
 - [DB CLI](https://github.com/jeffersongoncalves/db-cli)
 - [Deps CLI](https://github.com/jeffersongoncalves/deps-cli)
-- [Filakit CLI](https://github.com/jeffersongoncalves/filakit-cli)
 - [Filament Plugin CLI](https://github.com/jeffersongoncalves/filament-plugin-cli)
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
@@ -822,6 +821,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## Rust CLI Projects
 
+- [filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
 - [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
