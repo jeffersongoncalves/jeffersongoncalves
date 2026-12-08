@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add git-worktree-rust, drop git-worktree-cli
 - Add jira-rust, drop jira-cli
 - Add bb-rust, drop bb-cli
 - Add laravel-zero-cli-rust, drop laravel-zero-cli
@@ -720,6 +721,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
