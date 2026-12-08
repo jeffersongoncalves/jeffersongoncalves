@@ -4148,10 +4148,6 @@
       "package": "jeffersongoncalves/secure-lock-cli"
     },
     {
-      "title": "Jq CLI",
-      "package": "jeffersongoncalves/jq-cli"
-    },
-    {
       "title": "DB CLI",
       "package": "jeffersongoncalves/db-cli"
     },
@@ -4212,6 +4208,16 @@
     {
       "title": "Scanner Guard Agent",
       "package": "jeffersongoncalves/scanner-guard-agent"
+    },
+    {
+      "title": "Fleet",
+      "package": "jeffersongoncalves/fleet"
+    }
+  ],
+  "cliRust": [
+    {
+      "title": "jq-rust",
+      "package": "jeffersongoncalves/jq-rust"
     }
   ],
   "jetbrains": [

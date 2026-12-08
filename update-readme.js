@@ -70,6 +70,7 @@ agents += agentsSection('Laravel Zero Packages', plugins.laravelZero, byPackageP
 agents += agentsSection('CLI Projects', plugins.cli, byPackagePath);
 agents += agentsSection('Python CLI Projects', plugins.cliPython, byPackagePath);
 agents += agentsSection('Go CLI Projects', plugins.cliGo, byPackagePath);
+agents += agentsSection('Rust CLI Projects', plugins.cliRust, byPackagePath);
 agents += agentsSection('CakePHP Packages', plugins.cakephp, byRepoPath);
 agents += agentsSection('JetBrains Plugins', plugins.jetbrains, byPackagePath);
 agents += agentsSection('VS Code Extensions', plugins.vscode, byPackagePath);

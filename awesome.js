@@ -126,8 +126,13 @@ const LISTS = [
     },
     {
         key: 'cliGo', repo: 'awesome-go-cli', emoji: '🐹', title: 'Go CLI Projects',
-        description: 'Command-line tools and server agents built in **Go**, shipped as static binaries on GitHub Releases.',
+        description: 'Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases.',
         sections: (p) => flat(p.cliGo), columns: [col.title('Project'), col.version('Release'), col.releaseDownloads, col.stars],
+    },
+    {
+        key: 'cliRust', repo: 'awesome-rust-cli', emoji: '🦀', title: 'Rust CLI Projects',
+        description: 'Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.',
+        sections: (p) => flat(p.cliRust), columns: [col.title('Project'), col.version('Release'), col.releaseDownloads, col.stars],
     },
     {
         key: 'cakephp', repo: 'awesome-cakephp-plugins', emoji: '🍰', title: 'CakePHP Packages',
