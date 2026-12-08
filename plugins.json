@@ -3301,6 +3301,11 @@
       "title": "Laravel Rust Pixel",
       "package": "jeffersongoncalves/laravel-rust-pixel",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Metrics Plausible",
+      "package": "jeffersongoncalves/laravel-rust-metrics-plausible",
+      "category": "analytics"
     }
   ],
   "laravelGo": [

@@ -598,6 +598,7 @@
   "jeffersongoncalves/laravel-rust-matomo",
   "jeffersongoncalves/laravel-rust-mention-me",
   "jeffersongoncalves/laravel-rust-meta-ads",
+  "jeffersongoncalves/laravel-rust-metrics-plausible",
   "jeffersongoncalves/laravel-rust-mixpanel",
   "jeffersongoncalves/laravel-rust-mixpanel-api",
   "jeffersongoncalves/laravel-rust-npm-readme",
