@@ -32,7 +32,7 @@ if (!readme || readme.trim() === '') {
 
 // Each plugins.json section lives in its own awesome-* repo (see awesome.js); the
 // profile only links to them, so this page carries no per-row badges.
-const awesomeLists = LISTS.map((list) => `| ${list.emoji} [**${list.title}**](https://github.com/${OWNER}/${list.repo}) | ${count(list, plugins)} | ${list.description} |`).join('\n');
+const awesomeLists = LISTS.filter((list) => count(list, plugins) > 0).map((list) => `| ${list.emoji} [**${list.title}**](https://github.com/${OWNER}/${list.repo}) | ${count(list, plugins)} | ${list.description} |`).join('\n');
 
 readme = readme.replace(/\[AWESOME_LISTS\]/g, `| List | Projects | Description |\n|:--|:--:|:--|\n${awesomeLists}`);
 readme = readme.replace(/\[YEARS\]/g, yearExperience);
