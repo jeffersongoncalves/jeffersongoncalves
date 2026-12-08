@@ -3351,6 +3351,11 @@
       "title": "Laravel Rust Tawk.to",
       "package": "jeffersongoncalves/laravel-rust-tawk-to",
       "category": "support"
+    },
+    {
+      "title": "Laravel Rust Metrics Matomo",
+      "package": "jeffersongoncalves/laravel-rust-metrics-matomo",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
