@@ -86,7 +86,6 @@ Everything I publish, split into one curated list per ecosystem — each with ve
 | 🐹 [**Laravel for Go Packages**](https://github.com/jeffersongoncalves/awesome-laravel-go) | 165 | Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category. |
 | ⚡ [**Laravel Zero Packages**](https://github.com/jeffersongoncalves/awesome-laravel-zero) | 8 | Packages and components for the **Laravel Zero** micro-framework. |
 | 💻 [**PHP CLI Projects**](https://github.com/jeffersongoncalves/awesome-php-cli) | 12 | Command-line tools built with **Laravel Zero** for everyday development workflows. |
-| 🐍 [**Python CLI Projects**](https://github.com/jeffersongoncalves/awesome-python-cli) | 0 | Command-line tools built in **Python**, published on PyPI. |
 | 🐹 [**Go CLI Projects**](https://github.com/jeffersongoncalves/awesome-go-cli) | 2 | Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases. |
 | 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 10 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
 | 🍰 [**CakePHP Packages**](https://github.com/jeffersongoncalves/awesome-cakephp-plugins) | 10 | Plugins and components for the **CakePHP** framework. |
