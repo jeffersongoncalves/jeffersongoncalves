@@ -3336,6 +3336,11 @@
       "title": "Laravel Rust Simple Analytics",
       "package": "jeffersongoncalves/laravel-rust-simple-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust GoatCounter",
+      "package": "jeffersongoncalves/laravel-rust-goatcounter",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
