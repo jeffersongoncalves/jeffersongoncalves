@@ -4257,10 +4257,6 @@
       "package": "jeffersongoncalves/screentest-cli"
     },
     {
-      "title": "Packagist CLI",
-      "package": "jeffersongoncalves/packagist-cli"
-    },
-    {
       "title": "Secure Lock CLI",
       "package": "jeffersongoncalves/secure-lock-cli"
     },
@@ -4324,6 +4320,10 @@
     {
       "title": "obsidian-notes-rust",
       "package": "jeffersongoncalves/obsidian-notes-rust"
+    },
+    {
+      "title": "packagist-rust",
+      "package": "jeffersongoncalves/packagist-rust"
     },
     {
       "title": "plump-rust",
