@@ -796,7 +796,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## CLI Projects
 
-- [Repos CLI](https://github.com/jeffersongoncalves/repos-cli)
 - [Secure Lock CLI](https://github.com/jeffersongoncalves/secure-lock-cli)
 
 ## Go CLI Projects
@@ -824,6 +823,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
 - [peek-rust](https://github.com/jeffersongoncalves/peek-rust)
 - [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
+- [repos-rust](https://github.com/jeffersongoncalves/repos-rust)
 - [screentest-rust](https://github.com/jeffersongoncalves/screentest-rust)
 - [svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)
 
