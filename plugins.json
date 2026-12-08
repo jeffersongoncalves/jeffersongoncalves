@@ -3341,6 +3341,11 @@
       "title": "Laravel Rust GoatCounter",
       "package": "jeffersongoncalves/laravel-rust-goatcounter",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Crisp",
+      "package": "jeffersongoncalves/laravel-rust-crisp",
+      "category": "support"
     }
   ],
   "laravelGo": [
