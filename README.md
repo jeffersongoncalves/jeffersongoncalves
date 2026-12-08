@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **790+ repositories** and still counting
+- ⚡ Fun fact: I've published **800+ repositories** and still counting
 
 ---
 
@@ -82,7 +82,7 @@ Everything I publish, split into one curated list per ecosystem — each with ve
 | 🚀 [**Filakit Starter Kits**](https://github.com/jeffersongoncalves/awesome-filakit) | 44 | Ready-to-use starter kits built on **Filament + Laravel**, for Filament v3, v4 & v5. |
 | 🔌 [**Filament Plugins**](https://github.com/jeffersongoncalves/awesome-filament-plugins) | 150 | Plugins for the **Filament** admin panel, grouped by category. |
 | 📦 [**Laravel Packages**](https://github.com/jeffersongoncalves/awesome-laravel-packages) | 208 | Reusable packages for the **Laravel** framework, grouped by category. |
-| 🦀 [**Laravel for Rust Crates**](https://github.com/jeffersongoncalves/awesome-laravel-rust) | 172 | Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category. |
+| 🦀 [**Laravel for Rust Crates**](https://github.com/jeffersongoncalves/awesome-laravel-rust) | 173 | Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category. |
 | 🐹 [**Laravel for Go Packages**](https://github.com/jeffersongoncalves/awesome-laravel-go) | 165 | Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category. |
 | ⚡ [**Laravel Zero Packages**](https://github.com/jeffersongoncalves/awesome-laravel-zero) | 8 | Packages and components for the **Laravel Zero** micro-framework. |
 | 💻 [**PHP CLI Projects**](https://github.com/jeffersongoncalves/awesome-php-cli) | 19 | Command-line tools built with **Laravel Zero** for everyday development workflows. |

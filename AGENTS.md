@@ -513,6 +513,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
 - [Laravel Rust Markdown](https://github.com/jeffersongoncalves/laravel-rust-markdown)
 - [Laravel Rust Markdown for Agents](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents)
+- [Laravel Rust Matomo](https://github.com/jeffersongoncalves/laravel-rust-matomo)
 - [Laravel Rust Mention Me](https://github.com/jeffersongoncalves/laravel-rust-mention-me)
 - [Laravel Rust Meta Ads](https://github.com/jeffersongoncalves/laravel-rust-meta-ads)
 - [Laravel Rust Mixpanel API](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api)
