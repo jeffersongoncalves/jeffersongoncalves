@@ -104,6 +104,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust Hotjar
 - Add Laravel Rust Fathom
 - Add Laravel Rust Clarity
 - Add Laravel Rust Settings Discord Logger
@@ -680,6 +681,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
