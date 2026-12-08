@@ -3311,6 +3311,11 @@
       "title": "Laravel Rust Metrics Fathom",
       "package": "jeffersongoncalves/laravel-rust-metrics-fathom",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Plausible",
+      "package": "jeffersongoncalves/laravel-rust-plausible",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
