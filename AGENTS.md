@@ -797,7 +797,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 ## CLI Projects
 
 - [BB CLI](https://github.com/jeffersongoncalves/bb-cli)
-- [Filament Plugin CLI](https://github.com/jeffersongoncalves/filament-plugin-cli)
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
 - [Laravel Zero CLI](https://github.com/jeffersongoncalves/laravel-zero-cli)
@@ -817,6 +816,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [db-rust](https://github.com/jeffersongoncalves/db-rust)
 - [deps-rust](https://github.com/jeffersongoncalves/deps-rust)
 - [filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)
+- [filament-plugin-rust](https://github.com/jeffersongoncalves/filament-plugin-rust)
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
 - [kv-rust](https://github.com/jeffersongoncalves/kv-rust)
 - [laravel-package-rust](https://github.com/jeffersongoncalves/laravel-package-rust)
