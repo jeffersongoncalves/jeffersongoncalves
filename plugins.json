@@ -3291,6 +3291,11 @@
       "title": "Laravel Rust Matomo",
       "package": "jeffersongoncalves/laravel-rust-matomo",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Mixpanel",
+      "package": "jeffersongoncalves/laravel-rust-mixpanel",
+      "category": "analytics"
     }
   ],
   "laravelGo": [
