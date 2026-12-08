@@ -4241,10 +4241,6 @@
   ],
   "cli": [
     {
-      "title": "Screentest CLI",
-      "package": "jeffersongoncalves/screentest-cli"
-    },
-    {
       "title": "Secure Lock CLI",
       "package": "jeffersongoncalves/secure-lock-cli"
     },
@@ -4265,6 +4261,10 @@
     }
   ],
   "cliRust": [
+    {
+      "title": "screentest-rust",
+      "package": "jeffersongoncalves/screentest-rust"
+    },
     {
       "title": "git-worktree-rust",
       "package": "jeffersongoncalves/git-worktree-rust"
