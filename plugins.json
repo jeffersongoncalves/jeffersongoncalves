@@ -3326,6 +3326,11 @@
       "title": "Laravel Rust Amplitude",
       "package": "jeffersongoncalves/laravel-rust-amplitude",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust Cloudflare Web Analytics",
+      "package": "jeffersongoncalves/laravel-rust-cloudflare-web-analytics",
+      "category": "analytics"
     }
   ],
   "laravelGo": [

@@ -533,6 +533,7 @@
   "jeffersongoncalves/laravel-rust-cep",
   "jeffersongoncalves/laravel-rust-clarity",
   "jeffersongoncalves/laravel-rust-clearbit",
+  "jeffersongoncalves/laravel-rust-cloudflare-web-analytics",
   "jeffersongoncalves/laravel-rust-cnpj",
   "jeffersongoncalves/laravel-rust-convertkit",
   "jeffersongoncalves/laravel-rust-created-by",
