@@ -105,6 +105,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add banners-rust, drop banners-cli
 - Add laravel-package-rust, drop archived laravel-package-cli
 - Add obsidian-notes-rust to cliRust, drop obsidian-notes-cli
 - Replace filakit-cli with filakit-rust
