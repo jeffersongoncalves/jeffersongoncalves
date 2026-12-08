@@ -4289,10 +4289,6 @@
       "package": "jeffersongoncalves/laravel-zero-cli"
     },
     {
-      "title": "Laravel Package CLI",
-      "package": "jeffersongoncalves/laravel-package-cli"
-    },
-    {
       "title": "Filament Plugin CLI",
       "package": "jeffersongoncalves/filament-plugin-cli"
     },
@@ -4320,6 +4316,10 @@
     {
       "title": "jq-rust",
       "package": "jeffersongoncalves/jq-rust"
+    },
+    {
+      "title": "laravel-package-rust",
+      "package": "jeffersongoncalves/laravel-package-rust"
     },
     {
       "title": "obsidian-notes-rust",
