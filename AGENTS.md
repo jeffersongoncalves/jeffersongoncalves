@@ -805,7 +805,6 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Git Worktree CLI](https://github.com/jeffersongoncalves/git-worktree-cli)
 - [Jira CLI](https://github.com/jeffersongoncalves/jira-cli)
 - [KV CLI](https://github.com/jeffersongoncalves/kv-cli)
-- [Laravel Package CLI](https://github.com/jeffersongoncalves/laravel-package-cli)
 - [Laravel Zero CLI](https://github.com/jeffersongoncalves/laravel-zero-cli)
 - [Packagist CLI](https://github.com/jeffersongoncalves/packagist-cli)
 - [Peek CLI](https://github.com/jeffersongoncalves/peek-cli)
@@ -822,6 +821,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)
 - [jq-rust](https://github.com/jeffersongoncalves/jq-rust)
+- [laravel-package-rust](https://github.com/jeffersongoncalves/laravel-package-rust)
 - [obsidian-notes-rust](https://github.com/jeffersongoncalves/obsidian-notes-rust)
 - [pdf-merge-rust](https://github.com/jeffersongoncalves/pdf-merge-rust)
 - [plump-rust](https://github.com/jeffersongoncalves/plump-rust)
