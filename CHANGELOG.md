@@ -57,6 +57,7 @@ All notable changes to this project will be documented in this file.
 
 ### CI/CD
 
+- Rename the filakit notification workflow after filakit-rust
 - Delete the Dependabot branch after auto-merge in the audit template (#47)
 - Sync dependabot-auto-merge with the approved template (#48)
 - Run the own-major check weekly
@@ -707,6 +708,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
