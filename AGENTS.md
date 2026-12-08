@@ -428,6 +428,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Admin](https://github.com/jeffersongoncalves/laravel-rust-admin)
 - [Laravel Rust Adobe Analytics](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics)
 - [Laravel Rust Ahrefs](https://github.com/jeffersongoncalves/laravel-rust-ahrefs)
+- [Laravel Rust Amplitude](https://github.com/jeffersongoncalves/laravel-rust-amplitude)
 - [Laravel Rust Apollo](https://github.com/jeffersongoncalves/laravel-rust-apollo)
 - [Laravel Rust Autentique](https://github.com/jeffersongoncalves/laravel-rust-autentique)
 - [Laravel Rust Auto Translate](https://github.com/jeffersongoncalves/laravel-rust-auto-translate)
