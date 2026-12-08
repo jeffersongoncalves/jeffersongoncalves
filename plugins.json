@@ -4249,10 +4249,6 @@
       "package": "jeffersongoncalves/jira-cli"
     },
     {
-      "title": "Filakit CLI",
-      "package": "jeffersongoncalves/filakit-cli"
-    },
-    {
       "title": "Banners CLI",
       "package": "jeffersongoncalves/banners-cli"
     },
@@ -4340,6 +4336,10 @@
     {
       "title": "pdf-merge-rust",
       "package": "jeffersongoncalves/pdf-merge-rust"
+    },
+    {
+      "title": "filakit-rust",
+      "package": "jeffersongoncalves/filakit-rust"
     }
   ],
   "jetbrains": [

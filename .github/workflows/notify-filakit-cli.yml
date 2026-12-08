@@ -12,12 +12,12 @@ jobs:
   dispatch:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Filakit CLI update
+      - name: Trigger filakit-rust starter kits update
         run: |
-          curl -X POST \
+          curl -fX POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${{ secrets.PAT_TOKEN }}" \
             -H "X-GitHub-Api-Version: 2022-11-28" \
-            https://api.github.com/repos/jeffersongoncalves/filakit-cli/dispatches \
+            https://api.github.com/repos/jeffersongoncalves/filakit-rust/dispatches \
             -d '{"event_type":"update-starterkits"}'
-          echo "Dispatched update-starterkits event to filakit-cli"
+          echo "Dispatched update-starterkits event to filakit-rust"
