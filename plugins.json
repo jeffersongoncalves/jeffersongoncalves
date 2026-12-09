@@ -4318,6 +4318,11 @@
       "title": "Laravel Go Tawk.to",
       "package": "jeffersongoncalves/laravel-go-tawk-to",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go Cookie Consent",
+      "package": "jeffersongoncalves/laravel-go-cookie-consent",
+      "category": "privacy"
     }
   ],
   "laravelZero": [
