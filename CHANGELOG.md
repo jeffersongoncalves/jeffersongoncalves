@@ -107,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Metrics Plausible
 - Add Laravel Go Pirsch
 - Add Laravel Go GoatCounter
 - Add Laravel Go Simple Analytics
@@ -742,6 +743,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
