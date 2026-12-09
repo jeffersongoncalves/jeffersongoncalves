@@ -4308,6 +4308,11 @@
       "title": "Laravel Go Metrics PostHog",
       "package": "jeffersongoncalves/laravel-go-metrics-posthog",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Crisp",
+      "package": "jeffersongoncalves/laravel-go-crisp",
+      "category": "support"
     }
   ],
   "laravelZero": [
