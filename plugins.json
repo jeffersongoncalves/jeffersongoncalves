@@ -4263,6 +4263,11 @@
       "title": "Laravel Go Amplitude",
       "package": "jeffersongoncalves/laravel-go-amplitude",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Cloudflare Web Analytics",
+      "package": "jeffersongoncalves/laravel-go-cloudflare-web-analytics",
+      "category": "analytics"
     }
   ],
   "laravelZero": [

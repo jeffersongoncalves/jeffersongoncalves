@@ -284,6 +284,7 @@
   "jeffersongoncalves/laravel-go-cep",
   "jeffersongoncalves/laravel-go-clarity",
   "jeffersongoncalves/laravel-go-clearbit",
+  "jeffersongoncalves/laravel-go-cloudflare-web-analytics",
   "jeffersongoncalves/laravel-go-cnpj",
   "jeffersongoncalves/laravel-go-convertkit",
   "jeffersongoncalves/laravel-go-created-by",
