@@ -3376,6 +3376,11 @@
       "title": "Laravel Rust Pirsch",
       "package": "jeffersongoncalves/laravel-rust-pirsch",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Rust FAQ",
+      "package": "jeffersongoncalves/laravel-rust-faq",
+      "category": "content"
     }
   ],
   "laravelGo": [
