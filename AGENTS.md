@@ -453,6 +453,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Clarity](https://github.com/jeffersongoncalves/laravel-rust-clarity)
 - [Laravel Rust Clearbit](https://github.com/jeffersongoncalves/laravel-rust-clearbit)
 - [Laravel Rust Cloudflare Web Analytics](https://github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics)
+- [Laravel Rust CMS](https://github.com/jeffersongoncalves/laravel-rust-cms)
 - [Laravel Rust CNPJ](https://github.com/jeffersongoncalves/laravel-rust-cnpj)
 - [Laravel Rust ConvertKit](https://github.com/jeffersongoncalves/laravel-rust-convertkit)
 - [Laravel Rust Cookie Consent](https://github.com/jeffersongoncalves/laravel-rust-cookie-consent)
