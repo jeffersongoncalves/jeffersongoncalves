@@ -4288,6 +4288,11 @@
       "title": "Laravel Go Metrics Plausible",
       "package": "jeffersongoncalves/laravel-go-metrics-plausible",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Metrics GA4",
+      "package": "jeffersongoncalves/laravel-go-metrics-ga4",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
