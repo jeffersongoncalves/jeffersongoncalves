@@ -621,6 +621,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Admin](https://github.com/jeffersongoncalves/laravel-go-admin)
 - [Laravel Go Adobe Analytics](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics)
 - [Laravel Go Ahrefs](https://github.com/jeffersongoncalves/laravel-go-ahrefs)
+- [Laravel Go Amplitude](https://github.com/jeffersongoncalves/laravel-go-amplitude)
 - [Laravel Go Apollo](https://github.com/jeffersongoncalves/laravel-go-apollo)
 - [Laravel Go Autentique](https://github.com/jeffersongoncalves/laravel-go-autentique)
 - [Laravel Go Auto Translate](https://github.com/jeffersongoncalves/laravel-go-auto-translate)
