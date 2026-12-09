@@ -107,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Show recent blog posts in the profile README
 - Add Laravel Go Mail
 - Add Laravel Rust Mail
 - Add Laravel Go Newsletter
@@ -765,6 +766,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
