@@ -712,6 +712,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Matomo](https://github.com/jeffersongoncalves/laravel-go-matomo)
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
 - [Laravel Go Meta Ads](https://github.com/jeffersongoncalves/laravel-go-meta-ads)
+- [Laravel Go Metrics Plausible](https://github.com/jeffersongoncalves/laravel-go-metrics-plausible)
 - [Laravel Go Mixpanel](https://github.com/jeffersongoncalves/laravel-go-mixpanel)
 - [Laravel Go Mixpanel API](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api)
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
