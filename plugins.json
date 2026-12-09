@@ -3406,6 +3406,11 @@
       "title": "Laravel Rust Newsletter",
       "package": "jeffersongoncalves/laravel-rust-newsletter",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Mail",
+      "package": "jeffersongoncalves/laravel-rust-mail",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
