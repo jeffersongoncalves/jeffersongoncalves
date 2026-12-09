@@ -107,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Testimonial
 - Add Laravel Rust Testimonial
 - Add Laravel Go How It Works
 - Add Laravel Rust How It Works
@@ -758,6 +759,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
