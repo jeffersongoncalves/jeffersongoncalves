@@ -4208,6 +4208,11 @@
       "title": "Laravel Go Settings",
       "package": "jeffersongoncalves/laravel-go-settings",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Clarity",
+      "package": "jeffersongoncalves/laravel-go-clarity",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
