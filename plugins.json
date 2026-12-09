@@ -4248,6 +4248,11 @@
       "title": "Laravel Go Pixel",
       "package": "jeffersongoncalves/laravel-go-pixel",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Plausible",
+      "package": "jeffersongoncalves/laravel-go-plausible",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
