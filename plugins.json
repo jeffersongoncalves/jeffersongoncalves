@@ -4273,6 +4273,11 @@
       "title": "Laravel Go Simple Analytics",
       "package": "jeffersongoncalves/laravel-go-simple-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go GoatCounter",
+      "package": "jeffersongoncalves/laravel-go-goatcounter",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
