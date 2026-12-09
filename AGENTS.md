@@ -491,6 +491,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Gtm](https://github.com/jeffersongoncalves/laravel-rust-gtm)
 - [Laravel Rust Help Desk](https://github.com/jeffersongoncalves/laravel-rust-help-desk)
 - [Laravel Rust Hotjar](https://github.com/jeffersongoncalves/laravel-rust-hotjar)
+- [Laravel Rust How It Works](https://github.com/jeffersongoncalves/laravel-rust-how-it-works)
 - [Laravel Rust Html Sanitizer](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer)
 - [Laravel Rust HubSpot](https://github.com/jeffersongoncalves/laravel-rust-hubspot)
 - [Laravel Rust Hunter](https://github.com/jeffersongoncalves/laravel-rust-hunter)
