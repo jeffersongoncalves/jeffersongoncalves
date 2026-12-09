@@ -4363,6 +4363,11 @@
       "title": "Laravel Go How It Works",
       "package": "jeffersongoncalves/laravel-go-how-it-works",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Testimonial",
+      "package": "jeffersongoncalves/laravel-go-testimonial",
+      "category": "content"
     }
   ],
   "laravelZero": [
