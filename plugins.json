@@ -4333,6 +4333,11 @@
       "title": "Laravel Go Settings Discord Logger",
       "package": "jeffersongoncalves/laravel-go-settings-discord-logger",
       "category": "infra"
+    },
+    {
+      "title": "Laravel Go FAQ",
+      "package": "jeffersongoncalves/laravel-go-faq",
+      "category": "content"
     }
   ],
   "laravelZero": [
