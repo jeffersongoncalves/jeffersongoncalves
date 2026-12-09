@@ -721,6 +721,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Page Cache](https://github.com/jeffersongoncalves/laravel-go-page-cache)
 - [Laravel Go Page Visits](https://github.com/jeffersongoncalves/laravel-go-page-visits)
 - [Laravel Go PartnerStack](https://github.com/jeffersongoncalves/laravel-go-partnerstack)
+- [Laravel Go Pirsch](https://github.com/jeffersongoncalves/laravel-go-pirsch)
 - [Laravel Go Pixel](https://github.com/jeffersongoncalves/laravel-go-pixel)
 - [Laravel Go Plausible](https://github.com/jeffersongoncalves/laravel-go-plausible)
 - [Laravel Go PostHog](https://github.com/jeffersongoncalves/laravel-go-posthog)
