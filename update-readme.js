@@ -40,8 +40,40 @@ readme = readme.replace(/\[FILAMENT_COUNT\]/g, filamentCount);
 readme = readme.replace(/\[LARAVEL_COUNT\]/g, laravelCount);
 readme = readme.replace(/\[TOTAL_COUNT\]/g, totalCount);
 
-fs.writeFileSync('README.md', readme);
-console.log('README.md has been updated successfully');
+// Latest posts from the site's English feed; the pt-BR version shares the slug.
+const BLOG_FEED = 'https://jeffersongoncalves.dev.br/en/blog/feed';
+const POSTS_BLOCK = /<!-- POSTS:START -->[\s\S]*?<!-- POSTS:END -->/;
+
+async function recentPosts(limit = 5) {
+    const response = await fetch(BLOG_FEED, { signal: AbortSignal.timeout(15000) });
+    if (!response.ok) throw new Error(`${BLOG_FEED} returned ${response.status}`);
+    const entities = { amp: '&', lt: '<', gt: '>', quot: '"', '#039': "'", apos: "'" };
+    const tag = (item, name) => (item.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`)) || [, ''])[1]
+        .replace(/&(amp|lt|gt|quot|#039|apos);/g, (_, e) => entities[e]).trim();
+    const posts = ((await response.text()).match(/<item>[\s\S]*?<\/item>/g) || []).slice(0, limit).map((item) => {
+        const title = tag(item, 'title').replace(/[\\`*_[\]<>]/g, '\\$&');
+        const en = tag(item, 'link');
+        const date = new Date(tag(item, 'pubDate')).toISOString().slice(0, 10);
+        return `- \`${date}\` **${title}** — [EN](${en}) · [PT-BR](${en.replace('/en/', '/pt_BR/')})`;
+    });
+    if (!posts.length) throw new Error(`${BLOG_FEED} has no items`);
+    return `<!-- POSTS:START -->\n${posts.join('\n')}\n<!-- POSTS:END -->`;
+}
+
+async function writeReadme() {
+    let posts;
+    try {
+        posts = await recentPosts();
+    } catch (error) {
+        // Site down must not block the README: keep the posts already published.
+        console.warn(`Recent posts not refreshed: ${error.message}`);
+        posts = (fs.existsSync('README.md') && fs.readFileSync('README.md', 'utf8').match(POSTS_BLOCK) || [''])[0];
+    }
+    fs.writeFileSync('README.md', readme.replace('[RECENT_POSTS]', () => posts));
+    console.log('README.md has been updated successfully');
+}
+
+writeReadme();
 
 function agentsSection(heading, items, githubPathOf) {
     if (!items.length) return '';

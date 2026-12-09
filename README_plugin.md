@@ -73,6 +73,14 @@ My passion lives in the **open source** world — I actively maintain **[FILAMEN
 
 ---
 
+## ✍️ Recent Posts
+
+[RECENT_POSTS]
+
+➡️ [All posts](https://jeffersongoncalves.dev.br/en/blog)
+
+---
+
 ## 📚 Open Source Catalog
 
 Everything I publish, split into one curated list per ecosystem — each with version, downloads, stars and CI status, refreshed daily.
