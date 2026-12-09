@@ -356,6 +356,7 @@
   "jeffersongoncalves/laravel-go-metrics-ga4",
   "jeffersongoncalves/laravel-go-metrics-matomo",
   "jeffersongoncalves/laravel-go-metrics-plausible",
+  "jeffersongoncalves/laravel-go-metrics-posthog",
   "jeffersongoncalves/laravel-go-mixpanel",
   "jeffersongoncalves/laravel-go-mixpanel-api",
   "jeffersongoncalves/laravel-go-npm-readme",

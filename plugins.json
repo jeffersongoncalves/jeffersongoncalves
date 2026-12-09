@@ -4303,6 +4303,11 @@
       "title": "Laravel Go Metrics Matomo",
       "package": "jeffersongoncalves/laravel-go-metrics-matomo",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Metrics PostHog",
+      "package": "jeffersongoncalves/laravel-go-metrics-posthog",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
