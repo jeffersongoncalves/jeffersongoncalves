@@ -4343,6 +4343,11 @@
       "title": "Laravel Go FAQ",
       "package": "jeffersongoncalves/laravel-go-faq",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Benefit",
+      "package": "jeffersongoncalves/laravel-go-benefit",
+      "category": "content"
     }
   ],
   "laravelZero": [
