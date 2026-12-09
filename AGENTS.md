@@ -706,6 +706,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Mailchimp](https://github.com/jeffersongoncalves/laravel-go-mailchimp)
 - [Laravel Go Markdown](https://github.com/jeffersongoncalves/laravel-go-markdown)
 - [Laravel Go Markdown for Agents](https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents)
+- [Laravel Go Matomo](https://github.com/jeffersongoncalves/laravel-go-matomo)
 - [Laravel Go Mention Me](https://github.com/jeffersongoncalves/laravel-go-mention-me)
 - [Laravel Go Meta Ads](https://github.com/jeffersongoncalves/laravel-go-meta-ads)
 - [Laravel Go Mixpanel API](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api)
