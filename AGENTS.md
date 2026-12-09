@@ -644,6 +644,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
 - [Laravel Go Clarity](https://github.com/jeffersongoncalves/laravel-go-clarity)
 - [Laravel Go Clearbit](https://github.com/jeffersongoncalves/laravel-go-clearbit)
+- [Laravel Go Cloudflare Web Analytics](https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics)
 - [Laravel Go CNPJ](https://github.com/jeffersongoncalves/laravel-go-cnpj)
 - [Laravel Go ConvertKit](https://github.com/jeffersongoncalves/laravel-go-convertkit)
 - [Laravel Go Created By](https://github.com/jeffersongoncalves/laravel-go-created-by)
