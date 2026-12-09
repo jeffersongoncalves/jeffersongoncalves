@@ -365,6 +365,7 @@
   "jeffersongoncalves/laravel-go-metrics-posthog",
   "jeffersongoncalves/laravel-go-mixpanel",
   "jeffersongoncalves/laravel-go-mixpanel-api",
+  "jeffersongoncalves/laravel-go-newsletter",
   "jeffersongoncalves/laravel-go-npm-readme",
   "jeffersongoncalves/laravel-go-onesignal",
   "jeffersongoncalves/laravel-go-optimizely",
