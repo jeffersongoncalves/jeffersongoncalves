@@ -57,6 +57,8 @@ All notable changes to this project will be documented in this file.
 
 ### CI/CD
 
+- Download the repos binary with PAT_TOKEN too
+- Audit with PAT_TOKEN when AUDIT_TOKEN is not set
 - Rename the filakit notification workflow after filakit-rust
 - Delete the Dependabot branch after auto-merge in the audit template (#47)
 - Sync dependabot-auto-merge with the approved template (#48)
@@ -105,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Settings
 - Add secure-lock-rust, drop secure-lock-cli
 - Add repos-rust, drop repos-cli
 - Add screentest-rust, drop screentest-cli
@@ -724,6 +727,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
