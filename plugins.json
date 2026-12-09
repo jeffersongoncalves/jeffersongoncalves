@@ -4253,6 +4253,11 @@
       "title": "Laravel Go Plausible",
       "package": "jeffersongoncalves/laravel-go-plausible",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Umami",
+      "package": "jeffersongoncalves/laravel-go-umami",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
