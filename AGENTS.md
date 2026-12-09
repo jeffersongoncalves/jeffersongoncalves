@@ -687,6 +687,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Gtm](https://github.com/jeffersongoncalves/laravel-go-gtm)
 - [Laravel Go Help Desk](https://github.com/jeffersongoncalves/laravel-go-help-desk)
 - [Laravel Go Hotjar](https://github.com/jeffersongoncalves/laravel-go-hotjar)
+- [Laravel Go How It Works](https://github.com/jeffersongoncalves/laravel-go-how-it-works)
 - [Laravel Go Html Sanitizer](https://github.com/jeffersongoncalves/laravel-go-html-sanitizer)
 - [Laravel Go HubSpot](https://github.com/jeffersongoncalves/laravel-go-hubspot)
 - [Laravel Go Hunter](https://github.com/jeffersongoncalves/laravel-go-hunter)
