@@ -4268,6 +4268,11 @@
       "title": "Laravel Go Cloudflare Web Analytics",
       "package": "jeffersongoncalves/laravel-go-cloudflare-web-analytics",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Simple Analytics",
+      "package": "jeffersongoncalves/laravel-go-simple-analytics",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
