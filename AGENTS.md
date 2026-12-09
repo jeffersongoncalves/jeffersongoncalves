@@ -641,6 +641,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go CCPA Vendors](https://github.com/jeffersongoncalves/laravel-go-ccpa-vendors)
 - [Laravel Go Centrifugo](https://github.com/jeffersongoncalves/laravel-go-centrifugo)
 - [Laravel Go CEP](https://github.com/jeffersongoncalves/laravel-go-cep)
+- [Laravel Go Clarity](https://github.com/jeffersongoncalves/laravel-go-clarity)
 - [Laravel Go Clearbit](https://github.com/jeffersongoncalves/laravel-go-clearbit)
 - [Laravel Go CNPJ](https://github.com/jeffersongoncalves/laravel-go-cnpj)
 - [Laravel Go ConvertKit](https://github.com/jeffersongoncalves/laravel-go-convertkit)
