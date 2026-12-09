@@ -107,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Fathom
 - Add Laravel Go Clarity
 - Add Laravel Go Settings
 - Add secure-lock-rust, drop secure-lock-cli
@@ -728,6 +729,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
