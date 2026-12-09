@@ -790,6 +790,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Tawk.to](https://github.com/jeffersongoncalves/laravel-go-tawk-to)
 - [Laravel Go Teams](https://github.com/jeffersongoncalves/laravel-go-teams)
 - [Laravel Go Telegram Logger](https://github.com/jeffersongoncalves/laravel-go-telegram-logger)
+- [Laravel Go Testimonial](https://github.com/jeffersongoncalves/laravel-go-testimonial)
 - [Laravel Go TikTok Ads](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads)
 - [Laravel Go Tolt](https://github.com/jeffersongoncalves/laravel-go-tolt)
 - [Laravel Go Topic Normalizer](https://github.com/jeffersongoncalves/laravel-go-topic-normalizer)
