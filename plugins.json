@@ -4293,6 +4293,11 @@
       "title": "Laravel Go Metrics GA4",
       "package": "jeffersongoncalves/laravel-go-metrics-ga4",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Metrics Fathom",
+      "package": "jeffersongoncalves/laravel-go-metrics-fathom",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
