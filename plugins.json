@@ -3386,6 +3386,11 @@
       "title": "Laravel Rust Benefit",
       "package": "jeffersongoncalves/laravel-rust-benefit",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust How It Works",
+      "package": "jeffersongoncalves/laravel-rust-how-it-works",
+      "category": "content"
     }
   ],
   "laravelGo": [
