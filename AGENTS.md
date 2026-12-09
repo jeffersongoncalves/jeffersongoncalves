@@ -657,6 +657,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Discord Logger](https://github.com/jeffersongoncalves/laravel-go-discord-logger)
 - [Laravel Go Dub](https://github.com/jeffersongoncalves/laravel-go-dub)
 - [Laravel Go Fake Cartoons](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons)
+- [Laravel Go FAQ](https://github.com/jeffersongoncalves/laravel-go-faq)
 - [Laravel Go Fathom](https://github.com/jeffersongoncalves/laravel-go-fathom)
 - [Laravel Go Favicon](https://github.com/jeffersongoncalves/laravel-go-favicon)
 - [Laravel Go Favicon Proxy](https://github.com/jeffersongoncalves/laravel-go-favicon-proxy)
