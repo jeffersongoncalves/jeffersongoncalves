@@ -4243,6 +4243,11 @@
       "title": "Laravel Go Mixpanel",
       "package": "jeffersongoncalves/laravel-go-mixpanel",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Pixel",
+      "package": "jeffersongoncalves/laravel-go-pixel",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
