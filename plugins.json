@@ -4233,6 +4233,11 @@
       "title": "Laravel Go Gtag",
       "package": "jeffersongoncalves/laravel-go-gtag",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Matomo",
+      "package": "jeffersongoncalves/laravel-go-matomo",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
