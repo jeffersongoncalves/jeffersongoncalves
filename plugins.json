@@ -4218,6 +4218,11 @@
       "title": "Laravel Go Fathom",
       "package": "jeffersongoncalves/laravel-go-fathom",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Hotjar",
+      "package": "jeffersongoncalves/laravel-go-hotjar",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
