@@ -3396,6 +3396,11 @@
       "title": "Laravel Rust Testimonial",
       "package": "jeffersongoncalves/laravel-rust-testimonial",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust CMS",
+      "package": "jeffersongoncalves/laravel-rust-cms",
+      "category": "content"
     }
   ],
   "laravelGo": [
