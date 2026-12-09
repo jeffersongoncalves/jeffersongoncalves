@@ -433,6 +433,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Autentique](https://github.com/jeffersongoncalves/laravel-rust-autentique)
 - [Laravel Rust Auto Translate](https://github.com/jeffersongoncalves/laravel-rust-auto-translate)
 - [Laravel Rust Beehiiv](https://github.com/jeffersongoncalves/laravel-rust-beehiiv)
+- [Laravel Rust Benefit](https://github.com/jeffersongoncalves/laravel-rust-benefit)
 - [Laravel Rust Brazil Holidays](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays)
 - [Laravel Rust Brevo](https://github.com/jeffersongoncalves/laravel-rust-brevo)
 - [Laravel Rust Buffer](https://github.com/jeffersongoncalves/laravel-rust-buffer)
