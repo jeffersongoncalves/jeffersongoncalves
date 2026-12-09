@@ -4353,6 +4353,11 @@
       "title": "Laravel Go Benefit",
       "package": "jeffersongoncalves/laravel-go-benefit",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go How It Works",
+      "package": "jeffersongoncalves/laravel-go-how-it-works",
+      "category": "content"
     }
   ],
   "laravelZero": [
