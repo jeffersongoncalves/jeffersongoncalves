@@ -4213,6 +4213,11 @@
       "title": "Laravel Go Clarity",
       "package": "jeffersongoncalves/laravel-go-clarity",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Fathom",
+      "package": "jeffersongoncalves/laravel-go-fathom",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
