@@ -4373,6 +4373,11 @@
       "title": "Laravel Go Testimonial",
       "package": "jeffersongoncalves/laravel-go-testimonial",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go CMS",
+      "package": "jeffersongoncalves/laravel-go-cms",
+      "category": "content"
     }
   ],
   "laravelZero": [
