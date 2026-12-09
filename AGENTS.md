@@ -648,6 +648,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go CNPJ](https://github.com/jeffersongoncalves/laravel-go-cnpj)
 - [Laravel Go ConvertKit](https://github.com/jeffersongoncalves/laravel-go-convertkit)
 - [Laravel Go Created By](https://github.com/jeffersongoncalves/laravel-go-created-by)
+- [Laravel Go Crisp](https://github.com/jeffersongoncalves/laravel-go-crisp)
 - [Laravel Go Customer.io](https://github.com/jeffersongoncalves/laravel-go-customer-io)
 - [Laravel Go DataForSEO](https://github.com/jeffersongoncalves/laravel-go-dataforseo)
 - [Laravel Go Demio](https://github.com/jeffersongoncalves/laravel-go-demio)
