@@ -4238,6 +4238,11 @@
       "title": "Laravel Go Matomo",
       "package": "jeffersongoncalves/laravel-go-matomo",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Mixpanel",
+      "package": "jeffersongoncalves/laravel-go-mixpanel",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
