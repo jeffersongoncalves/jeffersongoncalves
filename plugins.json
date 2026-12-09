@@ -4228,6 +4228,11 @@
       "title": "Laravel Go Gtm",
       "package": "jeffersongoncalves/laravel-go-gtm",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Gtag",
+      "package": "jeffersongoncalves/laravel-go-gtag",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
