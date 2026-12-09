@@ -4278,6 +4278,11 @@
       "title": "Laravel Go GoatCounter",
       "package": "jeffersongoncalves/laravel-go-goatcounter",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Pirsch",
+      "package": "jeffersongoncalves/laravel-go-pirsch",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
