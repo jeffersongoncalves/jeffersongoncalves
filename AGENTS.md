@@ -518,6 +518,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust LinkedIn Ads](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads)
 - [Laravel Rust Livestorm](https://github.com/jeffersongoncalves/laravel-rust-livestorm)
 - [Laravel Rust Locale Cookie](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie)
+- [Laravel Rust Mail](https://github.com/jeffersongoncalves/laravel-rust-mail)
 - [Laravel Rust Mail Editor](https://github.com/jeffersongoncalves/laravel-rust-mail-editor)
 - [Laravel Rust Mailchimp](https://github.com/jeffersongoncalves/laravel-rust-mailchimp)
 - [Laravel Rust Markdown](https://github.com/jeffersongoncalves/laravel-rust-markdown)
