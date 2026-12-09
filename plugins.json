@@ -4258,6 +4258,11 @@
       "title": "Laravel Go Umami",
       "package": "jeffersongoncalves/laravel-go-umami",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Amplitude",
+      "package": "jeffersongoncalves/laravel-go-amplitude",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
