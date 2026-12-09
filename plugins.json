@@ -3401,6 +3401,11 @@
       "title": "Laravel Rust CMS",
       "package": "jeffersongoncalves/laravel-rust-cms",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Newsletter",
+      "package": "jeffersongoncalves/laravel-rust-newsletter",
+      "category": "marketing"
     }
   ],
   "laravelGo": [
