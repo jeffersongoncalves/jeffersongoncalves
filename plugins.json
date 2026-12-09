@@ -4313,6 +4313,11 @@
       "title": "Laravel Go Crisp",
       "package": "jeffersongoncalves/laravel-go-crisp",
       "category": "support"
+    },
+    {
+      "title": "Laravel Go Tawk.to",
+      "package": "jeffersongoncalves/laravel-go-tawk-to",
+      "category": "support"
     }
   ],
   "laravelZero": [
