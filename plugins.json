@@ -4223,6 +4223,11 @@
       "title": "Laravel Go Hotjar",
       "package": "jeffersongoncalves/laravel-go-hotjar",
       "category": "analytics"
+    },
+    {
+      "title": "Laravel Go Gtm",
+      "package": "jeffersongoncalves/laravel-go-gtm",
+      "category": "analytics"
     }
   ],
   "laravelZero": [
