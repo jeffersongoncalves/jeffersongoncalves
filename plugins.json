@@ -4393,6 +4393,11 @@
       "title": "Laravel Go Newsletter",
       "package": "jeffersongoncalves/laravel-go-newsletter",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Mail",
+      "package": "jeffersongoncalves/laravel-go-mail",
+      "category": "marketing"
     }
   ],
   "laravelZero": [
