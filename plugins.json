@@ -3391,6 +3391,11 @@
       "title": "Laravel Rust How It Works",
       "package": "jeffersongoncalves/laravel-rust-how-it-works",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Testimonial",
+      "package": "jeffersongoncalves/laravel-rust-testimonial",
+      "category": "content"
     }
   ],
   "laravelGo": [
