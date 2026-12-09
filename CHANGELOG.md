@@ -107,6 +107,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go FAQ
 - Add Laravel Rust FAQ
 - Add Laravel Go Settings Discord Logger
 - Add Laravel Go Cookie Consent
@@ -752,6 +753,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
