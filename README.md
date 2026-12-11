@@ -76,11 +76,11 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 ## ✍️ Recent Posts
 
 <!-- POSTS:START -->
+- `2026-12-10` **Free machine translation with MyMemory** — [EN](https://jeffersongoncalves.dev.br/en/blog/traducao-automatica-de-graca-com-mymemory) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/traducao-automatica-de-graca-com-mymemory)
 - `2026-12-09` **The fleet map: what a security agent should (and should not) collect from your server** — [EN](https://jeffersongoncalves.dev.br/en/blog/o-mapa-da-frota) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/o-mapa-da-frota)
 - `2026-12-08` **Test before you ban: replay, dry run and the ignore list that saves you from locking yourself out** — [EN](https://jeffersongoncalves.dev.br/en/blog/teste-antes-de-banir) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/teste-antes-de-banir)
 - `2026-12-08` **Dependabot without auto-merge** — [EN](https://jeffersongoncalves.dev.br/en/blog/dependabot-sem-auto-merge) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/dependabot-sem-auto-merge)
 - `2026-12-07` **Why your fail2ban does not protect the container port (and how to ban before Docker)** — [EN](https://jeffersongoncalves.dev.br/en/blog/fail2ban-nao-protege-a-porta-do-container) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/fail2ban-nao-protege-a-porta-do-container)
-- `2026-12-06` **Catching the slow scanner: fleet thresholds and IP reputation in Scanner Guard** — [EN](https://jeffersongoncalves.dev.br/en/blog/limites-de-frota-e-reputacao-de-ip) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/limites-de-frota-e-reputacao-de-ip)
 <!-- POSTS:END -->
 
 ➡️ [All posts](https://jeffersongoncalves.dev.br/en/blog)
