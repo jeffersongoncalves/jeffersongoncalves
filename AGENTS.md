@@ -568,6 +568,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Queue Worker](https://github.com/jeffersongoncalves/laravel-rust-queue-worker)
 - [Laravel Rust Report Url](https://github.com/jeffersongoncalves/laravel-rust-report-url)
 - [Laravel Rust Resend](https://github.com/jeffersongoncalves/laravel-rust-resend)
+- [Laravel Rust Review Rateable](https://github.com/jeffersongoncalves/laravel-rust-review-rateable)
 - [Laravel Rust Rewardful](https://github.com/jeffersongoncalves/laravel-rust-rewardful)
 - [Laravel Rust Salesforce](https://github.com/jeffersongoncalves/laravel-rust-salesforce)
 - [Laravel Rust SAML2](https://github.com/jeffersongoncalves/laravel-rust-saml2)
