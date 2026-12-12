@@ -36,6 +36,7 @@ All notable changes to this project will be documented in this file.
 
 ### Build
 
+- **deps:** Bump actions/setup-node (#50)
 - **deps-dev:** Bump lint-staged
 - **deps-dev:** Bump lint-staged
 - **deps-dev:** Bump lint-staged in the actions-deps group
@@ -107,6 +108,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Ban
 - Show recent blog posts in the profile README
 - Add Laravel Go Mail
 - Add Laravel Rust Mail
@@ -766,6 +768,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
