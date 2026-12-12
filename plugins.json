@@ -4423,6 +4423,11 @@
       "title": "Laravel Go Review Rateable",
       "package": "jeffersongoncalves/laravel-go-review-rateable",
       "category": "other"
+    },
+    {
+      "title": "Laravel Go Open Hours",
+      "package": "jeffersongoncalves/laravel-go-open-hours",
+      "category": "content"
     }
   ],
   "laravelZero": [
