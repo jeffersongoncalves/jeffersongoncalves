@@ -502,6 +502,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Instantly](https://github.com/jeffersongoncalves/laravel-rust-instantly)
 - [Laravel Rust Intercom](https://github.com/jeffersongoncalves/laravel-rust-intercom)
 - [Laravel Rust IP Reputation](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation)
+- [Laravel Rust Keyable](https://github.com/jeffersongoncalves/laravel-rust-keyable)
 - [Laravel Rust Keywords Everywhere](https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere)
 - [Laravel Rust Klaviyo](https://github.com/jeffersongoncalves/laravel-rust-klaviyo)
 - [Laravel Rust Knowledge Base](https://github.com/jeffersongoncalves/laravel-rust-knowledge-base)
