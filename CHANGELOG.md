@@ -109,6 +109,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Rust OIDC
 - Add Laravel Rust Socialite
 - Add Laravel Rust Whatsapp
 - Add Laravel Rust Webhooks
@@ -788,6 +789,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
