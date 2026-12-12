@@ -3436,6 +3436,11 @@
       "title": "Laravel Rust Review Rateable",
       "package": "jeffersongoncalves/laravel-rust-review-rateable",
       "category": "other"
+    },
+    {
+      "title": "Laravel Rust Open Hours",
+      "package": "jeffersongoncalves/laravel-rust-open-hours",
+      "category": "content"
     }
   ],
   "laravelGo": [
