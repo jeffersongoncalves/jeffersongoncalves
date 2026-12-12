@@ -632,6 +632,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Apollo](https://github.com/jeffersongoncalves/laravel-go-apollo)
 - [Laravel Go Autentique](https://github.com/jeffersongoncalves/laravel-go-autentique)
 - [Laravel Go Auto Translate](https://github.com/jeffersongoncalves/laravel-go-auto-translate)
+- [Laravel Go Ban](https://github.com/jeffersongoncalves/laravel-go-ban)
 - [Laravel Go Beehiiv](https://github.com/jeffersongoncalves/laravel-go-beehiiv)
 - [Laravel Go Benefit](https://github.com/jeffersongoncalves/laravel-go-benefit)
 - [Laravel Go Brazil Holidays](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays)
