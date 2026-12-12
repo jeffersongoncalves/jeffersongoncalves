@@ -428,6 +428,7 @@
   "jeffersongoncalves/laravel-go-short-url",
   "jeffersongoncalves/laravel-go-simple-analytics",
   "jeffersongoncalves/laravel-go-snov",
+  "jeffersongoncalves/laravel-go-socialite",
   "jeffersongoncalves/laravel-go-sso-client",
   "jeffersongoncalves/laravel-go-sso-server",
   "jeffersongoncalves/laravel-go-ssrf-guard",

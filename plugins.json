@@ -4438,6 +4438,11 @@
       "title": "Laravel Go Whatsapp",
       "package": "jeffersongoncalves/laravel-go-whatsapp",
       "category": "other"
+    },
+    {
+      "title": "Laravel Go Socialite",
+      "package": "jeffersongoncalves/laravel-go-socialite",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
