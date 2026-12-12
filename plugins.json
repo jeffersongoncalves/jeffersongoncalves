@@ -4443,6 +4443,11 @@
       "title": "Laravel Go Socialite",
       "package": "jeffersongoncalves/laravel-go-socialite",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go OIDC",
+      "package": "jeffersongoncalves/laravel-go-oidc",
+      "category": "auth-security"
     }
   ],
   "laravelZero": [
