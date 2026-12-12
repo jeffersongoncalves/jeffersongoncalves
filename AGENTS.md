@@ -740,6 +740,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go npm Readme](https://github.com/jeffersongoncalves/laravel-go-npm-readme)
 - [Laravel Go One Time Operations](https://github.com/jeffersongoncalves/laravel-go-one-time-operations)
 - [Laravel Go OneSignal](https://github.com/jeffersongoncalves/laravel-go-onesignal)
+- [Laravel Go Open Hours](https://github.com/jeffersongoncalves/laravel-go-open-hours)
 - [Laravel Go Optimizely](https://github.com/jeffersongoncalves/laravel-go-optimizely)
 - [Laravel Go Paddle](https://github.com/jeffersongoncalves/laravel-go-paddle)
 - [Laravel Go Page Cache](https://github.com/jeffersongoncalves/laravel-go-page-cache)
