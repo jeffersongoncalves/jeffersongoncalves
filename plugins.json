@@ -3416,6 +3416,11 @@
       "title": "Laravel Rust Ban",
       "package": "jeffersongoncalves/laravel-rust-ban",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Carve",
+      "package": "jeffersongoncalves/laravel-rust-carve",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
