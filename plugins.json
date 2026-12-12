@@ -3451,6 +3451,11 @@
       "title": "Laravel Rust Whatsapp",
       "package": "jeffersongoncalves/laravel-rust-whatsapp",
       "category": "other"
+    },
+    {
+      "title": "Laravel Rust Socialite",
+      "package": "jeffersongoncalves/laravel-rust-socialite",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [

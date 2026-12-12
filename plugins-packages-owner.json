@@ -720,6 +720,7 @@
   "jeffersongoncalves/laravel-rust-short-url",
   "jeffersongoncalves/laravel-rust-simple-analytics",
   "jeffersongoncalves/laravel-rust-snov",
+  "jeffersongoncalves/laravel-rust-socialite",
   "jeffersongoncalves/laravel-rust-sso-client",
   "jeffersongoncalves/laravel-rust-sso-server",
   "jeffersongoncalves/laravel-rust-ssrf-guard",
