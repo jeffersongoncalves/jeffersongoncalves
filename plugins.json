@@ -4428,6 +4428,11 @@
       "title": "Laravel Go Open Hours",
       "package": "jeffersongoncalves/laravel-go-open-hours",
       "category": "content"
+    },
+    {
+      "title": "Laravel Go Webhooks",
+      "package": "jeffersongoncalves/laravel-go-webhooks",
+      "category": "integrations"
     }
   ],
   "laravelZero": [
