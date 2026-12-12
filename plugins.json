@@ -3446,6 +3446,11 @@
       "title": "Laravel Rust Webhooks",
       "package": "jeffersongoncalves/laravel-rust-webhooks",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Rust Whatsapp",
+      "package": "jeffersongoncalves/laravel-rust-whatsapp",
+      "category": "other"
     }
   ],
   "laravelGo": [
