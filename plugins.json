@@ -3461,6 +3461,11 @@
       "title": "Laravel Rust OIDC",
       "package": "jeffersongoncalves/laravel-rust-oidc",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust Passkeys",
+      "package": "jeffersongoncalves/laravel-rust-passkeys",
+      "category": "other"
     }
   ],
   "laravelGo": [
