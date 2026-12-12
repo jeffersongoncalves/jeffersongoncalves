@@ -4433,6 +4433,11 @@
       "title": "Laravel Go Webhooks",
       "package": "jeffersongoncalves/laravel-go-webhooks",
       "category": "integrations"
+    },
+    {
+      "title": "Laravel Go Whatsapp",
+      "package": "jeffersongoncalves/laravel-go-whatsapp",
+      "category": "other"
     }
   ],
   "laravelZero": [
