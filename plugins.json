@@ -3411,6 +3411,11 @@
       "title": "Laravel Rust Mail",
       "package": "jeffersongoncalves/laravel-rust-mail",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Rust Ban",
+      "package": "jeffersongoncalves/laravel-rust-ban",
+      "category": "devtools"
     }
   ],
   "laravelGo": [
