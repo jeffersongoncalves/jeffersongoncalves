@@ -108,6 +108,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Carve
 - Add Laravel Go Ban
 - Show recent blog posts in the profile README
 - Add Laravel Go Mail
@@ -768,6 +769,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
