@@ -109,6 +109,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Keyable
 - Add Laravel Go Carve
 - Add Laravel Go Ban
 - Show recent blog posts in the profile README
