@@ -4408,6 +4408,11 @@
       "title": "Laravel Go Carve",
       "package": "jeffersongoncalves/laravel-go-carve",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Keyable",
+      "package": "jeffersongoncalves/laravel-go-keyable",
+      "category": "other"
     }
   ],
   "laravelZero": [
