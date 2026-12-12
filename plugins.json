@@ -3456,6 +3456,11 @@
       "title": "Laravel Rust Socialite",
       "package": "jeffersongoncalves/laravel-rust-socialite",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Rust OIDC",
+      "package": "jeffersongoncalves/laravel-rust-oidc",
+      "category": "auth-security"
     }
   ],
   "laravelGo": [

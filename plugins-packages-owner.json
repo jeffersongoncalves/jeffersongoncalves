@@ -663,6 +663,7 @@
   "jeffersongoncalves/laravel-rust-mixpanel-api",
   "jeffersongoncalves/laravel-rust-newsletter",
   "jeffersongoncalves/laravel-rust-npm-readme",
+  "jeffersongoncalves/laravel-rust-oidc",
   "jeffersongoncalves/laravel-rust-one-time-operations",
   "jeffersongoncalves/laravel-rust-onesignal",
   "jeffersongoncalves/laravel-rust-open-hours",
