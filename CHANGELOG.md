@@ -109,6 +109,7 @@ All notable changes to this project will be documented in this file.
 
 ### Features
 
+- Add Laravel Go Webhooks
 - Add Laravel Go Open Hours
 - Add Laravel Go Review Rateable
 - Add Laravel Go One Time Operations
@@ -774,6 +775,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
