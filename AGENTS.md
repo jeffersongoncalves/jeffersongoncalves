@@ -621,6 +621,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Visitor Fingerprint](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint)
 - [Laravel Rust Webflow](https://github.com/jeffersongoncalves/laravel-rust-webflow)
 - [Laravel Rust Webhook Signatures](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures)
+- [Laravel Rust Webhooks](https://github.com/jeffersongoncalves/laravel-rust-webhooks)
 - [Laravel Rust WhatsApp Widget](https://github.com/jeffersongoncalves/laravel-rust-whatsapp-widget)
 - [Laravel Rust Wistia](https://github.com/jeffersongoncalves/laravel-rust-wistia)
 - [Laravel Rust WooCommerce](https://github.com/jeffersongoncalves/laravel-rust-woocommerce)
