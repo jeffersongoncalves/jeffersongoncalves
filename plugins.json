@@ -4448,6 +4448,11 @@
       "title": "Laravel Go OIDC",
       "package": "jeffersongoncalves/laravel-go-oidc",
       "category": "auth-security"
+    },
+    {
+      "title": "Laravel Go Passkeys",
+      "package": "jeffersongoncalves/laravel-go-passkeys",
+      "category": "other"
     }
   ],
   "laravelZero": [
