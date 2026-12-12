@@ -3426,6 +3426,11 @@
       "title": "Laravel Rust Keyable",
       "package": "jeffersongoncalves/laravel-rust-keyable",
       "category": "other"
+    },
+    {
+      "title": "Laravel Rust One Time Operations",
+      "package": "jeffersongoncalves/laravel-rust-one-time-operations",
+      "category": "other"
     }
   ],
   "laravelGo": [
