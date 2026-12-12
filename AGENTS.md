@@ -595,6 +595,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Short URL](https://github.com/jeffersongoncalves/laravel-rust-short-url)
 - [Laravel Rust Simple Analytics](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics)
 - [Laravel Rust Snov](https://github.com/jeffersongoncalves/laravel-rust-snov)
+- [Laravel Rust Socialite](https://github.com/jeffersongoncalves/laravel-rust-socialite)
 - [Laravel Rust SSO Client](https://github.com/jeffersongoncalves/laravel-rust-sso-client)
 - [Laravel Rust SSO Server](https://github.com/jeffersongoncalves/laravel-rust-sso-server)
 - [Laravel Rust Ssrf Guard](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard)
