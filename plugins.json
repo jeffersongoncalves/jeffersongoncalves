@@ -3441,6 +3441,11 @@
       "title": "Laravel Rust Open Hours",
       "package": "jeffersongoncalves/laravel-rust-open-hours",
       "category": "content"
+    },
+    {
+      "title": "Laravel Rust Webhooks",
+      "package": "jeffersongoncalves/laravel-rust-webhooks",
+      "category": "integrations"
     }
   ],
   "laravelGo": [
