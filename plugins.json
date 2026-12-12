@@ -4418,6 +4418,11 @@
       "title": "Laravel Go One Time Operations",
       "package": "jeffersongoncalves/laravel-go-one-time-operations",
       "category": "other"
+    },
+    {
+      "title": "Laravel Go Review Rateable",
+      "package": "jeffersongoncalves/laravel-go-review-rateable",
+      "category": "other"
     }
   ],
   "laravelZero": [

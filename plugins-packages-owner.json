@@ -401,6 +401,7 @@
   "jeffersongoncalves/laravel-go-queue-worker",
   "jeffersongoncalves/laravel-go-report-url",
   "jeffersongoncalves/laravel-go-resend",
+  "jeffersongoncalves/laravel-go-review-rateable",
   "jeffersongoncalves/laravel-go-rewardful",
   "jeffersongoncalves/laravel-go-salesforce",
   "jeffersongoncalves/laravel-go-saml2",
