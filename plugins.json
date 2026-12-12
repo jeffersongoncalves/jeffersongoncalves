@@ -3431,6 +3431,11 @@
       "title": "Laravel Rust One Time Operations",
       "package": "jeffersongoncalves/laravel-rust-one-time-operations",
       "category": "other"
+    },
+    {
+      "title": "Laravel Rust Review Rateable",
+      "package": "jeffersongoncalves/laravel-rust-review-rateable",
+      "category": "other"
     }
   ],
   "laravelGo": [

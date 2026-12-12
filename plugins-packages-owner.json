@@ -693,6 +693,7 @@
   "jeffersongoncalves/laravel-rust-queue-worker",
   "jeffersongoncalves/laravel-rust-report-url",
   "jeffersongoncalves/laravel-rust-resend",
+  "jeffersongoncalves/laravel-rust-review-rateable",
   "jeffersongoncalves/laravel-rust-rewardful",
   "jeffersongoncalves/laravel-rust-salesforce",
   "jeffersongoncalves/laravel-rust-saml2",
