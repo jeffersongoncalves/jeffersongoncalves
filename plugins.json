@@ -4413,6 +4413,11 @@
       "title": "Laravel Go Keyable",
       "package": "jeffersongoncalves/laravel-go-keyable",
       "category": "other"
+    },
+    {
+      "title": "Laravel Go One Time Operations",
+      "package": "jeffersongoncalves/laravel-go-one-time-operations",
+      "category": "other"
     }
   ],
   "laravelZero": [
