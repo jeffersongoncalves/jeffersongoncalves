@@ -4398,6 +4398,11 @@
       "title": "Laravel Go Mail",
       "package": "jeffersongoncalves/laravel-go-mail",
       "category": "marketing"
+    },
+    {
+      "title": "Laravel Go Ban",
+      "package": "jeffersongoncalves/laravel-go-ban",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
