@@ -3421,6 +3421,11 @@
       "title": "Laravel Rust Carve",
       "package": "jeffersongoncalves/laravel-rust-carve",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Rust Keyable",
+      "package": "jeffersongoncalves/laravel-rust-keyable",
+      "category": "other"
     }
   ],
   "laravelGo": [
