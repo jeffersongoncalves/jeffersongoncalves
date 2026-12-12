@@ -36,6 +36,7 @@ All notable changes to this project will be documented in this file.
 
 ### Build
 
+- **deps-dev:** Bump lint-staged
 - **deps:** Bump actions/setup-node (#50)
 - **deps-dev:** Bump lint-staged
 - **deps-dev:** Bump lint-staged
@@ -769,6 +770,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
