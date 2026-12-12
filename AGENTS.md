@@ -768,6 +768,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Go Queue Worker](https://github.com/jeffersongoncalves/laravel-go-queue-worker)
 - [Laravel Go Report Url](https://github.com/jeffersongoncalves/laravel-go-report-url)
 - [Laravel Go Resend](https://github.com/jeffersongoncalves/laravel-go-resend)
+- [Laravel Go Review Rateable](https://github.com/jeffersongoncalves/laravel-go-review-rateable)
 - [Laravel Go Rewardful](https://github.com/jeffersongoncalves/laravel-go-rewardful)
 - [Laravel Go Salesforce](https://github.com/jeffersongoncalves/laravel-go-salesforce)
 - [Laravel Go SAML2](https://github.com/jeffersongoncalves/laravel-go-saml2)
