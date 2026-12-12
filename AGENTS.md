@@ -538,6 +538,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 - [Laravel Rust Mixpanel API](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api)
 - [Laravel Rust Newsletter](https://github.com/jeffersongoncalves/laravel-rust-newsletter)
 - [Laravel Rust npm Readme](https://github.com/jeffersongoncalves/laravel-rust-npm-readme)
+- [Laravel Rust One Time Operations](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations)
 - [Laravel Rust OneSignal](https://github.com/jeffersongoncalves/laravel-rust-onesignal)
 - [Laravel Rust Optimizely](https://github.com/jeffersongoncalves/laravel-rust-optimizely)
 - [Laravel Rust Paddle](https://github.com/jeffersongoncalves/laravel-rust-paddle)
