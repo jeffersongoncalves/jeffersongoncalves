@@ -4403,6 +4403,11 @@
       "title": "Laravel Go Ban",
       "package": "jeffersongoncalves/laravel-go-ban",
       "category": "devtools"
+    },
+    {
+      "title": "Laravel Go Carve",
+      "package": "jeffersongoncalves/laravel-go-carve",
+      "category": "devtools"
     }
   ],
   "laravelZero": [
