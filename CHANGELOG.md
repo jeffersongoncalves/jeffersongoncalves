@@ -90,6 +90,7 @@ All notable changes to this project will be documented in this file.
 
 ### Documentation
 
+- Note CLAUDE.md in every awesome repo
 - Document archived entries in awesome.js
 - Regenerate README and AGENTS with user/admin packages
 - Require git pull before push
