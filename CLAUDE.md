@@ -27,7 +27,7 @@ When `plugins.json` is staged, the pre-commit hook runs `update-plugins-compatib
 On push to `master` when `plugins.json` or `README_plugin.md` changes, daily at 12:30 UTC (refreshes Recent Posts) and on manual dispatch, a GitHub Action regenerates `README.md`/`AGENTS.md` and the two flat package-list files, and commits them.
 
 ### CI: awesome lists (`.github/workflows/update-awesome.yml`)
-On push to `master` touching `plugins.json`/`awesome.js`, daily at 06:00 UTC, and on manual dispatch: runs `awesome.js` and pushes each `dist/<repo>/README.md` to `jeffersongoncalves/<repo>` with `secrets.PAT_TOKEN`. Adding a new `plugins.json` key = add a `LISTS` entry + create the repo (auto-init) first.
+On push to `master` touching `plugins.json`/`awesome.js`, daily at 06:00 UTC, and on manual dispatch: runs `awesome.js` and pushes each `dist/<repo>/README.md` to `jeffersongoncalves/<repo>` with `secrets.PAT_TOKEN`. Adding a new `plugins.json` key = add a `LISTS` entry + create the repo (auto-init) first. Every awesome-* repo carries a `CLAUDE.md` (generated-list warning, data source, archiving steps; the workflow only overwrites `README.md`) — give a new one the same file, copied from a sibling with the key swapped, and no local machine paths (the repos are public).
 
 ### CI: JSON validation (`.github/workflows/validate-templates.yml`)
 On PRs touching `plugins.json`, validates JSON syntax and required structure (all sections present, all entries have `title` and `package`).
