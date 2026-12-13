@@ -90,6 +90,7 @@ All notable changes to this project will be documented in this file.
 
 ### Documentation
 
+- Document archived entries in awesome.js
 - Regenerate README and AGENTS with user/admin packages
 - Require git pull before push
 - Add missing section descriptions for consistency
