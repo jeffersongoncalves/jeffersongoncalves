@@ -864,6 +864,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [banners-rust](https://github.com/jeffersongoncalves/banners-rust)
 - [bb-rust](https://github.com/jeffersongoncalves/bb-rust)
+- [clickup-rust](https://github.com/jeffersongoncalves/clickup-rust)
 - [context7-rust](https://github.com/jeffersongoncalves/context7-rust)
 - [db-rust](https://github.com/jeffersongoncalves/db-rust)
 - [deps-rust](https://github.com/jeffersongoncalves/deps-rust)

@@ -100,7 +100,7 @@ Everything I publish, split into one curated list per ecosystem — each with ve
 | 🐹 [**Laravel for Go Packages**](https://github.com/jeffersongoncalves/awesome-laravel-go) | 208 | Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category. |
 | ⚡ [**Laravel Zero Packages**](https://github.com/jeffersongoncalves/awesome-laravel-zero) | 8 | Packages and components for the **Laravel Zero** micro-framework. |
 | 🐹 [**Go CLI Projects**](https://github.com/jeffersongoncalves/awesome-go-cli) | 2 | Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases. |
-| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 22 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
+| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 23 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
 | 🍰 [**CakePHP Packages**](https://github.com/jeffersongoncalves/awesome-cakephp-plugins) | 10 | Plugins and components for the **CakePHP** framework. |
 | 🧩 [**JetBrains Plugins**](https://github.com/jeffersongoncalves/awesome-jetbrains-plugins) | 5 | PhpStorm / IntelliJ plugins written in Kotlin. |
 | 🧩 [**VS Code Extensions**](https://github.com/jeffersongoncalves/awesome-vscode-extensions) | 5 | Visual Studio Code extensions. |
