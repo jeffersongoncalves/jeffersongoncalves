@@ -76,11 +76,11 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 ## ✍️ Recent Posts
 
 <!-- POSTS:START -->
+- `2026-12-17` **Scheduling posts without cron** — [EN](https://jeffersongoncalves.dev.br/en/blog/agendar-posts-sem-cron) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/agendar-posts-sem-cron)
 - `2026-12-15` **Ten thousand visits in a day, thirty-eight of them human** — [EN](https://jeffersongoncalves.dev.br/en/blog/robos-que-parecem-gente) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/robos-que-parecem-gente)
 - `2026-12-10` **Free machine translation with MyMemory** — [EN](https://jeffersongoncalves.dev.br/en/blog/traducao-automatica-de-graca-com-mymemory) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/traducao-automatica-de-graca-com-mymemory)
 - `2026-12-09` **The fleet map: what a security agent should (and should not) collect from your server** — [EN](https://jeffersongoncalves.dev.br/en/blog/o-mapa-da-frota) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/o-mapa-da-frota)
 - `2026-12-08` **Test before you ban: replay, dry run and the ignore list that saves you from locking yourself out** — [EN](https://jeffersongoncalves.dev.br/en/blog/teste-antes-de-banir) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/teste-antes-de-banir)
-- `2026-12-08` **Dependabot without auto-merge** — [EN](https://jeffersongoncalves.dev.br/en/blog/dependabot-sem-auto-merge) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/dependabot-sem-auto-merge)
 <!-- POSTS:END -->
 
 ➡️ [All posts](https://jeffersongoncalves.dev.br/en/blog)
