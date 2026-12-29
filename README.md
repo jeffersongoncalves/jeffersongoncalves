@@ -32,7 +32,7 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 - 🛠️ Creator of the **Filakit** ecosystem — starter kits for Filament v3, v4 & v5
 - 🌍 Active contributor to the **Filament** and **Laravel** communities
 - 💬 Ask me about **Filament, Laravel, Livewire, API integrations**
-- ⚡ Fun fact: I've published **870+ repositories** and still counting
+- ⚡ Fun fact: I've published **880+ repositories** and still counting
 
 ---
 
@@ -100,13 +100,13 @@ Everything I publish, split into one curated list per ecosystem — each with ve
 | 🐹 [**Laravel for Go Packages**](https://github.com/jeffersongoncalves/awesome-laravel-go) | 208 | Ports of Laravel packages to **[Laravel for Go](https://laravel.com/go)** (beta), grouped by category. |
 | ⚡ [**Laravel Zero Packages**](https://github.com/jeffersongoncalves/awesome-laravel-zero) | 8 | Packages and components for the **Laravel Zero** micro-framework. |
 | 🐹 [**Go CLI Projects**](https://github.com/jeffersongoncalves/awesome-go-cli) | 2 | Command-line tools, desktop apps and server agents built in **Go**, shipped as binaries on GitHub Releases. |
-| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 23 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
+| 🦀 [**Rust CLI Projects**](https://github.com/jeffersongoncalves/awesome-rust-cli) | 24 | Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases. |
 | 🍰 [**CakePHP Packages**](https://github.com/jeffersongoncalves/awesome-cakephp-plugins) | 10 | Plugins and components for the **CakePHP** framework. |
 | 🧩 [**JetBrains Plugins**](https://github.com/jeffersongoncalves/awesome-jetbrains-plugins) | 5 | PhpStorm / IntelliJ plugins written in Kotlin. |
 | 🧩 [**VS Code Extensions**](https://github.com/jeffersongoncalves/awesome-vscode-extensions) | 5 | Visual Studio Code extensions. |
 | 🧭 [**Browser Extensions**](https://github.com/jeffersongoncalves/awesome-browser-extensions) | 6 | Chrome extensions (Manifest V3). |
 | 🗒️ [**Obsidian Plugins**](https://github.com/jeffersongoncalves/awesome-obsidian-plugins) | 1 | Plugins for the **Obsidian** note-taking app. |
-| 🤖 [**Claude Code Plugins**](https://github.com/jeffersongoncalves/awesome-claude-code-plugins) | 1 | Skills and commands that extend **Claude Code** workflows. |
+| 🤖 [**Claude Code Plugins**](https://github.com/jeffersongoncalves/awesome-claude-code-plugins) | 2 | Skills and commands that extend **Claude Code** workflows. |
 
 ---
 

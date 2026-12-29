@@ -864,6 +864,7 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 - [banners-rust](https://github.com/jeffersongoncalves/banners-rust)
 - [bb-rust](https://github.com/jeffersongoncalves/bb-rust)
+- [cg-rust](https://github.com/jeffersongoncalves/cg-rust)
 - [clickup-rust](https://github.com/jeffersongoncalves/clickup-rust)
 - [context7-rust](https://github.com/jeffersongoncalves/context7-rust)
 - [db-rust](https://github.com/jeffersongoncalves/db-rust)
@@ -930,4 +931,5 @@ Index of Jefferson Gonçalves' open source projects, grouped by ecosystem — ge
 
 ## Claude Code Plugins
 
+- [Claude Code cg](https://github.com/jeffersongoncalves/claude-code-cg)
 - [Claude Code Obsidian Notes](https://github.com/jeffersongoncalves/claude-code-obsidian-notes)
