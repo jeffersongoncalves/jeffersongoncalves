@@ -76,11 +76,11 @@ My passion lives in the **open source** world — I actively maintain **150+ Fil
 ## ✍️ Recent Posts
 
 <!-- POSTS:START -->
+- `2026-12-29` **Pre-rendered Blade components with Blaze** — [EN](https://jeffersongoncalves.dev.br/en/blog/blade-compilado-com-blaze) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/blade-compilado-com-blaze)
 - `2026-12-24` **The language in the URL** — [EN](https://jeffersongoncalves.dev.br/en/blog/o-idioma-na-url) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/o-idioma-na-url)
 - `2026-12-22` **Data does not belong in migrations** — [EN](https://jeffersongoncalves.dev.br/en/blog/dados-nao-vao-em-migrations) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/dados-nao-vao-em-migrations)
 - `2026-12-18` **PHP security release: what actually affects me** — [EN](https://jeffersongoncalves.dev.br/en/blog/release-de-seguranca-do-php-o-que-me-afeta) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/release-de-seguranca-do-php-o-que-me-afeta)
 - `2026-12-17` **Scheduling posts without cron** — [EN](https://jeffersongoncalves.dev.br/en/blog/agendar-posts-sem-cron) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/agendar-posts-sem-cron)
-- `2026-12-15` **Ten thousand visits in a day, thirty-eight of them human** — [EN](https://jeffersongoncalves.dev.br/en/blog/robos-que-parecem-gente) · [PT-BR](https://jeffersongoncalves.dev.br/pt_BR/blog/robos-que-parecem-gente)
 <!-- POSTS:END -->
 
 ➡️ [All posts](https://jeffersongoncalves.dev.br/en/blog)
