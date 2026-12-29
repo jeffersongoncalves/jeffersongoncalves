@@ -91,6 +91,7 @@ All notable changes to this project will be documented in this file.
 
 ### Documentation
 
+- Describe the draft pull request flow in CONTRIBUTING [skip ci]
 - Note CLAUDE.md in every awesome repo
 - Document archived entries in awesome.js
 - Regenerate README and AGENTS with user/admin packages
@@ -794,6 +795,8 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Add cg-rust and claude-code-cg
+- Update README with latest starter kits from template
 - Update README.md
 - Update README with latest starter kits from template
 - Update README with latest starter kits from template
