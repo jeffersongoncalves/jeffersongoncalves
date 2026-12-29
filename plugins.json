@@ -4648,6 +4648,10 @@
     {
       "title": "clickup-rust",
       "package": "jeffersongoncalves/clickup-rust"
+    },
+    {
+      "title": "cg-rust",
+      "package": "jeffersongoncalves/cg-rust"
     }
   ],
   "jetbrains": [
@@ -4744,6 +4748,10 @@
     {
       "title": "Claude Code Obsidian Notes",
       "package": "jeffersongoncalves/claude-code-obsidian-notes"
+    },
+    {
+      "title": "Claude Code cg",
+      "package": "jeffersongoncalves/claude-code-cg"
     }
   ],
   "cakephp": [
